@@ -1,0 +1,4 @@
+tier,n_answers,n_unparseable,n_compared,share_picked_own_fastest
+adverse,33.0,0.0,33.0,0.9090909090909091
+clean,80.0,0.0,80.0,0.85
+all,113.0,0.0,113.0,0.8672566371681416

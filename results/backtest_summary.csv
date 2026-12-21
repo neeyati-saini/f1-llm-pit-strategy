@@ -1,0 +1,7 @@
+setup,tier,scored,expected,ok,invalid_json,refusal,missing,pairs
+2,adverse,False,25,25,0,0,0,5
+2,adverse,True,55,55,0,0,0,11
+2,clean,True,130,130,0,0,0,26
+3,adverse,False,25,25,0,0,0,5
+3,adverse,True,55,55,0,0,0,11
+3,clean,True,130,130,0,0,0,26

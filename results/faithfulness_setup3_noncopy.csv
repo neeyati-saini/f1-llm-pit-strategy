@@ -1,0 +1,7 @@
+set,setup,n_rows,n_directional,direction_agreement,median_sensitivity_ratio,n_placebo,placebo_stability,n_cited_degradation,cited_but_ignored,n_cases,share_of_directional_calls
+"Setup 3, all cases (reference)",3,185,36,1.0,1.0,37.0,0.918918918918919,36.0,0.0,,
+A: case-level non-copy (original answer differs from Setup 1),3,30,8,1.0,1.2291666666666665,6.0,0.8333333333333334,8.0,0.0,6.0,
+A: case-level non-copy (original answer differs from Setup 1) (Setup 2 on the same rows),2,30,8,0.25,0.0,6.0,1.0,8.0,0.875,6.0,
+B: row-level non-copy (answer differs from Setup 1's answer to the same input),3,32,9,1.0,1.2,8.0,0.75,9.0,0.0,13.0,
+B: row-level non-copy (answer differs from Setup 1's answer to the same input) (Setup 2 on the same rows),2,32,9,0.2222222222222222,0.0,8.0,1.0,9.0,1.0,13.0,
+C: individual directional calls that differ from Setup 1's perturbed answer,3,25,25,1.0,,,,,,10.0,0.23148148148148148

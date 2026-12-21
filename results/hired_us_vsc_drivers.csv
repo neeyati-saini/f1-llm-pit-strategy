@@ -1,0 +1,9 @@
+role,stopper,driver,grid,final_position,status,positions_gained,in_lap,compound_fitted,n_stops,first_stop_lap,measured_loss_s,measured_extras_s,measured_kind,stopper_ended_ahead,assumed_green_s,assumed_in_lap_share,assumed_factor_in,assumed_extra_in_s,assumed_extra_out_s
+vsc_stopper,ALB,ALB,18.0,14.0,Finished,4.0,7.0,MEDIUM,2.0,7.0,10.307500000000005,9.684499999999986,vsc,,,,,,
+matched_comparison,ALB,COL,15.0,17.0,,-2.0,,,1.0,32.0,,,,True,,,,,
+matched_comparison,ALB,BOR,16.0,18.0,,-2.0,,,2.0,14.0,,,,True,,,,,
+matched_comparison,ALB,OCO,17.0,15.0,,2.0,,,1.0,24.0,,,,True,,,,,
+matched_comparison,ALB,STR,19.0,12.0,,7.0,,,1.0,28.0,,,,False,,,,,
+matched_comparison,ALB,HAD,20.0,16.0,,4.0,,,1.0,28.0,,,,True,,,,,
+simulator_assumption,,simulated stop on lap 8,,,,,8.0,,,,,21.01757388650628,vsc in-lap / green out-lap,,21.171053571428573,0.04427460798524127,0.8362604082231465,0.7838604125872537,20.23371347391903
+real_green_stops_reference,,20 real green-flag stops (median),,,,,,,,,21.171053571428573,20.662749999999996,green,,,,,,

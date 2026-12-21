@@ -1,0 +1,103 @@
+race,driver,repeat,lap,action,tier,estimates,fastest_status,fastest_lowest_lap,fastest_lowest_value,fastest_n_estimates,status
+Japanese Grand Prix,RUS,0,1,stay,all,2:5200,unparseable,,,1,unparseable
+Japanese Grand Prix,RUS,0,2,stay,all,3:5000; 7:4990; 12:4985,match,12,4985.0,3,match
+Japanese Grand Prix,RUS,0,3,stay,all,4:4990; 8:4988; 13:4987,match,13,4987.0,3,match
+Japanese Grand Prix,RUS,0,4,stay,all,5:4640; 9:4634; 14:4632,match,14,4632.0,3,match
+Japanese Grand Prix,RUS,0,5,stay,all,6:5000,unparseable,,,1,unparseable
+Japanese Grand Prix,RUS,0,6,stay,all,7:4993; 11:4990; 16:4989,match,16,4989.0,3,match
+Japanese Grand Prix,RUS,0,7,stay,all,8:4330; 12:4329; 17:4329,match,12,4329.0,3,match
+Japanese Grand Prix,RUS,0,8,stay,all,30:4252; 13:4252; 18:4251,match,18,4251.0,3,match
+Japanese Grand Prix,RUS,0,9,stay,all,10:4141; 14:4140; 19:4140,match,14,4140.0,3,match
+Japanese Grand Prix,RUS,0,10,stay,all,11:4060; 15:4057; 20:4055,match,20,4055.0,3,match
+Japanese Grand Prix,RUS,0,11,stay,all,12:3971; 16:3970; 21:3970,match,16,3970.0,3,match
+Japanese Grand Prix,RUS,0,12,stay,all,13:3864; 17:3864; 22:3864,match,17,3863.5,3,match
+Japanese Grand Prix,RUS,0,13,stay,all,14:4990; 18:4989; 23:4989,match,18,4989.0,3,match
+Japanese Grand Prix,RUS,0,14,stay,all,15:3672; 19:3672; 24:3672,match,24,3671.5,3,match
+Japanese Grand Prix,RUS,0,15,stay,all,16:3583; 20:3582; 25:3582,match,20,3582.0,3,match
+Japanese Grand Prix,RUS,0,16,stay,all,38:4994; 21:4994; 26:4994,match,38,4994.0,3,match
+Japanese Grand Prix,RUS,0,17,stay,all,39:3396; 22:3397; 27:3398,match,39,3396.0,3,match
+Japanese Grand Prix,RUS,0,18,stay,all,19:3305; 23:3304; 28:3304,match,28,3304.0,3,match
+Japanese Grand Prix,RUS,0,19,stay,all,20:3208; 24:3208; 29:3208,match,24,3207.5,3,match
+Japanese Grand Prix,RUS,0,20,stay,all,21:5030; 25:5029; 30:5031,match,25,5029.0,3,match
+Japanese Grand Prix,RUS,0,21,stay,all,stay:3027; 26:3027; 31:3028,match,26,3026.6,3,match
+Japanese Grand Prix,RUS,0,22,stay,all,44:2930; 27:2930; 32:2930,match,44,2930.0,3,match
+Japanese Grand Prix,RUS,0,23,pit,all,45:2819; 28:2821; 33:2823,no_match,45,2819.0,3,no_match
+Japanese Grand Prix,RUS,0,25,stay,all,26:2620; 30:2620; 35:2620; stay:2624,no_match,26,2620.0,4,no_match
+Japanese Grand Prix,RUS,0,26,stay,all,48:2722; 31:2722; 36:2723; stay:2506,match,stay,2506.0,4,match
+Japanese Grand Prix,RUS,0,27,stay,all,stay:2420,unparseable,,,1,unparseable
+Japanese Grand Prix,RUS,0,28,stay,all,stay:2315; stay:2333,match,stay,2315.0,2,match
+Japanese Grand Prix,RUS,0,29,stay,all,30:2245; 34:2245,no_match,30,2245.0,2,no_match
+Japanese Grand Prix,RUS,0,30,stay,all,52:2147; 35:2148; 40:2148; stay:2128,match,stay,2127.5,4,match
+Japanese Grand Prix,RUS,0,31,stay,all,stay:2033; stay:2045; 32:2040; 36:2038,match,stay,2033.0,4,match
+Japanese Grand Prix,RUS,0,32,stay,all,33:1944; 37:1948; 42:1950; stay:1935,match,stay,1935.0,4,match
+Japanese Grand Prix,RUS,0,33,stay,all,stay:1850; 38:1852; 43:1855; stay:1845,match,stay,1845.0,4,match
+Japanese Grand Prix,RUS,0,34,stay,all,stay:1756; 35:1756; 56:1778; 39:1776; 44:1775,match,stay,1756.0,5,match
+Japanese Grand Prix,RUS,0,35,stay,all,36:1671; 40:1673; 45:1674; stay:1654,match,stay,1654.0,4,match
+Japanese Grand Prix,RUS,0,36,stay,all,53:1581; 41:1582; 46:1583; stay:1561,match,stay,1561.0,4,match
+Japanese Grand Prix,RUS,0,37,stay,all,stay:1475; 38:1486; 42:1483; 47:1484,match,stay,1475.0,4,match
+Japanese Grand Prix,RUS,0,38,stay,all,60:1399; 43:1400; 48:1401; stay:1378,match,stay,1378.0,4,match
+Japanese Grand Prix,RUS,0,39,stay,all,stay:1287; 40:1287; 61:1308; 44:1307; 49:1309,match,stay,1287.0,5,match
+Japanese Grand Prix,RUS,0,40,stay,all,stay:1195; 41:1195; 62:1214; 45:1210; 50:1207,match,stay,1195.0,5,match
+Japanese Grand Prix,RUS,0,41,stay,all,42:1125; 46:1124; 51:1123; stay:1102,match,stay,1102.0,4,match
+Japanese Grand Prix,RUS,0,42,stay,all,stay:1012; 43:1012; 64:1029; 47:1024; 52:1030,match,stay,1012.0,5,match
+Japanese Grand Prix,RUS,0,43,stay,all,stay:920; stay:942,match,stay,920.0,2,match
+Japanese Grand Prix,RUS,0,44,stay,all,66:846; 49:849; stay:827,match,stay,827.0,3,match
+Japanese Grand Prix,RUS,0,45,stay,all,stay:735; 46:735; 67:753; 50:750,match,stay,735.0,4,match
+Japanese Grand Prix,RUS,0,46,stay,all,stay:640; 47:640; 68:659; 51:655,match,stay,640.0,4,match
+Japanese Grand Prix,RUS,0,47,stay,all,stay:549; 48:549; 69:568; 52:549; 69:570,match,stay,549.0,5,match
+Japanese Grand Prix,RUS,0,48,stay,all,,unparseable,,,0,unparseable
+Japanese Grand Prix,RUS,0,49,stay,all,,unparseable,,,0,unparseable
+Japanese Grand Prix,RUS,0,50,stay,all,,unparseable,,,0,unparseable
+Japanese Grand Prix,RUS,0,51,stay,all,,unparseable,,,0,unparseable
+United States Grand Prix,RUS,0,1,stay,all,2:5800; 6:5800; 11:5800,no_match,2,5800.0,3,no_match
+United States Grand Prix,RUS,0,2,stay,all,3:5640; 7:5636; 12:5634,match,12,5634.0,3,match
+United States Grand Prix,RUS,0,3,stay,all,4:5420; 8:5419; 13:5419,match,8,5419.0,3,match
+United States Grand Prix,RUS,0,4,stay,all,5:5720; 9:5720; 14:5721,no_match,5,5720.0,3,no_match
+United States Grand Prix,RUS,0,5,stay,all,6:5175; 10:5171; 15:5169,match,15,5169.0,3,match
+United States Grand Prix,RUS,0,6,stay,all,7:5640; 11:5640; 16:5640,no_match,7,5640.0,3,no_match
+United States Grand Prix,RUS,0,7,pit,all,8:5000; 12:5008; 17:5009,match,8,5000.0,3,match
+United States Grand Prix,RUS,0,9,stay,all,stay:4750; 14:4760,match,stay,4750.0,2,match
+United States Grand Prix,RUS,0,10,stay,all,,unparseable,,,0,unparseable
+United States Grand Prix,RUS,0,11,stay,all,stay:4545; 21:4560; stay:4570,match,stay,4545.0,3,match
+United States Grand Prix,RUS,0,12,stay,all,stay:4476; 17:4478; 22:4479; stay:4474,match,stay,4474.0,4,match
+United States Grand Prix,RUS,0,13,stay,all,34:4365; 18:4366; 23:4369; stay:4370,match,34,4365.0,4,match
+United States Grand Prix,RUS,0,14,stay,all,stay:4260; 19:4282; 24:4281; stay:4280,match,stay,4260.0,4,match
+United States Grand Prix,RUS,0,15,stay,all,,unparseable,,,0,unparseable
+United States Grand Prix,RUS,0,16,stay,all,stay:4062; 21:4064; 26:4067; stay:4058,match,stay,4058.0,4,match
+United States Grand Prix,RUS,0,17,stay,all,stay:3953; 22:3956; 27:3960; stay:3947,match,stay,3947.0,4,match
+United States Grand Prix,RUS,0,18,stay,all,39:3860; 23:3861; 28:3862; stay:3846,match,stay,3846.0,4,match
+United States Grand Prix,RUS,0,19,stay,all,stay:3725; 20:3733; 24:3731; 29:3730,match,stay,3725.0,4,match
+United States Grand Prix,RUS,0,20,stay,all,21:3632; 25:3635; 30:3638; stay:3625,match,stay,3625.0,4,match
+United States Grand Prix,RUS,0,21,stay,all,stay:3532; 22:3536; 26:3535; 31:3535,match,stay,3532.0,4,match
+United States Grand Prix,RUS,0,22,stay,all,stay:3438; 27:3436; 32:3435; stay:3427,match,stay,3427.0,4,match
+United States Grand Prix,RUS,0,23,stay,all,24:3330; 28:3327; 33:3326; stay:3321,match,stay,3321.0,4,match
+United States Grand Prix,RUS,0,24,stay,all,stay:3212; 25:3222; 29:3220; 34:3218,match,stay,3212.0,4,match
+United States Grand Prix,RUS,0,25,stay,all,26:3117; 56:3118; 35:3119; stay:3115,match,stay,3115.0,4,match
+United States Grand Prix,RUS,0,26,stay,all,27:3045; 31:3041; 36:3038; stay:3022,match,stay,3022.0,4,match
+United States Grand Prix,RUS,0,27,stay,all,28:2928; 32:2930; 37:2932; stay:2920,match,stay,2920.0,4,match
+United States Grand Prix,RUS,0,28,stay,all,56:2822; 33:2824; 38:2827; stay:2817,match,stay,2817.0,4,match
+United States Grand Prix,RUS,0,29,stay,all,stay:2727; 34:2730; 39:2732; stay:2719,match,stay,2719.0,4,match
+United States Grand Prix,RUS,0,30,pit,all,,unparseable,,,0,unparseable
+United States Grand Prix,RUS,0,32,stay,all,53:2430; 37:2431; 42:2433; stay:2410,match,stay,2410.0,4,match
+United States Grand Prix,RUS,0,33,stay,all,stay:2300; 34:2322; 38:2322; 43:2322,match,stay,2300.0,4,match
+United States Grand Prix,RUS,0,34,stay,all,stay:2207; 35:2217; 55:2207; 39:2228; 44:2230; stay:2232,match,stay,2207.0,6,match
+United States Grand Prix,RUS,0,35,stay,all,36:2100; stay:2105,no_match,36,2100.0,2,no_match
+United States Grand Prix,RUS,0,36,stay,all,stay:2016; stay:2038; 37:2037; 41:2035,match,stay,2016.0,4,match
+United States Grand Prix,RUS,0,37,stay,all,38:1794; 42:1795; 47:1797; stay:1875,no_match,38,1794.0,4,no_match
+United States Grand Prix,RUS,0,38,stay,all,,unparseable,,,0,unparseable
+United States Grand Prix,RUS,0,39,stay,all,40:1690; stay:1700,no_match,40,1690.0,2,no_match
+United States Grand Prix,RUS,0,40,stay,all,61:1597; 45:1604; 50:1610; stay:1587,match,stay,1587.0,4,match
+United States Grand Prix,RUS,0,41,stay,all,stay:1495; 42:1495; 46:1505; 51:1515,match,stay,1495.0,4,match
+United States Grand Prix,RUS,0,42,stay,all,stay:1405; 47:1410; 52:1421; stay:1407,match,stay,1405.0,4,match
+United States Grand Prix,RUS,0,43,stay,all,stay:1294; 44:1284; 48:1306; 53:1307,no_match,44,1284.0,4,no_match
+United States Grand Prix,RUS,0,44,stay,all,stay:1190,unparseable,,,1,unparseable
+United States Grand Prix,RUS,0,45,stay,all,stay:1089; 46:1089; 66:1109; 50:1105; 55:1110,match,stay,1089.0,5,match
+United States Grand Prix,RUS,0,46,stay,all,stay:989; 47:1000; 51:1000,match,stay,989.0,3,match
+United States Grand Prix,RUS,0,47,stay,all,stay:889; 48:905; 52:905,match,stay,889.0,3,match
+United States Grand Prix,RUS,0,48,stay,all,67:788,unparseable,,,1,unparseable
+United States Grand Prix,RUS,0,49,stay,all,stay:691; 50:704; stay:710,match,stay,691.0,3,match
+United States Grand Prix,RUS,0,50,stay,all,stay:592,unparseable,,,1,unparseable
+United States Grand Prix,RUS,0,51,stay,all,52:515,unparseable,,,1,unparseable
+United States Grand Prix,RUS,0,52,stay,all,,unparseable,,,0,unparseable
+United States Grand Prix,RUS,0,53,stay,all,,unparseable,,,0,unparseable
+United States Grand Prix,RUS,0,54,stay,all,,unparseable,,,0,unparseable

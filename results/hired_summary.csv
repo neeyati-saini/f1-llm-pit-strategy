@@ -1,0 +1,13 @@
+race,driver,strategist,repeat,final_position,real_final_position,finish_time_vs_real_s,stops,n_forced,n_invalid,spend_usd,complete
+Japanese Grand Prix,RUS,llm,0,6,5,4.030232543571401,L25:HARD,0,0,0.37753000000000003,True
+Japanese Grand Prix,RUS,llm,1,6,5,4.030232543571401,L25:HARD,0,0,0.384958,True
+Japanese Grand Prix,RUS,llm,2,6,5,4.030232543571401,L25:HARD,0,0,0.366942,True
+Japanese Grand Prix,RUS,llm_v3,0,6,5,3.601846477471554,L24:HARD,0,0,0.611222,True
+Japanese Grand Prix,RUS,physics,0,6,5,3.22744084434089,L23:HARD,0,0,0.0,True
+Japanese Grand Prix,RUS,replay,0,5,5,0.0,L19:HARD,0,0,0.0,True
+United States Grand Prix,RUS,llm,0,7,6,23.566212412915775,L8:HARD,0,0,0.464162,True
+United States Grand Prix,RUS,llm,1,7,6,23.566212412915775,L8:HARD,0,0,0.467492,True
+United States Grand Prix,RUS,llm,2,7,6,23.566212412915775,L8:HARD,0,0,0.463302,True
+United States Grand Prix,RUS,llm_v3,0,7,6,23.014120374249615,L8:HARD;L31:MEDIUM,0,0,0.650654,True
+United States Grand Prix,RUS,physics,0,6,6,-1.0563960932595364,L27:SOFT,0,0,0.0,True
+United States Grand Prix,RUS,replay,0,6,6,0.0,L33:SOFT,0,0,0.0,True

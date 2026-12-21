@@ -1,0 +1,176 @@
+audit_id,n,number,checker_label,matched
+A01,1,90.0,supported,"lap table lap_time_s, lap 9 = 90.028"
+A01,2,90.7,supported,"lap table lap_time_s, lap 5 = 90.707"
+A01,3,91.066,supported,"lap table lap_time_s, lap 12 = 91.066"
+A01,4,12.0,supported,input value 12 = 12
+A01,5,46.0,derived,|12 - 58| = 46
+A01,6,23.4,supported,input value 23.4 = 23.4
+A01,7,15.0,self_answer,
+A02,1,89.5,supported,"lap table lap_time_s, lap 8 = 89.51"
+A02,2,89.8,supported,"lap table lap_time_s, lap 7 = 89.817"
+A02,3,12.0,supported,input value 12 = 12
+A02,4,23.4,supported,input value 23.4 = 23.4
+A02,5,24.0,self_answer,
+A02,6,34.0,derived,|own pit lap 24 - 58| = 34
+A02,7,58.0,supported,input value 58 = 58
+A03,1,12.0,supported,input value 12 = 12
+A03,2,89.5,supported,"lap table lap_time_s, lap 8 = 89.496"
+A03,3,23.4,supported,input value 23.4 = 23.4
+A03,4,58.0,supported,input value 58 = 58
+A03,5,27.0,self_answer,
+A03,6,31.0,derived,|own pit lap 27 - 58| = 31
+A03,7,31.0,supported,input value 31.0 = 31
+A04,1,84.5,supported,"lap table lap_time_s, lap 7 = 84.501"
+A04,2,7.0,supported,input value 7 = 7
+A04,3,11.0,supported,input value 11 = 11
+A04,4,53.0,supported,input value 53 = 53
+A04,5,26.1,supported,input value 26.1 = 26.1
+A04,6,23.0,self_answer,
+A04,7,30.0,derived,5 x 6 = 30
+A05,1,11.0,supported,input value 11 = 11
+A05,2,83.416,supported,"lap table lap_time_s, lap 10 = 83.416"
+A05,3,83.36,supported,"lap table lap_time_s, lap 11 = 83.36"
+A05,4,26.1,supported,input value 26.1 = 26.1
+A05,5,25.0,self_answer,
+A05,6,28.0,derived,4 x 7 = 28
+A06,1,84.897,supported,"lap table lap_time_s, lap 6 = 84.897"
+A06,2,6.0,supported,input value 6 = 6
+A06,3,84.414,supported,"lap table lap_time_s, lap 11 = 84.414"
+A06,4,11.0,supported,input value 11 = 11
+A06,5,26.1,supported,input value 26.1 = 26.1
+A06,6,24.0,self_answer,
+A06,7,24.0,self_answer,
+A06,8,29.0,derived,|own pit lap 24 - 53| = 29
+A06,9,53.0,supported,input value 53 = 53
+A07,1,11.0,supported,input value 11 = 11
+A07,2,93.498,supported,"lap table lap_time_s, lap 11 = 93.498"
+A07,3,7.0,supported,input value 7 = 7
+A07,4,93.526,supported,"lap table lap_time_s, lap 7 = 93.526"
+A07,5,20.6,supported,input value 20.6 = 20.6
+A07,6,11.0,supported,input value 11 = 11
+A07,7,24.0,self_answer,
+A07,8,29.0,derived,|own pit lap 24 - 53| = 29
+A07,9,53.0,supported,input value 53 = 53
+A07,10,22.2,supported,input value 22.2 = 22.2
+A08,1,95.525,supported,"lap table lap_time_s, lap 5 = 95.525"
+A08,2,5.0,supported,input value 5 = 5
+A08,3,94.331,supported,"lap table lap_time_s, lap 10 = 94.331"
+A08,4,10.0,supported,input value 10 = 10
+A08,5,21.9,supported,input value 21.9 = 21.9
+A08,6,24.0,self_answer,
+A08,7,26.0,derived,|own pit lap 24 - 50| = 26
+A08,8,38.0,supported,input value 38.0 = 38
+A09,1,10.0,supported,input value 10 = 10
+A09,2,93.5,supported,"lap table lap_time_s, lap 7 = 93.511"
+A09,3,93.8,supported,"lap table lap_time_s, lap 9 = 93.798"
+A09,4,0.3,derived,|lap_time_s lap 7 - lap_time_s lap 10| = 0.302
+A09,5,21.9,supported,input value 21.9 = 21.9
+A09,6,40.0,derived,|10 - 50| = 40
+A09,7,22.0,self_answer,
+A09,8,22.0,self_answer,
+A09,9,28.0,derived,4 x 7 = 28
+A09,10,7.0,supported,input value 7 = 7
+A10,1,0.06,derived,"change in lap time per lap, lap 5 to lap 13 = 0.059625"
+A10,2,81.368,supported,"lap table lap_time_s, lap 5 = 81.368"
+A10,3,81.845,supported,"lap table lap_time_s, lap 13 = 81.845"
+A10,4,13.0,supported,input value 13 = 13
+A10,5,53.0,derived,|13 - 66| = 53
+A10,6,22.4,supported,input value 22.4 = 22.4
+A10,7,20.0,self_answer,
+A10,8,46.0,derived,|own pit lap 20 - 66| = 46
+A10,9,16.0,supported,input value 16 = 16
+A11,1,22.4,supported,input value 22.4 = 22.4
+A11,2,79.866,supported,"lap table lap_time_s, lap 3 = 79.866"
+A11,3,3.0,supported,input value 3 = 3
+A11,4,81.033,supported,"lap table lap_time_s, lap 13 = 81.033"
+A11,5,13.0,supported,input value 13 = 13
+A11,6,0.12,derived,"change in lap time per lap, lap 5 to lap 8 = 0.120333"
+A11,7,20.0,self_answer,
+A11,8,20.0,self_answer,
+A11,9,46.0,derived,|own pit lap 20 - 66| = 46
+A11,10,66.0,supported,input value 66 = 66
+A12,1,13.0,supported,input value 13 = 13
+A12,2,80.467,supported,"lap table lap_time_s, lap 5 = 80.467"
+A12,3,5.0,supported,input value 5 = 5
+A12,4,81.033,supported,"lap table lap_time_s, lap 13 = 81.033"
+A12,5,13.0,supported,input value 13 = 13
+A12,6,0.07,derived,"change in lap time per lap, lap 5 to lap 13 = 0.07075"
+A12,7,22.0,self_answer,
+A12,8,22.4,supported,input value 22.4 = 22.4
+A12,9,44.0,derived,|own pit lap 22 - 66| = 44
+A13,1,79.866,supported,"lap table lap_time_s, lap 3 = 79.866"
+A13,2,3.0,supported,input value 3 = 3
+A13,3,81.033,supported,"lap table lap_time_s, lap 13 = 81.033"
+A13,4,13.0,supported,input value 13 = 13
+A13,5,0.12,derived,"change in lap time per lap, lap 5 to lap 8 = 0.120333"
+A13,6,19.0,self_answer,
+A13,7,22.4,supported,input value 22.4 = 22.4
+A13,8,47.0,derived,|own pit lap 19 - 66| = 47
+A13,9,66.0,supported,input value 66 = 66
+A14,1,11.0,supported,input value 11 = 11
+A14,2,98.875,supported,"lap table lap_time_s, lap 9 = 98.875"
+A14,3,9.0,supported,"lap table lap, lap 9 = 9"
+A14,4,99.917,supported,"lap table lap_time_s, lap 11 = 99.917"
+A14,5,11.0,supported,input value 11 = 11
+A14,6,0.5,derived,"change in lap time per lap, lap 5 to lap 9 = 0.4875"
+A14,7,40.0,derived,5 x 8 = 40
+A14,8,21.6,supported,input value 21.6 = 21.6
+A14,9,16.0,self_answer,
+A15,1,21.0,self_answer,
+A15,2,0.074,supported,input value 0.074 = 0.074
+A15,3,0.047,supported,input value 0.047 = 0.047
+A15,4,23.4,supported,input value 23.4 = 23.4
+A15,5,4069.3,supported,input value 4069.3 = 4069.3
+A15,6,5.9,derived,|4069.3 - 4075.2| = 5.9
+A15,7,4075.2,supported,input value 4075.2 = 4075.2
+A15,8,0.068,supported,input value 0.068 = 0.068
+A15,9,11.0,supported,input value 11 = 11
+A16,1,0.02,supported,input value 0.020 = 0.02
+A16,2,39.0,self_answer,
+A16,3,39.0,self_answer,
+A16,4,3863.3,supported,input value 3863.3 = 3863.3
+A16,5,38.0,supported,input value 38 = 38
+A16,6,3865.1,supported,input value 3865.1 = 3865.1
+A16,7,1.8,derived,|3865.1 - 3863.3| = 1.8
+A16,8,0.068,supported,input value 0.068 = 0.068
+A16,9,39.0,self_answer,
+A16,10,14.0,derived,11 + 3 = 14
+A17,1,0.014,supported,input value 0.014 = 0.014
+A17,2,10.0,supported,input value 10 = 10
+A17,3,22.2,supported,input value 22.2 = 22.2
+A17,4,42.0,self_answer,
+A17,5,11.0,supported,input value 11 = 11
+A17,6,0.068,supported,input value 0.068 = 0.068
+A17,7,3856.5,supported,input value 3856.5 = 3856.5
+A17,8,3858.3,supported,input value 3858.3 = 3858.3
+A17,9,1.8,derived,|3858.3 - 3856.5| = 1.8
+A17,10,42.0,self_answer,
+A18,1,0.002,supported,input value 0.002 = 0.002
+A18,2,22.2,supported,input value 22.2 = 22.2
+A18,3,3882.5,supported,input value 3882.5 = 3882.5
+A18,4,3883.7,supported,input value 3883.7 = 3883.7
+A18,5,1.2,derived,|3883.7 - 3882.5| = 1.2
+A18,6,48.0,self_answer,
+A18,7,5.0,supported,input value 5 = 5
+A18,8,0.068,supported,input value 0.068 = 0.068
+A18,9,48.0,self_answer,
+A18,10,11.0,supported,input value 11 = 11
+A19,1,16.0,self_answer,
+A19,2,0.152,supported,input value 0.152 = 0.152
+A19,3,0.044,supported,input value 0.044 = 0.044
+A19,4,22.4,supported,input value 22.4 = 22.4
+A19,5,4159.7,supported,input value 4159.7 = 4159.7
+A19,6,4160.8,supported,input value 4160.8 = 4160.8
+A19,7,1.1,derived,|4159.7 - 4160.8| = 1.1
+A19,8,16.0,self_answer,
+A19,9,17.0,supported,input value 17 = 17
+A20,1,19.0,self_answer,
+A20,2,0.11,supported,input value 0.110 = 0.11
+A20,3,0.044,supported,input value 0.044 = 0.044
+A20,4,22.4,supported,input value 22.4 = 22.4
+A20,5,19.0,self_answer,
+A20,6,4208.6,supported,input value 4208.6 = 4208.6
+A20,7,4209.4,supported,input value 4209.4 = 4209.4
+A20,8,0.8,derived,16 x 0.0500 = 0.8
+A20,9,47.0,derived,|66 - 19| = 47
+A20,10,12.0,supported,input value 12 = 12

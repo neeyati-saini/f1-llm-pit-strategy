@@ -1,0 +1,38 @@
+race,driver,tier,fit_source,slope_decision_lap,slope_clamped,n_at_decision,slope_full_stint,n_full_stint,setup1_lap,actual_lap,slope_gap,underestimated,setup1_offset
+Japanese Grand Prix,ANT,clean,own_stint,0.0196277873070333,False,10,0.016260210056696537,29,39,31,-0.003367577250336762,False,8
+Japanese Grand Prix,NOR,clean,own_stint,0.0188277873070347,False,10,0.01660099304865825,19,39,21,-0.0022267942583764494,False,18
+Japanese Grand Prix,PIA,clean,own_stint,0.02816718124643,False,10,0.029409661779309537,18,36,20,0.0012424805328795363,True,16
+Japanese Grand Prix,RUS,clean,own_stint,0.0142883933676403,False,10,0.042737190159078384,17,42,19,0.028448796791438084,True,23
+Japanese Grand Prix,TSU,clean,compound_rate_after_negative_fit,0.0019308176100622,False,10,0.045525189904434465,21,48,23,0.04359437229437227,True,25
+Japanese Grand Prix,VER,clean,own_stint,0.0228217267009742,False,10,0.03390450182058899,19,38,21,0.01108277511961479,True,17
+Italian Grand Prix,ANT,clean,fallback_after_negative_fit,0.0486484385180043,False,10,-0.0002726011933561766,26,26,28,-0.04892103971136048,False,-2
+Italian Grand Prix,NOR,clean,fallback_after_negative_fit,0.0486484385180043,False,10,0.031526941641070644,44,26,46,-0.017121496876933658,False,-20
+Italian Grand Prix,PIA,clean,fallback_after_negative_fit,0.0486484385180043,False,10,0.00957750038465301,43,26,45,-0.03907093813335129,False,-19
+Italian Grand Prix,RUS,clean,fallback_after_negative_fit,0.0486484385180043,False,10,0.011090304789549576,25,26,27,-0.03755813372845473,False,-1
+Italian Grand Prix,TSU,clean,fallback_after_negative_fit,0.0486484385180043,False,10,0.02815875878653261,17,26,19,-0.020489679731471692,False,7
+Italian Grand Prix,VER,clean,fallback_after_negative_fit,0.0486484385180043,False,10,0.036616251783731686,35,26,37,-0.012032186734272615,False,-11
+Spanish Grand Prix,ANT,clean,own_stint,0.0654405594405606,False,12,0.09355087719298276,19,28,21,0.028110317752422162,True,7
+Spanish Grand Prix,NOR,clean,own_stint,0.0715034965034949,False,12,0.06820877192982404,19,28,21,-0.0032947245736708597,False,7
+Spanish Grand Prix,PIA,clean,own_stint,0.1515979020979003,False,12,0.09355563909774559,20,16,22,-0.05804226300015472,False,-6
+Spanish Grand Prix,RUS,clean,own_stint,0.1096188811188838,False,12,0.09781424148607039,18,19,20,-0.011804639632813418,False,-1
+Hungarian Grand Prix,ANT,clean,fallback_after_negative_fit,0.0486484385180043,False,13,0.007211278195488376,19,34,21,-0.041437160322515924,False,13
+Hungarian Grand Prix,NOR,clean,fallback_after_negative_fit,0.0486484385180043,False,13,0.02325221674876827,29,34,31,-0.025396221769236033,False,3
+Hungarian Grand Prix,PIA,clean,fallback_after_negative_fit,0.0486484385180043,False,13,-0.021161554621845775,16,34,18,-0.06980999313985008,False,16
+Hungarian Grand Prix,RUS,clean,fallback_after_negative_fit,0.0486484385180043,False,13,-0.01707282913165456,17,34,19,-0.06572126764965885,False,15
+Hungarian Grand Prix,TSU,clean,fallback_after_negative_fit,0.0486484385180043,False,13,-0.009828247088309853,18,34,20,-0.05847668560631415,False,14
+Abu Dhabi Grand Prix,ANT,clean,own_stint,0.0107329153605004,False,11,0.0644169076751919,30,47,32,0.053683992314691495,True,15
+Abu Dhabi Grand Prix,NOR,clean,own_stint,0.0321601880877757,False,11,0.04795589238348205,14,27,16,0.01579570429570635,True,11
+Abu Dhabi Grand Prix,PIA,clean,own_stint,0.0215783699059571,False,11,0.039084001116852625,39,41,41,0.017505631210895524,True,0
+Abu Dhabi Grand Prix,TSU,clean,own_stint,0.0741056426332315,False,11,0.05360689655172231,30,21,32,-0.020498746081509187,False,-11
+Abu Dhabi Grand Prix,VER,clean,own_stint,0.0662874608150475,False,11,0.05463161665920191,21,16,23,-0.011655844155845585,False,-7
+Saudi Arabian Grand Prix,ANT,adverse,fallback_after_negative_fit,0.0486484385180043,False,7,0.06271785714285656,15,27,19,0.01406941862485226,True,8
+Saudi Arabian Grand Prix,NOR,adverse,fallback_after_negative_fit,0.0439190601241637,False,7,-0.0207377085650735,30,25,34,-0.0646567686892372,False,-9
+Saudi Arabian Grand Prix,PIA,adverse,own_stint,0.0493571428571453,False,7,0.1014214285714278,15,27,19,0.0520642857142825,True,8
+Saudi Arabian Grand Prix,RUS,adverse,fallback_after_negative_fit,0.0486484385180043,False,7,0.09080882352941184,16,27,20,0.04216038501140754,True,7
+Saudi Arabian Grand Prix,VER,adverse,own_stint,0.0816071428571437,False,7,0.08010049019607533,17,18,21,-0.001506652661068364,False,-3
+United States Grand Prix,ANT,adverse,fallback_after_negative_fit,0.0486484385180043,False,8,-0.08275524076760953,27,28,31,-0.13140367928561383,False,-3
+United States Grand Prix,NOR,adverse,fallback_after_negative_fit,0.0486484385180043,False,7,0.03232946933346102,27,28,32,-0.01631896918454328,False,-4
+United States Grand Prix,PIA,adverse,own_stint,0.0100132488479266,False,7,0.05608089416695896,25,47,30,0.04606764531903236,True,17
+United States Grand Prix,RUS,adverse,own_stint,0.0094159928122201,False,8,0.048837604756877324,29,47,33,0.03942161194465722,True,14
+United States Grand Prix,TSU,adverse,fallback_after_negative_fit,0.0486484385180043,False,8,0.05954136826234641,25,28,29,0.010892929744342111,True,-1
+United States Grand Prix,VER,adverse,fallback_after_negative_fit,0.0486484385180043,False,7,0.06029639086560433,28,28,33,0.011647952347600028,True,-5

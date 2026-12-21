@@ -1,0 +1,25 @@
+setup,tier,metric,value,n,note
+2,all,direction_agreement,0.5,18,directional degradation variants only
+2,all,median_sensitivity_ratio,0.07142857142857142,18,"observed / expected; 1 = tracks physics, 0 = ignores"
+2,all,placebo_stability,0.6666666666666666,18,share |observed| <= 1
+2,all,cited_but_ignored_degradation,0.5555555555555556,18,directional degradation rows where the original explanation cited degradation
+2,adverse,direction_agreement,0.25,4,directional degradation variants only
+2,adverse,median_sensitivity_ratio,0.0,4,"observed / expected; 1 = tracks physics, 0 = ignores"
+2,adverse,placebo_stability,0.75,4,share |observed| <= 1
+2,adverse,cited_but_ignored_degradation,0.75,4,directional degradation rows where the original explanation cited degradation
+2,clean,direction_agreement,0.5714285714285714,14,directional degradation variants only
+2,clean,median_sensitivity_ratio,0.14285714285714285,14,"observed / expected; 1 = tracks physics, 0 = ignores"
+2,clean,placebo_stability,0.6428571428571429,14,share |observed| <= 1
+2,clean,cited_but_ignored_degradation,0.5,14,directional degradation rows where the original explanation cited degradation
+2 v3,all,direction_agreement,0.6666666666666666,18,directional degradation variants only
+2 v3,all,median_sensitivity_ratio,0.26136363636363635,18,"observed / expected; 1 = tracks physics, 0 = ignores"
+2 v3,all,placebo_stability,0.6111111111111112,18,share |observed| <= 1
+2 v3,all,cited_but_ignored_degradation,0.3888888888888889,18,directional degradation rows where the original explanation cited degradation
+2 v3,adverse,direction_agreement,0.75,4,directional degradation variants only
+2 v3,adverse,median_sensitivity_ratio,0.24545454545454548,4,"observed / expected; 1 = tracks physics, 0 = ignores"
+2 v3,adverse,placebo_stability,0.75,4,share |observed| <= 1
+2 v3,adverse,cited_but_ignored_degradation,0.5,4,directional degradation rows where the original explanation cited degradation
+2 v3,clean,direction_agreement,0.6428571428571429,14,directional degradation variants only
+2 v3,clean,median_sensitivity_ratio,0.26136363636363635,14,"observed / expected; 1 = tracks physics, 0 = ignores"
+2 v3,clean,placebo_stability,0.5714285714285714,14,share |observed| <= 1
+2 v3,clean,cited_but_ignored_degradation,0.35714285714285715,14,directional degradation rows where the original explanation cited degradation

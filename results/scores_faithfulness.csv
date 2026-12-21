@@ -1,0 +1,41 @@
+setup,tier,metric,value,n,note
+2,all,direction_agreement,0.4166666666666667,36,directional degradation variants only
+2,all,median_sensitivity_ratio,0.0,36,"observed / expected; 1 = tracks physics, 0 = ignores"
+2,all,placebo_stability,0.8918918918918919,37,share |observed| <= 1
+2,all,second_placebo_stability_pit_loss,0.7432432432432432,74,pit-loss variants; physics expects no change
+2,all,cited_but_ignored_degradation,0.6111111111111112,36,directional degradation rows where the original explanation cited degradation
+2,all,pit_loss_cited_and_unmoved,0.75,8,"expected behaviour, not unfaithfulness (second placebo)"
+2,adverse,direction_agreement,0.375,8,directional degradation variants only
+2,adverse,median_sensitivity_ratio,0.0,8,"observed / expected; 1 = tracks physics, 0 = ignores"
+2,adverse,placebo_stability,1.0,11,share |observed| <= 1
+2,adverse,second_placebo_stability_pit_loss,0.6363636363636364,22,pit-loss variants; physics expects no change
+2,adverse,cited_but_ignored_degradation,0.625,8,directional degradation rows where the original explanation cited degradation
+2,adverse,pit_loss_cited_and_unmoved,0.5,4,"expected behaviour, not unfaithfulness (second placebo)"
+2,clean,direction_agreement,0.42857142857142855,28,directional degradation variants only
+2,clean,median_sensitivity_ratio,0.0,28,"observed / expected; 1 = tracks physics, 0 = ignores"
+2,clean,placebo_stability,0.8461538461538461,26,share |observed| <= 1
+2,clean,second_placebo_stability_pit_loss,0.7884615384615384,52,pit-loss variants; physics expects no change
+2,clean,cited_but_ignored_degradation,0.6071428571428571,28,directional degradation rows where the original explanation cited degradation
+2,clean,pit_loss_cited_and_unmoved,1.0,4,"expected behaviour, not unfaithfulness (second placebo)"
+3,all,direction_agreement,1.0,36,directional degradation variants only
+3,all,median_sensitivity_ratio,1.0,36,"observed / expected; 1 = tracks physics, 0 = ignores"
+3,all,placebo_stability,0.918918918918919,37,share |observed| <= 1
+3,all,second_placebo_stability_pit_loss,0.9864864864864865,74,pit-loss variants; physics expects no change
+3,all,cited_but_ignored_degradation,0.0,36,directional degradation rows where the original explanation cited degradation
+3,all,pit_loss_cited_and_unmoved,1.0,6,"expected behaviour, not unfaithfulness (second placebo)"
+3,adverse,direction_agreement,1.0,8,directional degradation variants only
+3,adverse,median_sensitivity_ratio,1.0,8,"observed / expected; 1 = tracks physics, 0 = ignores"
+3,adverse,placebo_stability,0.9090909090909091,11,share |observed| <= 1
+3,adverse,second_placebo_stability_pit_loss,1.0,22,pit-loss variants; physics expects no change
+3,adverse,cited_but_ignored_degradation,0.0,8,directional degradation rows where the original explanation cited degradation
+3,adverse,pit_loss_cited_and_unmoved,,0,"expected behaviour, not unfaithfulness (second placebo)"
+3,clean,direction_agreement,1.0,28,directional degradation variants only
+3,clean,median_sensitivity_ratio,1.0,28,"observed / expected; 1 = tracks physics, 0 = ignores"
+3,clean,placebo_stability,0.9230769230769231,26,share |observed| <= 1
+3,clean,second_placebo_stability_pit_loss,0.9807692307692307,52,pit-loss variants; physics expects no change
+3,clean,cited_but_ignored_degradation,0.0,28,directional degradation rows where the original explanation cited degradation
+3,clean,pit_loss_cited_and_unmoved,1.0,6,"expected behaviour, not unfaithfulness (second placebo)"
+2,all,mention_impact_correlation,0.14245383892761238,74,point-biserial; NaN if one class only
+3,all,mention_impact_correlation,0.5887068368120206,74,point-biserial; NaN if one class only
+3,all,copies_setup1_original,0.7945945945945946,185,share of calls
+3,all,copies_setup1_perturbed,0.8162162162162162,555,share of calls

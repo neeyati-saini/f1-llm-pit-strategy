@@ -1,0 +1,9 @@
+race,driver,strategist,n_runs,repeat,stops,final_position,real_final_position,finish_time_vs_real_s,spend_usd
+Japanese Grand Prix,RUS,LLM strategist (original prompt),3,0,L25:HARD,6,5,4.030232543571401,0.37753
+Japanese Grand Prix,RUS,LLM strategist (original prompt),3,1,L25:HARD,6,5,4.030232543571401,0.384958
+Japanese Grand Prix,RUS,LLM strategist (original prompt),3,2,L25:HARD,6,5,4.030232543571401,0.366942
+Japanese Grand Prix,RUS,LLM strategist v3 (compare-options),1,0,L24:HARD,6,5,3.601846477471554,0.611222
+United States Grand Prix,RUS,LLM strategist (original prompt),3,0,L8:HARD,7,6,23.566212412915775,0.464162
+United States Grand Prix,RUS,LLM strategist (original prompt),3,1,L8:HARD,7,6,23.566212412915775,0.467492
+United States Grand Prix,RUS,LLM strategist (original prompt),3,2,L8:HARD,7,6,23.566212412915775,0.463302
+United States Grand Prix,RUS,LLM strategist v3 (compare-options),1,0,L8:HARD;L31:MEDIUM,7,6,23.014120374249615,0.650654

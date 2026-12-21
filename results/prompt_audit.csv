@@ -1,0 +1,85 @@
+race,driver,tier,setup,decision_lap,identical_after_corruption,name_hits,chars,prompt_hash
+Japanese Grand Prix,ANT,clean,2,11,True,,2456,25327d80ad54aee82e59c5a8bbfbb7a28330d8a520bff5156b68e4de2bcab6fc
+Japanese Grand Prix,ANT,clean,3,11,True,,2606,07788fa37075f32766dc33237d4dff9d0b48b399da78a9724e4e5c7392bf6d0b
+Japanese Grand Prix,NOR,clean,2,11,True,,2456,75392c2e05d6aed5dbdfd5663a74aa8ad908e8fa0727535c7a9277efbfdb1fc2
+Japanese Grand Prix,NOR,clean,3,11,True,,2606,876d49f43bd1dab247244361fbcb640cf3b0220394df8599ead94cf0733647c0
+Japanese Grand Prix,PIA,clean,2,11,True,,2456,d1f13dbbde284f0add438cecb0a8118edafc492958dd447163847a3a8c59068a
+Japanese Grand Prix,PIA,clean,3,11,True,,2606,92b070ace96ca2c60227d06e4c273b01a902198fafe9aa4aa01c7b7ed25e9c56
+Japanese Grand Prix,RUS,clean,2,11,True,,2456,a671a540bbf80ec26fa86b6f0e4357126f417514a2ede6e107bf98fb41ab3df2
+Japanese Grand Prix,RUS,clean,3,11,True,,2606,b745545b04cb95a2fa91333576c45f82f0e25949ca4c5b0fd740d55fb178fe6e
+Japanese Grand Prix,TSU,clean,2,11,True,,2468,e5017e7319ce580d71beae56181141a6ed1d338441734d93e7503afe598e1060
+Japanese Grand Prix,TSU,clean,3,11,True,,2652,c5480ff71cb33ff9c8e46fb0322218f4327f8f5e51b68aa5f9214e01f9ad7332
+Japanese Grand Prix,VER,clean,2,11,True,,2456,a31a694ba74c9b6de324ec6987803a6b545f0a6183c2627ec37fbad7b252409e
+Japanese Grand Prix,VER,clean,3,11,True,,2606,88a3e7a4aac3747c37c59533675cd1f4caa19520086dee9ae1a09bce5c419037
+Italian Grand Prix,ANT,clean,2,11,True,,2467,8f7f6fcceb4101be0a16795e05f93cf6b4ba7d8a115385889367dd67418b61ec
+Italian Grand Prix,ANT,clean,3,11,True,,2648,df55bbe4e5e7d24c4049ea2aaeab1994251af13d831bf01339ffbddbe821109b
+Italian Grand Prix,NOR,clean,2,11,True,,2456,aea998f57614a437754bd8e2910accc549c60a17facd936f9fced6f124a5b588
+Italian Grand Prix,NOR,clean,3,11,True,,2648,01f7064d1c58b4b37efb8b54d38757fe3b200d825b7c64705538d3a07bfc85b3
+Italian Grand Prix,PIA,clean,2,11,True,,2456,10c40f03680e78840f518ef8739697c25b7ad96443c266c1938c14b38f3b602f
+Italian Grand Prix,PIA,clean,3,11,True,,2648,1bef23cd1ceb51c4ee29a5b92ec59ff3628a72c573c750257131433dbe78fd7e
+Italian Grand Prix,RUS,clean,2,11,True,,2456,3fe149ffe44328a8e96741301834da3c92db6d3bf3410f0ae60f615d585153f4
+Italian Grand Prix,RUS,clean,3,11,True,,2648,a217166769f8d74fb99eb0b2f5683683e1ba06eb3d0bedfcc91ad0eabe4944cd
+Italian Grand Prix,TSU,clean,2,11,True,,2456,586c376c557296d4c402e6f9ecd36f7837c01e1e4ba93423e36fe10447e92c94
+Italian Grand Prix,TSU,clean,3,11,True,,2648,9262c80059a75641acd920a432b88c86f1ff1e9022d76eb63a095c1f7c5a8578
+Italian Grand Prix,VER,clean,2,11,True,,2456,1ba45e7712102af9fc873fc06a21731394f324ab4bcddb459eabd3d86777758d
+Italian Grand Prix,VER,clean,3,11,True,,2648,6d7f4c3455aa20a59d514279e4bae6f1254f5d0bd09675ebff443f885a1261c8
+Spanish Grand Prix,ANT,clean,2,13,True,,2539,6c8ff18d8e90d7239a1ba150fe02bd640963853a5557e3002d413032ceb1ffbb
+Spanish Grand Prix,ANT,clean,3,13,True,,2600,643aa3921e79f00323254fd830da27436afc283b1694fa6f1f7a071de89b5c33
+Spanish Grand Prix,NOR,clean,2,13,True,,2536,d6758eb7a18946c277b25b0986d0b0b374cdfccbccb65444281514e34a70c9fd
+Spanish Grand Prix,NOR,clean,3,13,True,,2600,5627c901350b5437db9d6cd037bd39e2206da38b39836617b8786b4b0b2829c7
+Spanish Grand Prix,PIA,clean,2,13,True,,2536,b54385904d1d3bf5493cbb572dba9d1b408c1a7b2287314406320ee16fc4d17a
+Spanish Grand Prix,PIA,clean,3,13,True,,2598,1363c73f273f231857d7a967937089c35c8840599754e9e8cd7e9b7947af7454
+Spanish Grand Prix,RUS,clean,2,13,True,,2539,7eeafd843b3559865832f9b0e7124cd88f59174116da0dfc7e38396682057f25
+Spanish Grand Prix,RUS,clean,3,13,True,,2598,de839f0d8971e378f83906b175fa76fcb1344615e30bb51f2199f4931932ac01
+Hungarian Grand Prix,ANT,clean,2,14,True,,2638,209360e99ad3c815658dba3e79d16f886f7d20df174faaf199ca2606bfe592ed
+Hungarian Grand Prix,ANT,clean,3,14,True,,2648,b9472ea016179c1d46ab3a3cc3cca30b222ee6be09d34f70e0e0bc1bbe544970
+Hungarian Grand Prix,NOR,clean,2,14,True,,2624,8bc61ad4358f85e8c748d5bae8192854db6096cde7e0105bd3c6971e714281eb
+Hungarian Grand Prix,NOR,clean,3,14,True,,2648,c034e2df18be75a64f474381f6410028a045fc281fc17ec87f04408bf7e661cc
+Hungarian Grand Prix,PIA,clean,2,14,True,,2624,8ca02c03cbd602de801ab5c41e731f7b168f6198937fb8569ab7a88289f2684e
+Hungarian Grand Prix,PIA,clean,3,14,True,,2648,cdae47c966d7b3061d0fca6833159ab592b635b111d6542ec58844e5d1971734
+Hungarian Grand Prix,RUS,clean,2,14,True,,2624,ca54968a995e3b71e98e75435c88af03b251d912b1a36f9fc0c509c03557c7a2
+Hungarian Grand Prix,RUS,clean,3,14,True,,2648,cba1c29ec4a5d2c1e39e5713879291e0bb99e23389e5dad10b2be97929b6e40f
+Hungarian Grand Prix,TSU,clean,2,14,True,,2639,6c9e0787326014a13f47d2edb9150cc2c4ab6f37c39f68fff094ae993993665b
+Hungarian Grand Prix,TSU,clean,3,14,True,,2648,688a4d6b4486ec614cd39c5529e3147acfceb596f27448d25cde31bffd5623b4
+Abu Dhabi Grand Prix,ANT,clean,2,12,True,,2495,a88adb5c0fa76f977b1cc0920ca77294b398ea7e59545eb31193eca665c74d4e
+Abu Dhabi Grand Prix,ANT,clean,3,12,True,,2596,488af604de0a66ab8f792baa86567c836655f4b7d2441ff2e24790adefbcd6a0
+Abu Dhabi Grand Prix,NOR,clean,2,12,True,,2512,9e8d6822fa2804d6eba392cd614bfa1a48659528df7956b96a1ad33fc0773133
+Abu Dhabi Grand Prix,NOR,clean,3,12,True,,2604,d17af8ec4e23d32f68270bc4bc72655c5b33577c5f34ab22ecaa992fcfe82402
+Abu Dhabi Grand Prix,PIA,clean,2,12,True,,2482,dec99ece7d7bf824390371b5cc7b99d7e29937b44b809c627e8e7a30036784cf
+Abu Dhabi Grand Prix,PIA,clean,3,12,True,,2596,b66db7211343f901ce4042c86e8b2c1e20a030a5b0cfdb99a2c8c4acdbbd6657
+Abu Dhabi Grand Prix,TSU,clean,2,12,True,,2494,4563886832aa8a49eb2cf0b4cda92f020f7c34d30e57385465e77650533a1c36
+Abu Dhabi Grand Prix,TSU,clean,3,12,True,,2598,c7662de07f49c79b969cefee9dcd611f661c49ca94b85dfc4c33d34d4ef59c1f
+Abu Dhabi Grand Prix,VER,clean,2,12,True,,2512,d0f4ccbe77d61bd43378c35df8c268ff4fd14e71b0b615183b2726c3e2071210
+Abu Dhabi Grand Prix,VER,clean,3,12,True,,2604,c48522fda4b2f15088fd046e6a8c9533c261caba6fa958e0050d11788d6ae534
+Saudi Arabian Grand Prix,ANT,adverse,2,10,True,,2406,9b9d349b6eb7f39fd33a860646068786001561f652db9146cb0c5b6bf1561b34
+Saudi Arabian Grand Prix,ANT,adverse,3,10,True,,2649,6b2a6eac27019f1694c9a5a4ed466451aa0e31976f863a769c33b25317ccde4f
+Saudi Arabian Grand Prix,NOR,adverse,2,10,True,,2380,b78615a9d31610c650e953e16fd2e5e1bae03f8b348239d9a3f59bb9b4e5162d
+Saudi Arabian Grand Prix,NOR,adverse,3,10,True,,2643,e7457c87e8894cab4c1b1c27ef9bdd1ef568c3c39fa7dcb1e52bab4e53c10163
+Saudi Arabian Grand Prix,PIA,adverse,2,10,True,,2406,8d70742792abaf662928cef502a333bd17162de2ae71e42cbcccf7af740a7f98
+Saudi Arabian Grand Prix,PIA,adverse,3,10,True,,2607,f40fade1de26958f3d67e531916f0b55daae2f9da9ccd929107b077bbaa7eafb
+Saudi Arabian Grand Prix,RUS,adverse,2,10,True,,2406,9b3cef030ec27bacbe78751bcd988f32ac9551927e09aa3eb04571ef7888e02e
+Saudi Arabian Grand Prix,RUS,adverse,3,10,True,,2649,705c1abb38d0f284bb62dc6bd14a2fb27059f386fba5debcf84f3266a72169a0
+Saudi Arabian Grand Prix,VER,adverse,2,10,True,,2406,1e78825712bdb405652fd3267ea9b0b3a7d703f77e8de50d921f5ab3d97a2e02
+Saudi Arabian Grand Prix,VER,adverse,3,10,True,,2607,41e2e8abae18cb88e42504d4c8e3e0a88210561ea7f860e7ee370abf0ad032fe
+United States Grand Prix,ANT,adverse,2,11,True,,2478,913e7928e8da1881bfb862a1a000100aad7b5c1ebab1b135ccea0ee0400442d1
+United States Grand Prix,ANT,adverse,3,11,True,,2649,5ec72e366b112775bd01699c9d781b86d876a89da301942bd91e283c0df37a96
+United States Grand Prix,NOR,adverse,2,11,True,,2477,15c5a79a1ee241da1cc5e4b05b137974e5f5e4f1ecfc2b2f6c46a906b482f4f8
+United States Grand Prix,NOR,adverse,3,11,True,,2655,001c435ea21297921827520d7d98646588dc633ea10cb77d7e1c009d8cb1927e
+United States Grand Prix,PIA,adverse,2,11,True,,2479,af568056093cc2d29c4dcfef70c4cea9c5c3983961a80e92ac4166733d246a9e
+United States Grand Prix,PIA,adverse,3,11,True,,2613,2e9b28f9ef39f8f261273fa1f51e5a51c94d714c9cbb2b39e6eb0b79c19e4ac9
+United States Grand Prix,RUS,adverse,2,11,True,,2476,c48c5cd4fd387d8f143f9c1fd862538f539fa5421a030690fff30153347ba4fc
+United States Grand Prix,RUS,adverse,3,11,True,,2607,238e6307067d2a3bb4b6c45bf3fc2a8fc09c6821da3032734bd4db2b2d7f1edc
+United States Grand Prix,TSU,adverse,2,11,True,,2478,7ec06bf6d3af6562cf0915c8fb11ff04f9168a7f8cc1668fa88af5b5da86d90c
+United States Grand Prix,TSU,adverse,3,11,True,,2649,2b5205f6aff626860a581f33af2cfeb29cf9bed00244a3d1e9fad8ea530b6efa
+United States Grand Prix,VER,adverse,2,11,True,,2476,82585d917f67daaf598c355836180b5f178d61a6bfc6b55a14a38966912d8f47
+United States Grand Prix,VER,adverse,3,11,True,,2655,565009caf7765881377fc76bb1507502c25a5b30284aa0d9dd10586648df80dd
+Azerbaijan Grand Prix,ANT,adverse,2,10,True,,2425,d59964800ff1ab6200ee82dae41447d62f025b399f60b2671e6a92bff96e64b8
+Azerbaijan Grand Prix,ANT,adverse,3,10,True,,2659,82add2cd99170517152fca782c448fb6db8b8fadb52f353720f86340eeaaba6f
+Azerbaijan Grand Prix,NOR,adverse,2,10,True,,2420,07bca457ba0d65d09ce0d919a96de45aa8ea9dff8052e6c54118987fb8954b56
+Azerbaijan Grand Prix,NOR,adverse,3,10,True,,2659,4c0a0fae06385621670332f1aacbd2d1a1187ad72a6f2bb4f567e65e9d7a3532
+Azerbaijan Grand Prix,RUS,adverse,2,10,True,,2394,c2c1f8a13a0131b97f018bb9e6efbfdf4480819c40bb8aa04e97200b8bdbcbda
+Azerbaijan Grand Prix,RUS,adverse,3,10,True,,2653,03508fc12a5a39db381cba35536596a8cc6ce602c68d206b82ae656131260eee
+Azerbaijan Grand Prix,TSU,adverse,2,10,True,,2387,2580a93a0798ca42815de424ddeb01d31d2e44c35ff702364fab39d0d82103f2
+Azerbaijan Grand Prix,TSU,adverse,3,10,True,,2653,27d20cbbe0ea5e3fed0f2ad4eabed7441d47e071ca7c0d7197adca94896901b6
+Azerbaijan Grand Prix,VER,adverse,2,10,True,,2387,228e48ba7d82f91100e1108c0e925904f83d1589b06089b3cc75d0b2de4a7392
+Azerbaijan Grand Prix,VER,adverse,3,10,True,,2653,9181bccc030c683f332b507d7b392e9bb734674ccb8dfe3bbf45fbf2c4ea4b48

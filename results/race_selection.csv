@@ -1,0 +1,25 @@
+event,round,total_laps,decision_lap,n_pairs,adverse_share,two_plus_share,sc_laps,vsc_laps,red_laps,rain,wet_tyres,role
+Australian Grand Prix,1,57,11,0,,1.0,22,0,0,True,True,
+Chinese Grand Prix,2,56,11,2,0.0,0.25,0,0,0,False,False,
+Japanese Grand Prix,3,53,11,6,0.0,0.05,0,0,0,False,False,low_deg
+Bahrain Grand Prix,4,57,11,0,,1.0,4,0,0,False,False,
+Saudi Arabian Grand Prix,5,50,10,5,1.0,0.05555555555555555,3,0,0,False,False,adverse_scored
+Miami Grand Prix,6,57,11,0,,0.0,0,9,0,True,False,
+Emilia Romagna Grand Prix,7,63,13,4,0.75,0.8888888888888888,9,4,0,False,False,
+Monaco Grand Prix,8,78,16,4,1.0,1.0,0,4,0,False,False,
+Spanish Grand Prix,9,66,13,4,0.0,1.0,7,0,0,False,False,high_deg
+Canadian Grand Prix,10,70,14,2,0.0,1.0,5,0,0,False,False,
+Austrian Grand Prix,11,70,14,4,1.0,0.875,3,0,0,False,False,
+British Grand Prix,12,52,10,0,,1.0,9,7,0,True,True,
+Belgian Grand Prix,13,44,9,2,1.0,0.3,4,0,0,False,True,
+Hungarian Grand Prix,14,70,14,5,0.0,0.47368421052631576,0,0,0,False,False,high_deg
+Dutch Grand Prix,15,72,14,6,0.8333333333333334,0.8235294117647058,15,3,0,False,False,
+Italian Grand Prix,16,53,11,6,0.0,0.0,0,0,0,False,False,low_deg
+Azerbaijan Grand Prix,17,51,10,5,1.0,0.10526315789473684,4,0,0,False,False,stress_test
+Singapore Grand Prix,18,62,12,5,0.0,0.15,0,0,0,False,False,
+United States Grand Prix,19,56,11,6,1.0,0.10526315789473684,0,4,0,False,False,adverse_scored
+Mexico City Grand Prix,20,71,14,6,0.0,0.375,0,4,0,False,False,
+São Paulo Grand Prix,21,71,14,4,1.0,0.8823529411764706,4,3,0,False,False,
+Las Vegas Grand Prix,22,50,10,4,1.0,0.13333333333333333,0,5,0,False,False,
+Qatar Grand Prix,23,57,11,2,1.0,1.0,4,0,0,False,False,
+Abu Dhabi Grand Prix,24,58,12,5,0.0,0.35,0,0,0,False,False,normal

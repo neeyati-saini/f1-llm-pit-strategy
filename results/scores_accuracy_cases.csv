@@ -1,0 +1,519 @@
+race,race_slug,driver,tier,decision_lap,actual_lap,window_lo,window_median,window_hi,window_reliable,hindsight_lap,setup,basis,repeat,pit_lap,abs_err,inside_window,window_dist,hindsight_abs_err
+Japanese Grand Prix,japanese_grand_prix,ANT,clean,11,31,21.0,23.0,24.5,True,22.0,0,deterministic,0,17.0,14.0,0.0,6.0,5.0
+Japanese Grand Prix,japanese_grand_prix,NOR,clean,11,21,21.0,23.0,24.5,True,22.0,0,deterministic,0,17.0,4.0,0.0,6.0,5.0
+Japanese Grand Prix,japanese_grand_prix,PIA,clean,11,20,21.0,23.0,24.5,True,12.0,0,deterministic,0,17.0,3.0,0.0,6.0,5.0
+Japanese Grand Prix,japanese_grand_prix,RUS,clean,11,19,21.0,23.0,24.5,True,12.0,0,deterministic,0,17.0,2.0,0.0,6.0,5.0
+Japanese Grand Prix,japanese_grand_prix,TSU,clean,11,23,21.0,23.0,24.5,True,12.0,0,deterministic,0,17.0,6.0,0.0,6.0,5.0
+Japanese Grand Prix,japanese_grand_prix,VER,clean,11,21,21.0,23.0,24.5,True,18.0,0,deterministic,0,17.0,4.0,0.0,6.0,1.0
+Italian Grand Prix,italian_grand_prix,ANT,clean,11,28,20.0,30.0,37.0,True,40.0,0,deterministic,0,17.0,11.0,0.0,13.0,23.0
+Italian Grand Prix,italian_grand_prix,NOR,clean,11,46,20.0,30.0,37.0,True,35.0,0,deterministic,0,17.0,29.0,0.0,13.0,18.0
+Italian Grand Prix,italian_grand_prix,PIA,clean,11,45,20.0,30.0,37.0,True,48.0,0,deterministic,0,17.0,28.0,0.0,13.0,31.0
+Italian Grand Prix,italian_grand_prix,RUS,clean,11,27,20.0,30.0,37.0,True,31.0,0,deterministic,0,17.0,10.0,0.0,13.0,14.0
+Italian Grand Prix,italian_grand_prix,TSU,clean,11,19,20.0,30.0,37.0,True,32.0,0,deterministic,0,17.0,2.0,0.0,13.0,15.0
+Italian Grand Prix,italian_grand_prix,VER,clean,11,37,20.0,30.0,37.0,True,33.0,0,deterministic,0,17.0,20.0,0.0,13.0,16.0
+Spanish Grand Prix,spanish_grand_prix,ANT,clean,13,21,10.75,16.5,19.75,True,19.0,0,deterministic,0,15.0,6.0,1.0,1.5,4.0
+Spanish Grand Prix,spanish_grand_prix,NOR,clean,13,21,10.75,16.5,19.75,True,23.0,0,deterministic,0,18.0,3.0,1.0,1.5,5.0
+Spanish Grand Prix,spanish_grand_prix,PIA,clean,13,22,10.75,16.5,19.75,True,20.0,0,deterministic,0,18.0,4.0,1.0,1.5,2.0
+Spanish Grand Prix,spanish_grand_prix,RUS,clean,13,20,10.75,16.5,19.75,True,18.0,0,deterministic,0,15.0,5.0,1.0,1.5,3.0
+Hungarian Grand Prix,hungarian_grand_prix,ANT,clean,14,21,18.5,21.0,34.5,True,32.0,0,deterministic,0,17.0,4.0,0.0,4.0,15.0
+Hungarian Grand Prix,hungarian_grand_prix,NOR,clean,14,31,18.5,21.0,34.5,True,35.0,0,deterministic,0,17.0,14.0,0.0,4.0,18.0
+Hungarian Grand Prix,hungarian_grand_prix,PIA,clean,14,18,18.5,21.0,34.5,True,29.0,0,deterministic,0,17.0,1.0,0.0,4.0,12.0
+Hungarian Grand Prix,hungarian_grand_prix,RUS,clean,14,19,18.5,21.0,34.5,True,29.0,0,deterministic,0,17.0,2.0,0.0,4.0,12.0
+Hungarian Grand Prix,hungarian_grand_prix,TSU,clean,14,20,18.5,21.0,34.5,True,26.0,0,deterministic,0,17.0,3.0,0.0,4.0,9.0
+Abu Dhabi Grand Prix,abu_dhabi_grand_prix,ANT,clean,12,32,32.0,36.5,41.25,False,33.0,0,deterministic,0,41.0,9.0,,,8.0
+Abu Dhabi Grand Prix,abu_dhabi_grand_prix,NOR,clean,12,16,14.0,16.0,18.0,True,13.0,0,deterministic,0,17.0,1.0,1.0,1.0,4.0
+Abu Dhabi Grand Prix,abu_dhabi_grand_prix,PIA,clean,12,41,32.0,36.5,41.25,False,41.0,0,deterministic,0,41.0,0.0,,,0.0
+Abu Dhabi Grand Prix,abu_dhabi_grand_prix,TSU,clean,12,32,32.0,36.5,41.25,False,37.0,0,deterministic,0,41.0,9.0,,,4.0
+Abu Dhabi Grand Prix,abu_dhabi_grand_prix,VER,clean,12,23,14.0,16.0,18.0,True,29.0,0,deterministic,0,17.0,6.0,1.0,1.0,12.0
+Saudi Arabian Grand Prix,saudi_arabian_grand_prix,ANT,adverse,10,19,,,,False,,0,deterministic,0,17.0,2.0,,,
+Saudi Arabian Grand Prix,saudi_arabian_grand_prix,NOR,adverse,10,34,,,,False,,0,deterministic,0,41.0,7.0,,,
+Saudi Arabian Grand Prix,saudi_arabian_grand_prix,PIA,adverse,10,19,,,,False,,0,deterministic,0,17.0,2.0,,,
+Saudi Arabian Grand Prix,saudi_arabian_grand_prix,RUS,adverse,10,20,,,,False,,0,deterministic,0,17.0,3.0,,,
+Saudi Arabian Grand Prix,saudi_arabian_grand_prix,VER,adverse,10,21,,,,False,,0,deterministic,0,17.0,4.0,,,
+United States Grand Prix,united_states_grand_prix,ANT,adverse,11,31,,,,False,,0,deterministic,0,17.0,14.0,,,
+United States Grand Prix,united_states_grand_prix,NOR,adverse,11,32,,,,False,,0,deterministic,0,17.0,15.0,,,
+United States Grand Prix,united_states_grand_prix,PIA,adverse,11,30,,,,False,,0,deterministic,0,17.0,13.0,,,
+United States Grand Prix,united_states_grand_prix,RUS,adverse,11,33,,,,False,,0,deterministic,0,17.0,16.0,,,
+United States Grand Prix,united_states_grand_prix,TSU,adverse,11,29,,,,False,,0,deterministic,0,17.0,12.0,,,
+United States Grand Prix,united_states_grand_prix,VER,adverse,11,33,,,,False,,0,deterministic,0,17.0,16.0,,,
+Japanese Grand Prix,japanese_grand_prix,ANT,clean,11,31,21.0,23.0,24.5,True,22.0,1,deterministic,0,39.0,8.0,0.0,16.0,17.0
+Japanese Grand Prix,japanese_grand_prix,NOR,clean,11,21,21.0,23.0,24.5,True,22.0,1,deterministic,0,39.0,18.0,0.0,16.0,17.0
+Japanese Grand Prix,japanese_grand_prix,PIA,clean,11,20,21.0,23.0,24.5,True,12.0,1,deterministic,0,36.0,16.0,0.0,13.0,24.0
+Japanese Grand Prix,japanese_grand_prix,RUS,clean,11,19,21.0,23.0,24.5,True,12.0,1,deterministic,0,42.0,23.0,0.0,19.0,30.0
+Japanese Grand Prix,japanese_grand_prix,TSU,clean,11,23,21.0,23.0,24.5,True,12.0,1,deterministic,0,48.0,25.0,0.0,25.0,36.0
+Japanese Grand Prix,japanese_grand_prix,VER,clean,11,21,21.0,23.0,24.5,True,18.0,1,deterministic,0,38.0,17.0,0.0,15.0,20.0
+Italian Grand Prix,italian_grand_prix,ANT,clean,11,28,20.0,30.0,37.0,True,40.0,1,deterministic,0,26.0,2.0,1.0,4.0,14.0
+Italian Grand Prix,italian_grand_prix,NOR,clean,11,46,20.0,30.0,37.0,True,35.0,1,deterministic,0,26.0,20.0,1.0,4.0,9.0
+Italian Grand Prix,italian_grand_prix,PIA,clean,11,45,20.0,30.0,37.0,True,48.0,1,deterministic,0,26.0,19.0,1.0,4.0,22.0
+Italian Grand Prix,italian_grand_prix,RUS,clean,11,27,20.0,30.0,37.0,True,31.0,1,deterministic,0,26.0,1.0,1.0,4.0,5.0
+Italian Grand Prix,italian_grand_prix,TSU,clean,11,19,20.0,30.0,37.0,True,32.0,1,deterministic,0,26.0,7.0,1.0,4.0,6.0
+Italian Grand Prix,italian_grand_prix,VER,clean,11,37,20.0,30.0,37.0,True,33.0,1,deterministic,0,26.0,11.0,1.0,4.0,7.0
+Spanish Grand Prix,spanish_grand_prix,ANT,clean,13,21,10.75,16.5,19.75,True,19.0,1,deterministic,0,28.0,7.0,0.0,11.5,9.0
+Spanish Grand Prix,spanish_grand_prix,NOR,clean,13,21,10.75,16.5,19.75,True,23.0,1,deterministic,0,28.0,7.0,0.0,11.5,5.0
+Spanish Grand Prix,spanish_grand_prix,PIA,clean,13,22,10.75,16.5,19.75,True,20.0,1,deterministic,0,16.0,6.0,1.0,0.5,4.0
+Spanish Grand Prix,spanish_grand_prix,RUS,clean,13,20,10.75,16.5,19.75,True,18.0,1,deterministic,0,19.0,1.0,1.0,2.5,1.0
+Hungarian Grand Prix,hungarian_grand_prix,ANT,clean,14,21,18.5,21.0,34.5,True,32.0,1,deterministic,0,34.0,13.0,1.0,13.0,2.0
+Hungarian Grand Prix,hungarian_grand_prix,NOR,clean,14,31,18.5,21.0,34.5,True,35.0,1,deterministic,0,34.0,3.0,1.0,13.0,1.0
+Hungarian Grand Prix,hungarian_grand_prix,PIA,clean,14,18,18.5,21.0,34.5,True,29.0,1,deterministic,0,34.0,16.0,1.0,13.0,5.0
+Hungarian Grand Prix,hungarian_grand_prix,RUS,clean,14,19,18.5,21.0,34.5,True,29.0,1,deterministic,0,34.0,15.0,1.0,13.0,5.0
+Hungarian Grand Prix,hungarian_grand_prix,TSU,clean,14,20,18.5,21.0,34.5,True,26.0,1,deterministic,0,34.0,14.0,1.0,13.0,8.0
+Abu Dhabi Grand Prix,abu_dhabi_grand_prix,ANT,clean,12,32,32.0,36.5,41.25,False,33.0,1,deterministic,0,47.0,15.0,,,14.0
+Abu Dhabi Grand Prix,abu_dhabi_grand_prix,NOR,clean,12,16,14.0,16.0,18.0,True,13.0,1,deterministic,0,27.0,11.0,0.0,11.0,14.0
+Abu Dhabi Grand Prix,abu_dhabi_grand_prix,PIA,clean,12,41,32.0,36.5,41.25,False,41.0,1,deterministic,0,41.0,0.0,,,0.0
+Abu Dhabi Grand Prix,abu_dhabi_grand_prix,TSU,clean,12,32,32.0,36.5,41.25,False,37.0,1,deterministic,0,21.0,11.0,,,16.0
+Abu Dhabi Grand Prix,abu_dhabi_grand_prix,VER,clean,12,23,14.0,16.0,18.0,True,29.0,1,deterministic,0,16.0,7.0,1.0,0.0,13.0
+Saudi Arabian Grand Prix,saudi_arabian_grand_prix,ANT,adverse,10,19,,,,False,,1,deterministic,0,27.0,8.0,,,
+Saudi Arabian Grand Prix,saudi_arabian_grand_prix,NOR,adverse,10,34,,,,False,,1,deterministic,0,25.0,9.0,,,
+Saudi Arabian Grand Prix,saudi_arabian_grand_prix,PIA,adverse,10,19,,,,False,,1,deterministic,0,27.0,8.0,,,
+Saudi Arabian Grand Prix,saudi_arabian_grand_prix,RUS,adverse,10,20,,,,False,,1,deterministic,0,27.0,7.0,,,
+Saudi Arabian Grand Prix,saudi_arabian_grand_prix,VER,adverse,10,21,,,,False,,1,deterministic,0,18.0,3.0,,,
+United States Grand Prix,united_states_grand_prix,ANT,adverse,11,31,,,,False,,1,deterministic,0,28.0,3.0,,,
+United States Grand Prix,united_states_grand_prix,NOR,adverse,11,32,,,,False,,1,deterministic,0,28.0,4.0,,,
+United States Grand Prix,united_states_grand_prix,PIA,adverse,11,30,,,,False,,1,deterministic,0,47.0,17.0,,,
+United States Grand Prix,united_states_grand_prix,RUS,adverse,11,33,,,,False,,1,deterministic,0,47.0,14.0,,,
+United States Grand Prix,united_states_grand_prix,TSU,adverse,11,29,,,,False,,1,deterministic,0,28.0,1.0,,,
+United States Grand Prix,united_states_grand_prix,VER,adverse,11,33,,,,False,,1,deterministic,0,28.0,5.0,,,
+japanese_grand_prix,japanese_grand_prix,ANT,clean,11,31,21.0,23.0,24.5,True,22.0,2,call,0,23.0,8.0,1.0,0.0,1.0
+japanese_grand_prix,japanese_grand_prix,ANT,clean,11,31,21.0,23.0,24.5,True,22.0,2,call,1,22.0,9.0,1.0,1.0,0.0
+japanese_grand_prix,japanese_grand_prix,ANT,clean,11,31,21.0,23.0,24.5,True,22.0,2,call,2,25.0,6.0,0.0,2.0,3.0
+japanese_grand_prix,japanese_grand_prix,ANT,clean,11,31,21.0,23.0,24.5,True,22.0,2,call,3,20.0,11.0,0.0,3.0,2.0
+japanese_grand_prix,japanese_grand_prix,ANT,clean,11,31,21.0,23.0,24.5,True,22.0,2,call,4,24.0,7.0,1.0,1.0,2.0
+japanese_grand_prix,japanese_grand_prix,ANT,clean,11,31,21.0,23.0,24.5,True,22.0,3,call,0,39.0,8.0,0.0,16.0,17.0
+japanese_grand_prix,japanese_grand_prix,ANT,clean,11,31,21.0,23.0,24.5,True,22.0,3,call,1,39.0,8.0,0.0,16.0,17.0
+japanese_grand_prix,japanese_grand_prix,ANT,clean,11,31,21.0,23.0,24.5,True,22.0,3,call,2,39.0,8.0,0.0,16.0,17.0
+japanese_grand_prix,japanese_grand_prix,ANT,clean,11,31,21.0,23.0,24.5,True,22.0,3,call,3,38.0,7.0,0.0,15.0,16.0
+japanese_grand_prix,japanese_grand_prix,ANT,clean,11,31,21.0,23.0,24.5,True,22.0,3,call,4,39.0,8.0,0.0,16.0,17.0
+japanese_grand_prix,japanese_grand_prix,NOR,clean,11,21,21.0,23.0,24.5,True,22.0,2,call,0,22.0,1.0,1.0,1.0,0.0
+japanese_grand_prix,japanese_grand_prix,NOR,clean,11,21,21.0,23.0,24.5,True,22.0,2,call,1,25.0,4.0,0.0,2.0,3.0
+japanese_grand_prix,japanese_grand_prix,NOR,clean,11,21,21.0,23.0,24.5,True,22.0,2,call,2,26.0,5.0,0.0,3.0,4.0
+japanese_grand_prix,japanese_grand_prix,NOR,clean,11,21,21.0,23.0,24.5,True,22.0,2,call,3,24.0,3.0,1.0,1.0,2.0
+japanese_grand_prix,japanese_grand_prix,NOR,clean,11,21,21.0,23.0,24.5,True,22.0,2,call,4,24.0,3.0,1.0,1.0,2.0
+japanese_grand_prix,japanese_grand_prix,NOR,clean,11,21,21.0,23.0,24.5,True,22.0,3,call,0,39.0,18.0,0.0,16.0,17.0
+japanese_grand_prix,japanese_grand_prix,NOR,clean,11,21,21.0,23.0,24.5,True,22.0,3,call,1,39.0,18.0,0.0,16.0,17.0
+japanese_grand_prix,japanese_grand_prix,NOR,clean,11,21,21.0,23.0,24.5,True,22.0,3,call,2,39.0,18.0,0.0,16.0,17.0
+japanese_grand_prix,japanese_grand_prix,NOR,clean,11,21,21.0,23.0,24.5,True,22.0,3,call,3,39.0,18.0,0.0,16.0,17.0
+japanese_grand_prix,japanese_grand_prix,NOR,clean,11,21,21.0,23.0,24.5,True,22.0,3,call,4,39.0,18.0,0.0,16.0,17.0
+japanese_grand_prix,japanese_grand_prix,PIA,clean,11,20,21.0,23.0,24.5,True,12.0,2,call,0,23.0,3.0,1.0,0.0,11.0
+japanese_grand_prix,japanese_grand_prix,PIA,clean,11,20,21.0,23.0,24.5,True,12.0,2,call,1,22.0,2.0,1.0,1.0,10.0
+japanese_grand_prix,japanese_grand_prix,PIA,clean,11,20,21.0,23.0,24.5,True,12.0,2,call,2,22.0,2.0,1.0,1.0,10.0
+japanese_grand_prix,japanese_grand_prix,PIA,clean,11,20,21.0,23.0,24.5,True,12.0,2,call,3,24.0,4.0,1.0,1.0,12.0
+japanese_grand_prix,japanese_grand_prix,PIA,clean,11,20,21.0,23.0,24.5,True,12.0,2,call,4,25.0,5.0,0.0,2.0,13.0
+japanese_grand_prix,japanese_grand_prix,PIA,clean,11,20,21.0,23.0,24.5,True,12.0,3,call,0,34.0,14.0,0.0,11.0,22.0
+japanese_grand_prix,japanese_grand_prix,PIA,clean,11,20,21.0,23.0,24.5,True,12.0,3,call,1,34.0,14.0,0.0,11.0,22.0
+japanese_grand_prix,japanese_grand_prix,PIA,clean,11,20,21.0,23.0,24.5,True,12.0,3,call,2,36.0,16.0,0.0,13.0,24.0
+japanese_grand_prix,japanese_grand_prix,PIA,clean,11,20,21.0,23.0,24.5,True,12.0,3,call,3,36.0,16.0,0.0,13.0,24.0
+japanese_grand_prix,japanese_grand_prix,PIA,clean,11,20,21.0,23.0,24.5,True,12.0,3,call,4,34.0,14.0,0.0,11.0,22.0
+japanese_grand_prix,japanese_grand_prix,RUS,clean,11,19,21.0,23.0,24.5,True,12.0,2,call,0,22.0,3.0,1.0,1.0,10.0
+japanese_grand_prix,japanese_grand_prix,RUS,clean,11,19,21.0,23.0,24.5,True,12.0,2,call,1,24.0,5.0,1.0,1.0,12.0
+japanese_grand_prix,japanese_grand_prix,RUS,clean,11,19,21.0,23.0,24.5,True,12.0,2,call,2,24.0,5.0,1.0,1.0,12.0
+japanese_grand_prix,japanese_grand_prix,RUS,clean,11,19,21.0,23.0,24.5,True,12.0,2,call,3,22.0,3.0,1.0,1.0,10.0
+japanese_grand_prix,japanese_grand_prix,RUS,clean,11,19,21.0,23.0,24.5,True,12.0,2,call,4,23.0,4.0,1.0,0.0,11.0
+japanese_grand_prix,japanese_grand_prix,RUS,clean,11,19,21.0,23.0,24.5,True,12.0,3,call,0,42.0,23.0,0.0,19.0,30.0
+japanese_grand_prix,japanese_grand_prix,RUS,clean,11,19,21.0,23.0,24.5,True,12.0,3,call,1,42.0,23.0,0.0,19.0,30.0
+japanese_grand_prix,japanese_grand_prix,RUS,clean,11,19,21.0,23.0,24.5,True,12.0,3,call,2,42.0,23.0,0.0,19.0,30.0
+japanese_grand_prix,japanese_grand_prix,RUS,clean,11,19,21.0,23.0,24.5,True,12.0,3,call,3,42.0,23.0,0.0,19.0,30.0
+japanese_grand_prix,japanese_grand_prix,RUS,clean,11,19,21.0,23.0,24.5,True,12.0,3,call,4,36.0,17.0,0.0,13.0,24.0
+japanese_grand_prix,japanese_grand_prix,TSU,clean,11,23,21.0,23.0,24.5,True,12.0,2,call,0,24.0,1.0,1.0,1.0,12.0
+japanese_grand_prix,japanese_grand_prix,TSU,clean,11,23,21.0,23.0,24.5,True,12.0,2,call,1,25.0,2.0,0.0,2.0,13.0
+japanese_grand_prix,japanese_grand_prix,TSU,clean,11,23,21.0,23.0,24.5,True,12.0,2,call,2,22.0,1.0,1.0,1.0,10.0
+japanese_grand_prix,japanese_grand_prix,TSU,clean,11,23,21.0,23.0,24.5,True,12.0,2,call,3,24.0,1.0,1.0,1.0,12.0
+japanese_grand_prix,japanese_grand_prix,TSU,clean,11,23,21.0,23.0,24.5,True,12.0,2,call,4,24.0,1.0,1.0,1.0,12.0
+japanese_grand_prix,japanese_grand_prix,TSU,clean,11,23,21.0,23.0,24.5,True,12.0,3,call,0,48.0,25.0,0.0,25.0,36.0
+japanese_grand_prix,japanese_grand_prix,TSU,clean,11,23,21.0,23.0,24.5,True,12.0,3,call,1,48.0,25.0,0.0,25.0,36.0
+japanese_grand_prix,japanese_grand_prix,TSU,clean,11,23,21.0,23.0,24.5,True,12.0,3,call,2,46.0,23.0,0.0,23.0,34.0
+japanese_grand_prix,japanese_grand_prix,TSU,clean,11,23,21.0,23.0,24.5,True,12.0,3,call,3,48.0,25.0,0.0,25.0,36.0
+japanese_grand_prix,japanese_grand_prix,TSU,clean,11,23,21.0,23.0,24.5,True,12.0,3,call,4,40.0,17.0,0.0,17.0,28.0
+japanese_grand_prix,japanese_grand_prix,VER,clean,11,21,21.0,23.0,24.5,True,18.0,2,call,0,24.0,3.0,1.0,1.0,6.0
+japanese_grand_prix,japanese_grand_prix,VER,clean,11,21,21.0,23.0,24.5,True,18.0,2,call,1,23.0,2.0,1.0,0.0,5.0
+japanese_grand_prix,japanese_grand_prix,VER,clean,11,21,21.0,23.0,24.5,True,18.0,2,call,2,25.0,4.0,0.0,2.0,7.0
+japanese_grand_prix,japanese_grand_prix,VER,clean,11,21,21.0,23.0,24.5,True,18.0,2,call,3,24.0,3.0,1.0,1.0,6.0
+japanese_grand_prix,japanese_grand_prix,VER,clean,11,21,21.0,23.0,24.5,True,18.0,2,call,4,24.0,3.0,1.0,1.0,6.0
+japanese_grand_prix,japanese_grand_prix,VER,clean,11,21,21.0,23.0,24.5,True,18.0,3,call,0,36.0,15.0,0.0,13.0,18.0
+japanese_grand_prix,japanese_grand_prix,VER,clean,11,21,21.0,23.0,24.5,True,18.0,3,call,1,38.0,17.0,0.0,15.0,20.0
+japanese_grand_prix,japanese_grand_prix,VER,clean,11,21,21.0,23.0,24.5,True,18.0,3,call,2,36.0,15.0,0.0,13.0,18.0
+japanese_grand_prix,japanese_grand_prix,VER,clean,11,21,21.0,23.0,24.5,True,18.0,3,call,3,38.0,17.0,0.0,15.0,20.0
+japanese_grand_prix,japanese_grand_prix,VER,clean,11,21,21.0,23.0,24.5,True,18.0,3,call,4,38.0,17.0,0.0,15.0,20.0
+italian_grand_prix,italian_grand_prix,ANT,clean,11,28,20.0,30.0,37.0,True,40.0,2,call,0,23.0,5.0,1.0,7.0,17.0
+italian_grand_prix,italian_grand_prix,ANT,clean,11,28,20.0,30.0,37.0,True,40.0,2,call,1,22.0,6.0,1.0,8.0,18.0
+italian_grand_prix,italian_grand_prix,ANT,clean,11,28,20.0,30.0,37.0,True,40.0,2,call,2,24.0,4.0,1.0,6.0,16.0
+italian_grand_prix,italian_grand_prix,ANT,clean,11,28,20.0,30.0,37.0,True,40.0,2,call,3,23.0,5.0,1.0,7.0,17.0
+italian_grand_prix,italian_grand_prix,ANT,clean,11,28,20.0,30.0,37.0,True,40.0,2,call,4,24.0,4.0,1.0,6.0,16.0
+italian_grand_prix,italian_grand_prix,ANT,clean,11,28,20.0,30.0,37.0,True,40.0,3,call,0,26.0,2.0,1.0,4.0,14.0
+italian_grand_prix,italian_grand_prix,ANT,clean,11,28,20.0,30.0,37.0,True,40.0,3,call,1,26.0,2.0,1.0,4.0,14.0
+italian_grand_prix,italian_grand_prix,ANT,clean,11,28,20.0,30.0,37.0,True,40.0,3,call,2,26.0,2.0,1.0,4.0,14.0
+italian_grand_prix,italian_grand_prix,ANT,clean,11,28,20.0,30.0,37.0,True,40.0,3,call,3,26.0,2.0,1.0,4.0,14.0
+italian_grand_prix,italian_grand_prix,ANT,clean,11,28,20.0,30.0,37.0,True,40.0,3,call,4,26.0,2.0,1.0,4.0,14.0
+italian_grand_prix,italian_grand_prix,NOR,clean,11,46,20.0,30.0,37.0,True,35.0,2,call,0,23.0,23.0,1.0,7.0,12.0
+italian_grand_prix,italian_grand_prix,NOR,clean,11,46,20.0,30.0,37.0,True,35.0,2,call,1,24.0,22.0,1.0,6.0,11.0
+italian_grand_prix,italian_grand_prix,NOR,clean,11,46,20.0,30.0,37.0,True,35.0,2,call,2,23.0,23.0,1.0,7.0,12.0
+italian_grand_prix,italian_grand_prix,NOR,clean,11,46,20.0,30.0,37.0,True,35.0,2,call,3,23.0,23.0,1.0,7.0,12.0
+italian_grand_prix,italian_grand_prix,NOR,clean,11,46,20.0,30.0,37.0,True,35.0,2,call,4,25.0,21.0,1.0,5.0,10.0
+italian_grand_prix,italian_grand_prix,NOR,clean,11,46,20.0,30.0,37.0,True,35.0,3,call,0,26.0,20.0,1.0,4.0,9.0
+italian_grand_prix,italian_grand_prix,NOR,clean,11,46,20.0,30.0,37.0,True,35.0,3,call,1,26.0,20.0,1.0,4.0,9.0
+italian_grand_prix,italian_grand_prix,NOR,clean,11,46,20.0,30.0,37.0,True,35.0,3,call,2,26.0,20.0,1.0,4.0,9.0
+italian_grand_prix,italian_grand_prix,NOR,clean,11,46,20.0,30.0,37.0,True,35.0,3,call,3,26.0,20.0,1.0,4.0,9.0
+italian_grand_prix,italian_grand_prix,NOR,clean,11,46,20.0,30.0,37.0,True,35.0,3,call,4,26.0,20.0,1.0,4.0,9.0
+italian_grand_prix,italian_grand_prix,PIA,clean,11,45,20.0,30.0,37.0,True,48.0,2,call,0,23.0,22.0,1.0,7.0,25.0
+italian_grand_prix,italian_grand_prix,PIA,clean,11,45,20.0,30.0,37.0,True,48.0,2,call,1,24.0,21.0,1.0,6.0,24.0
+italian_grand_prix,italian_grand_prix,PIA,clean,11,45,20.0,30.0,37.0,True,48.0,2,call,2,23.0,22.0,1.0,7.0,25.0
+italian_grand_prix,italian_grand_prix,PIA,clean,11,45,20.0,30.0,37.0,True,48.0,2,call,3,23.0,22.0,1.0,7.0,25.0
+italian_grand_prix,italian_grand_prix,PIA,clean,11,45,20.0,30.0,37.0,True,48.0,2,call,4,22.0,23.0,1.0,8.0,26.0
+italian_grand_prix,italian_grand_prix,PIA,clean,11,45,20.0,30.0,37.0,True,48.0,3,call,0,26.0,19.0,1.0,4.0,22.0
+italian_grand_prix,italian_grand_prix,PIA,clean,11,45,20.0,30.0,37.0,True,48.0,3,call,1,26.0,19.0,1.0,4.0,22.0
+italian_grand_prix,italian_grand_prix,PIA,clean,11,45,20.0,30.0,37.0,True,48.0,3,call,2,26.0,19.0,1.0,4.0,22.0
+italian_grand_prix,italian_grand_prix,PIA,clean,11,45,20.0,30.0,37.0,True,48.0,3,call,3,26.0,19.0,1.0,4.0,22.0
+italian_grand_prix,italian_grand_prix,PIA,clean,11,45,20.0,30.0,37.0,True,48.0,3,call,4,26.0,19.0,1.0,4.0,22.0
+italian_grand_prix,italian_grand_prix,RUS,clean,11,27,20.0,30.0,37.0,True,31.0,2,call,0,23.0,4.0,1.0,7.0,8.0
+italian_grand_prix,italian_grand_prix,RUS,clean,11,27,20.0,30.0,37.0,True,31.0,2,call,1,22.0,5.0,1.0,8.0,9.0
+italian_grand_prix,italian_grand_prix,RUS,clean,11,27,20.0,30.0,37.0,True,31.0,2,call,2,21.0,6.0,1.0,9.0,10.0
+italian_grand_prix,italian_grand_prix,RUS,clean,11,27,20.0,30.0,37.0,True,31.0,2,call,3,20.0,7.0,1.0,10.0,11.0
+italian_grand_prix,italian_grand_prix,RUS,clean,11,27,20.0,30.0,37.0,True,31.0,2,call,4,20.0,7.0,1.0,10.0,11.0
+italian_grand_prix,italian_grand_prix,RUS,clean,11,27,20.0,30.0,37.0,True,31.0,3,call,0,26.0,1.0,1.0,4.0,5.0
+italian_grand_prix,italian_grand_prix,RUS,clean,11,27,20.0,30.0,37.0,True,31.0,3,call,1,26.0,1.0,1.0,4.0,5.0
+italian_grand_prix,italian_grand_prix,RUS,clean,11,27,20.0,30.0,37.0,True,31.0,3,call,2,26.0,1.0,1.0,4.0,5.0
+italian_grand_prix,italian_grand_prix,RUS,clean,11,27,20.0,30.0,37.0,True,31.0,3,call,3,26.0,1.0,1.0,4.0,5.0
+italian_grand_prix,italian_grand_prix,RUS,clean,11,27,20.0,30.0,37.0,True,31.0,3,call,4,26.0,1.0,1.0,4.0,5.0
+italian_grand_prix,italian_grand_prix,TSU,clean,11,19,20.0,30.0,37.0,True,32.0,2,call,0,24.0,5.0,1.0,6.0,8.0
+italian_grand_prix,italian_grand_prix,TSU,clean,11,19,20.0,30.0,37.0,True,32.0,2,call,1,24.0,5.0,1.0,6.0,8.0
+italian_grand_prix,italian_grand_prix,TSU,clean,11,19,20.0,30.0,37.0,True,32.0,2,call,2,24.0,5.0,1.0,6.0,8.0
+italian_grand_prix,italian_grand_prix,TSU,clean,11,19,20.0,30.0,37.0,True,32.0,2,call,3,23.0,4.0,1.0,7.0,9.0
+italian_grand_prix,italian_grand_prix,TSU,clean,11,19,20.0,30.0,37.0,True,32.0,2,call,4,24.0,5.0,1.0,6.0,8.0
+italian_grand_prix,italian_grand_prix,TSU,clean,11,19,20.0,30.0,37.0,True,32.0,3,call,0,26.0,7.0,1.0,4.0,6.0
+italian_grand_prix,italian_grand_prix,TSU,clean,11,19,20.0,30.0,37.0,True,32.0,3,call,1,26.0,7.0,1.0,4.0,6.0
+italian_grand_prix,italian_grand_prix,TSU,clean,11,19,20.0,30.0,37.0,True,32.0,3,call,2,26.0,7.0,1.0,4.0,6.0
+italian_grand_prix,italian_grand_prix,TSU,clean,11,19,20.0,30.0,37.0,True,32.0,3,call,3,26.0,7.0,1.0,4.0,6.0
+italian_grand_prix,italian_grand_prix,TSU,clean,11,19,20.0,30.0,37.0,True,32.0,3,call,4,26.0,7.0,1.0,4.0,6.0
+italian_grand_prix,italian_grand_prix,VER,clean,11,37,20.0,30.0,37.0,True,33.0,2,call,0,23.0,14.0,1.0,7.0,10.0
+italian_grand_prix,italian_grand_prix,VER,clean,11,37,20.0,30.0,37.0,True,33.0,2,call,1,24.0,13.0,1.0,6.0,9.0
+italian_grand_prix,italian_grand_prix,VER,clean,11,37,20.0,30.0,37.0,True,33.0,2,call,2,23.0,14.0,1.0,7.0,10.0
+italian_grand_prix,italian_grand_prix,VER,clean,11,37,20.0,30.0,37.0,True,33.0,2,call,3,22.0,15.0,1.0,8.0,11.0
+italian_grand_prix,italian_grand_prix,VER,clean,11,37,20.0,30.0,37.0,True,33.0,2,call,4,24.0,13.0,1.0,6.0,9.0
+italian_grand_prix,italian_grand_prix,VER,clean,11,37,20.0,30.0,37.0,True,33.0,3,call,0,26.0,11.0,1.0,4.0,7.0
+italian_grand_prix,italian_grand_prix,VER,clean,11,37,20.0,30.0,37.0,True,33.0,3,call,1,26.0,11.0,1.0,4.0,7.0
+italian_grand_prix,italian_grand_prix,VER,clean,11,37,20.0,30.0,37.0,True,33.0,3,call,2,26.0,11.0,1.0,4.0,7.0
+italian_grand_prix,italian_grand_prix,VER,clean,11,37,20.0,30.0,37.0,True,33.0,3,call,3,26.0,11.0,1.0,4.0,7.0
+italian_grand_prix,italian_grand_prix,VER,clean,11,37,20.0,30.0,37.0,True,33.0,3,call,4,26.0,11.0,1.0,4.0,7.0
+spanish_grand_prix,spanish_grand_prix,ANT,clean,13,21,10.75,16.5,19.75,True,19.0,2,call,0,22.0,1.0,0.0,5.5,3.0
+spanish_grand_prix,spanish_grand_prix,ANT,clean,13,21,10.75,16.5,19.75,True,19.0,2,call,1,20.0,1.0,0.0,3.5,1.0
+spanish_grand_prix,spanish_grand_prix,ANT,clean,13,21,10.75,16.5,19.75,True,19.0,2,call,2,20.0,1.0,0.0,3.5,1.0
+spanish_grand_prix,spanish_grand_prix,ANT,clean,13,21,10.75,16.5,19.75,True,19.0,2,call,3,19.0,2.0,1.0,2.5,0.0
+spanish_grand_prix,spanish_grand_prix,ANT,clean,13,21,10.75,16.5,19.75,True,19.0,2,call,4,20.0,1.0,0.0,3.5,1.0
+spanish_grand_prix,spanish_grand_prix,ANT,clean,13,21,10.75,16.5,19.75,True,19.0,3,call,0,28.0,7.0,0.0,11.5,9.0
+spanish_grand_prix,spanish_grand_prix,ANT,clean,13,21,10.75,16.5,19.75,True,19.0,3,call,1,28.0,7.0,0.0,11.5,9.0
+spanish_grand_prix,spanish_grand_prix,ANT,clean,13,21,10.75,16.5,19.75,True,19.0,3,call,2,28.0,7.0,0.0,11.5,9.0
+spanish_grand_prix,spanish_grand_prix,ANT,clean,13,21,10.75,16.5,19.75,True,19.0,3,call,3,28.0,7.0,0.0,11.5,9.0
+spanish_grand_prix,spanish_grand_prix,ANT,clean,13,21,10.75,16.5,19.75,True,19.0,3,call,4,27.0,6.0,0.0,10.5,8.0
+spanish_grand_prix,spanish_grand_prix,NOR,clean,13,21,10.75,16.5,19.75,True,23.0,2,call,0,22.0,1.0,0.0,5.5,1.0
+spanish_grand_prix,spanish_grand_prix,NOR,clean,13,21,10.75,16.5,19.75,True,23.0,2,call,1,22.0,1.0,0.0,5.5,1.0
+spanish_grand_prix,spanish_grand_prix,NOR,clean,13,21,10.75,16.5,19.75,True,23.0,2,call,2,22.0,1.0,0.0,5.5,1.0
+spanish_grand_prix,spanish_grand_prix,NOR,clean,13,21,10.75,16.5,19.75,True,23.0,2,call,3,22.0,1.0,0.0,5.5,1.0
+spanish_grand_prix,spanish_grand_prix,NOR,clean,13,21,10.75,16.5,19.75,True,23.0,2,call,4,20.0,1.0,0.0,3.5,3.0
+spanish_grand_prix,spanish_grand_prix,NOR,clean,13,21,10.75,16.5,19.75,True,23.0,3,call,0,28.0,7.0,0.0,11.5,5.0
+spanish_grand_prix,spanish_grand_prix,NOR,clean,13,21,10.75,16.5,19.75,True,23.0,3,call,1,28.0,7.0,0.0,11.5,5.0
+spanish_grand_prix,spanish_grand_prix,NOR,clean,13,21,10.75,16.5,19.75,True,23.0,3,call,2,28.0,7.0,0.0,11.5,5.0
+spanish_grand_prix,spanish_grand_prix,NOR,clean,13,21,10.75,16.5,19.75,True,23.0,3,call,3,28.0,7.0,0.0,11.5,5.0
+spanish_grand_prix,spanish_grand_prix,NOR,clean,13,21,10.75,16.5,19.75,True,23.0,3,call,4,28.0,7.0,0.0,11.5,5.0
+spanish_grand_prix,spanish_grand_prix,PIA,clean,13,22,10.75,16.5,19.75,True,20.0,2,call,0,20.0,2.0,0.0,3.5,0.0
+spanish_grand_prix,spanish_grand_prix,PIA,clean,13,22,10.75,16.5,19.75,True,20.0,2,call,1,20.0,2.0,0.0,3.5,0.0
+spanish_grand_prix,spanish_grand_prix,PIA,clean,13,22,10.75,16.5,19.75,True,20.0,2,call,2,22.0,0.0,0.0,5.5,2.0
+spanish_grand_prix,spanish_grand_prix,PIA,clean,13,22,10.75,16.5,19.75,True,20.0,2,call,3,19.0,3.0,1.0,2.5,1.0
+spanish_grand_prix,spanish_grand_prix,PIA,clean,13,22,10.75,16.5,19.75,True,20.0,2,call,4,19.0,3.0,1.0,2.5,1.0
+spanish_grand_prix,spanish_grand_prix,PIA,clean,13,22,10.75,16.5,19.75,True,20.0,3,call,0,16.0,6.0,1.0,0.5,4.0
+spanish_grand_prix,spanish_grand_prix,PIA,clean,13,22,10.75,16.5,19.75,True,20.0,3,call,1,16.0,6.0,1.0,0.5,4.0
+spanish_grand_prix,spanish_grand_prix,PIA,clean,13,22,10.75,16.5,19.75,True,20.0,3,call,2,16.0,6.0,1.0,0.5,4.0
+spanish_grand_prix,spanish_grand_prix,PIA,clean,13,22,10.75,16.5,19.75,True,20.0,3,call,3,16.0,6.0,1.0,0.5,4.0
+spanish_grand_prix,spanish_grand_prix,PIA,clean,13,22,10.75,16.5,19.75,True,20.0,3,call,4,16.0,6.0,1.0,0.5,4.0
+spanish_grand_prix,spanish_grand_prix,RUS,clean,13,20,10.75,16.5,19.75,True,18.0,2,call,0,16.0,4.0,1.0,0.5,2.0
+spanish_grand_prix,spanish_grand_prix,RUS,clean,13,20,10.75,16.5,19.75,True,18.0,2,call,1,17.0,3.0,1.0,0.5,1.0
+spanish_grand_prix,spanish_grand_prix,RUS,clean,13,20,10.75,16.5,19.75,True,18.0,2,call,2,16.0,4.0,1.0,0.5,2.0
+spanish_grand_prix,spanish_grand_prix,RUS,clean,13,20,10.75,16.5,19.75,True,18.0,2,call,3,18.0,2.0,1.0,1.5,0.0
+spanish_grand_prix,spanish_grand_prix,RUS,clean,13,20,10.75,16.5,19.75,True,18.0,2,call,4,16.0,4.0,1.0,0.5,2.0
+spanish_grand_prix,spanish_grand_prix,RUS,clean,13,20,10.75,16.5,19.75,True,18.0,3,call,0,19.0,1.0,1.0,2.5,1.0
+spanish_grand_prix,spanish_grand_prix,RUS,clean,13,20,10.75,16.5,19.75,True,18.0,3,call,1,19.0,1.0,1.0,2.5,1.0
+spanish_grand_prix,spanish_grand_prix,RUS,clean,13,20,10.75,16.5,19.75,True,18.0,3,call,2,19.0,1.0,1.0,2.5,1.0
+spanish_grand_prix,spanish_grand_prix,RUS,clean,13,20,10.75,16.5,19.75,True,18.0,3,call,3,19.0,1.0,1.0,2.5,1.0
+spanish_grand_prix,spanish_grand_prix,RUS,clean,13,20,10.75,16.5,19.75,True,18.0,3,call,4,19.0,1.0,1.0,2.5,1.0
+hungarian_grand_prix,hungarian_grand_prix,ANT,clean,14,21,18.5,21.0,34.5,True,32.0,2,call,0,26.0,5.0,1.0,5.0,6.0
+hungarian_grand_prix,hungarian_grand_prix,ANT,clean,14,21,18.5,21.0,34.5,True,32.0,2,call,1,28.0,7.0,1.0,7.0,4.0
+hungarian_grand_prix,hungarian_grand_prix,ANT,clean,14,21,18.5,21.0,34.5,True,32.0,2,call,2,27.0,6.0,1.0,6.0,5.0
+hungarian_grand_prix,hungarian_grand_prix,ANT,clean,14,21,18.5,21.0,34.5,True,32.0,2,call,3,27.0,6.0,1.0,6.0,5.0
+hungarian_grand_prix,hungarian_grand_prix,ANT,clean,14,21,18.5,21.0,34.5,True,32.0,2,call,4,24.0,3.0,1.0,3.0,8.0
+hungarian_grand_prix,hungarian_grand_prix,ANT,clean,14,21,18.5,21.0,34.5,True,32.0,3,call,0,34.0,13.0,1.0,13.0,2.0
+hungarian_grand_prix,hungarian_grand_prix,ANT,clean,14,21,18.5,21.0,34.5,True,32.0,3,call,1,34.0,13.0,1.0,13.0,2.0
+hungarian_grand_prix,hungarian_grand_prix,ANT,clean,14,21,18.5,21.0,34.5,True,32.0,3,call,2,34.0,13.0,1.0,13.0,2.0
+hungarian_grand_prix,hungarian_grand_prix,ANT,clean,14,21,18.5,21.0,34.5,True,32.0,3,call,3,34.0,13.0,1.0,13.0,2.0
+hungarian_grand_prix,hungarian_grand_prix,ANT,clean,14,21,18.5,21.0,34.5,True,32.0,3,call,4,34.0,13.0,1.0,13.0,2.0
+hungarian_grand_prix,hungarian_grand_prix,NOR,clean,14,31,18.5,21.0,34.5,True,35.0,2,call,0,19.0,12.0,1.0,2.0,16.0
+hungarian_grand_prix,hungarian_grand_prix,NOR,clean,14,31,18.5,21.0,34.5,True,35.0,2,call,1,25.0,6.0,1.0,4.0,10.0
+hungarian_grand_prix,hungarian_grand_prix,NOR,clean,14,31,18.5,21.0,34.5,True,35.0,2,call,2,23.0,8.0,1.0,2.0,12.0
+hungarian_grand_prix,hungarian_grand_prix,NOR,clean,14,31,18.5,21.0,34.5,True,35.0,2,call,3,26.0,5.0,1.0,5.0,9.0
+hungarian_grand_prix,hungarian_grand_prix,NOR,clean,14,31,18.5,21.0,34.5,True,35.0,2,call,4,24.0,7.0,1.0,3.0,11.0
+hungarian_grand_prix,hungarian_grand_prix,NOR,clean,14,31,18.5,21.0,34.5,True,35.0,3,call,0,34.0,3.0,1.0,13.0,1.0
+hungarian_grand_prix,hungarian_grand_prix,NOR,clean,14,31,18.5,21.0,34.5,True,35.0,3,call,1,34.0,3.0,1.0,13.0,1.0
+hungarian_grand_prix,hungarian_grand_prix,NOR,clean,14,31,18.5,21.0,34.5,True,35.0,3,call,2,34.0,3.0,1.0,13.0,1.0
+hungarian_grand_prix,hungarian_grand_prix,NOR,clean,14,31,18.5,21.0,34.5,True,35.0,3,call,3,34.0,3.0,1.0,13.0,1.0
+hungarian_grand_prix,hungarian_grand_prix,NOR,clean,14,31,18.5,21.0,34.5,True,35.0,3,call,4,34.0,3.0,1.0,13.0,1.0
+hungarian_grand_prix,hungarian_grand_prix,PIA,clean,14,18,18.5,21.0,34.5,True,29.0,2,call,0,24.0,6.0,1.0,3.0,5.0
+hungarian_grand_prix,hungarian_grand_prix,PIA,clean,14,18,18.5,21.0,34.5,True,29.0,2,call,1,25.0,7.0,1.0,4.0,4.0
+hungarian_grand_prix,hungarian_grand_prix,PIA,clean,14,18,18.5,21.0,34.5,True,29.0,2,call,2,23.0,5.0,1.0,2.0,6.0
+hungarian_grand_prix,hungarian_grand_prix,PIA,clean,14,18,18.5,21.0,34.5,True,29.0,2,call,3,23.0,5.0,1.0,2.0,6.0
+hungarian_grand_prix,hungarian_grand_prix,PIA,clean,14,18,18.5,21.0,34.5,True,29.0,2,call,4,23.0,5.0,1.0,2.0,6.0
+hungarian_grand_prix,hungarian_grand_prix,PIA,clean,14,18,18.5,21.0,34.5,True,29.0,3,call,0,34.0,16.0,1.0,13.0,5.0
+hungarian_grand_prix,hungarian_grand_prix,PIA,clean,14,18,18.5,21.0,34.5,True,29.0,3,call,1,34.0,16.0,1.0,13.0,5.0
+hungarian_grand_prix,hungarian_grand_prix,PIA,clean,14,18,18.5,21.0,34.5,True,29.0,3,call,2,34.0,16.0,1.0,13.0,5.0
+hungarian_grand_prix,hungarian_grand_prix,PIA,clean,14,18,18.5,21.0,34.5,True,29.0,3,call,3,34.0,16.0,1.0,13.0,5.0
+hungarian_grand_prix,hungarian_grand_prix,PIA,clean,14,18,18.5,21.0,34.5,True,29.0,3,call,4,34.0,16.0,1.0,13.0,5.0
+hungarian_grand_prix,hungarian_grand_prix,RUS,clean,14,19,18.5,21.0,34.5,True,29.0,2,call,0,24.0,5.0,1.0,3.0,5.0
+hungarian_grand_prix,hungarian_grand_prix,RUS,clean,14,19,18.5,21.0,34.5,True,29.0,2,call,1,25.0,6.0,1.0,4.0,4.0
+hungarian_grand_prix,hungarian_grand_prix,RUS,clean,14,19,18.5,21.0,34.5,True,29.0,2,call,2,26.0,7.0,1.0,5.0,3.0
+hungarian_grand_prix,hungarian_grand_prix,RUS,clean,14,19,18.5,21.0,34.5,True,29.0,2,call,3,26.0,7.0,1.0,5.0,3.0
+hungarian_grand_prix,hungarian_grand_prix,RUS,clean,14,19,18.5,21.0,34.5,True,29.0,2,call,4,25.0,6.0,1.0,4.0,4.0
+hungarian_grand_prix,hungarian_grand_prix,RUS,clean,14,19,18.5,21.0,34.5,True,29.0,3,call,0,34.0,15.0,1.0,13.0,5.0
+hungarian_grand_prix,hungarian_grand_prix,RUS,clean,14,19,18.5,21.0,34.5,True,29.0,3,call,1,34.0,15.0,1.0,13.0,5.0
+hungarian_grand_prix,hungarian_grand_prix,RUS,clean,14,19,18.5,21.0,34.5,True,29.0,3,call,2,34.0,15.0,1.0,13.0,5.0
+hungarian_grand_prix,hungarian_grand_prix,RUS,clean,14,19,18.5,21.0,34.5,True,29.0,3,call,3,34.0,15.0,1.0,13.0,5.0
+hungarian_grand_prix,hungarian_grand_prix,RUS,clean,14,19,18.5,21.0,34.5,True,29.0,3,call,4,34.0,15.0,1.0,13.0,5.0
+hungarian_grand_prix,hungarian_grand_prix,TSU,clean,14,20,18.5,21.0,34.5,True,26.0,2,call,0,25.0,5.0,1.0,4.0,1.0
+hungarian_grand_prix,hungarian_grand_prix,TSU,clean,14,20,18.5,21.0,34.5,True,26.0,2,call,1,28.0,8.0,1.0,7.0,2.0
+hungarian_grand_prix,hungarian_grand_prix,TSU,clean,14,20,18.5,21.0,34.5,True,26.0,2,call,2,25.0,5.0,1.0,4.0,1.0
+hungarian_grand_prix,hungarian_grand_prix,TSU,clean,14,20,18.5,21.0,34.5,True,26.0,2,call,3,24.0,4.0,1.0,3.0,2.0
+hungarian_grand_prix,hungarian_grand_prix,TSU,clean,14,20,18.5,21.0,34.5,True,26.0,2,call,4,28.0,8.0,1.0,7.0,2.0
+hungarian_grand_prix,hungarian_grand_prix,TSU,clean,14,20,18.5,21.0,34.5,True,26.0,3,call,0,34.0,14.0,1.0,13.0,8.0
+hungarian_grand_prix,hungarian_grand_prix,TSU,clean,14,20,18.5,21.0,34.5,True,26.0,3,call,1,34.0,14.0,1.0,13.0,8.0
+hungarian_grand_prix,hungarian_grand_prix,TSU,clean,14,20,18.5,21.0,34.5,True,26.0,3,call,2,34.0,14.0,1.0,13.0,8.0
+hungarian_grand_prix,hungarian_grand_prix,TSU,clean,14,20,18.5,21.0,34.5,True,26.0,3,call,3,34.0,14.0,1.0,13.0,8.0
+hungarian_grand_prix,hungarian_grand_prix,TSU,clean,14,20,18.5,21.0,34.5,True,26.0,3,call,4,34.0,14.0,1.0,13.0,8.0
+abu_dhabi_grand_prix,abu_dhabi_grand_prix,ANT,clean,12,32,32.0,36.5,41.25,False,33.0,2,call,0,15.0,17.0,,,18.0
+abu_dhabi_grand_prix,abu_dhabi_grand_prix,ANT,clean,12,32,32.0,36.5,41.25,False,33.0,2,call,1,15.0,17.0,,,18.0
+abu_dhabi_grand_prix,abu_dhabi_grand_prix,ANT,clean,12,32,32.0,36.5,41.25,False,33.0,2,call,2,14.0,18.0,,,19.0
+abu_dhabi_grand_prix,abu_dhabi_grand_prix,ANT,clean,12,32,32.0,36.5,41.25,False,33.0,2,call,3,17.0,15.0,,,16.0
+abu_dhabi_grand_prix,abu_dhabi_grand_prix,ANT,clean,12,32,32.0,36.5,41.25,False,33.0,2,call,4,14.0,18.0,,,19.0
+abu_dhabi_grand_prix,abu_dhabi_grand_prix,ANT,clean,12,32,32.0,36.5,41.25,False,33.0,3,call,0,46.0,14.0,,,13.0
+abu_dhabi_grand_prix,abu_dhabi_grand_prix,ANT,clean,12,32,32.0,36.5,41.25,False,33.0,3,call,1,46.0,14.0,,,13.0
+abu_dhabi_grand_prix,abu_dhabi_grand_prix,ANT,clean,12,32,32.0,36.5,41.25,False,33.0,3,call,2,46.0,14.0,,,13.0
+abu_dhabi_grand_prix,abu_dhabi_grand_prix,ANT,clean,12,32,32.0,36.5,41.25,False,33.0,3,call,3,46.0,14.0,,,13.0
+abu_dhabi_grand_prix,abu_dhabi_grand_prix,ANT,clean,12,32,32.0,36.5,41.25,False,33.0,3,call,4,46.0,14.0,,,13.0
+abu_dhabi_grand_prix,abu_dhabi_grand_prix,NOR,clean,12,16,14.0,16.0,18.0,True,13.0,2,call,0,24.0,8.0,0.0,8.0,11.0
+abu_dhabi_grand_prix,abu_dhabi_grand_prix,NOR,clean,12,16,14.0,16.0,18.0,True,13.0,2,call,1,24.0,8.0,0.0,8.0,11.0
+abu_dhabi_grand_prix,abu_dhabi_grand_prix,NOR,clean,12,16,14.0,16.0,18.0,True,13.0,2,call,2,25.0,9.0,0.0,9.0,12.0
+abu_dhabi_grand_prix,abu_dhabi_grand_prix,NOR,clean,12,16,14.0,16.0,18.0,True,13.0,2,call,3,24.0,8.0,0.0,8.0,11.0
+abu_dhabi_grand_prix,abu_dhabi_grand_prix,NOR,clean,12,16,14.0,16.0,18.0,True,13.0,2,call,4,24.0,8.0,0.0,8.0,11.0
+abu_dhabi_grand_prix,abu_dhabi_grand_prix,NOR,clean,12,16,14.0,16.0,18.0,True,13.0,3,call,0,27.0,11.0,0.0,11.0,14.0
+abu_dhabi_grand_prix,abu_dhabi_grand_prix,NOR,clean,12,16,14.0,16.0,18.0,True,13.0,3,call,1,27.0,11.0,0.0,11.0,14.0
+abu_dhabi_grand_prix,abu_dhabi_grand_prix,NOR,clean,12,16,14.0,16.0,18.0,True,13.0,3,call,2,27.0,11.0,0.0,11.0,14.0
+abu_dhabi_grand_prix,abu_dhabi_grand_prix,NOR,clean,12,16,14.0,16.0,18.0,True,13.0,3,call,3,27.0,11.0,0.0,11.0,14.0
+abu_dhabi_grand_prix,abu_dhabi_grand_prix,NOR,clean,12,16,14.0,16.0,18.0,True,13.0,3,call,4,27.0,11.0,0.0,11.0,14.0
+abu_dhabi_grand_prix,abu_dhabi_grand_prix,PIA,clean,12,41,32.0,36.5,41.25,False,41.0,2,call,0,28.0,13.0,,,13.0
+abu_dhabi_grand_prix,abu_dhabi_grand_prix,PIA,clean,12,41,32.0,36.5,41.25,False,41.0,2,call,1,24.0,17.0,,,17.0
+abu_dhabi_grand_prix,abu_dhabi_grand_prix,PIA,clean,12,41,32.0,36.5,41.25,False,41.0,2,call,2,26.0,15.0,,,15.0
+abu_dhabi_grand_prix,abu_dhabi_grand_prix,PIA,clean,12,41,32.0,36.5,41.25,False,41.0,2,call,3,27.0,14.0,,,14.0
+abu_dhabi_grand_prix,abu_dhabi_grand_prix,PIA,clean,12,41,32.0,36.5,41.25,False,41.0,2,call,4,28.0,13.0,,,13.0
+abu_dhabi_grand_prix,abu_dhabi_grand_prix,PIA,clean,12,41,32.0,36.5,41.25,False,41.0,3,call,0,38.0,3.0,,,3.0
+abu_dhabi_grand_prix,abu_dhabi_grand_prix,PIA,clean,12,41,32.0,36.5,41.25,False,41.0,3,call,1,38.0,3.0,,,3.0
+abu_dhabi_grand_prix,abu_dhabi_grand_prix,PIA,clean,12,41,32.0,36.5,41.25,False,41.0,3,call,2,38.0,3.0,,,3.0
+abu_dhabi_grand_prix,abu_dhabi_grand_prix,PIA,clean,12,41,32.0,36.5,41.25,False,41.0,3,call,3,38.0,3.0,,,3.0
+abu_dhabi_grand_prix,abu_dhabi_grand_prix,PIA,clean,12,41,32.0,36.5,41.25,False,41.0,3,call,4,38.0,3.0,,,3.0
+abu_dhabi_grand_prix,abu_dhabi_grand_prix,TSU,clean,12,32,32.0,36.5,41.25,False,37.0,2,call,0,22.0,10.0,,,15.0
+abu_dhabi_grand_prix,abu_dhabi_grand_prix,TSU,clean,12,32,32.0,36.5,41.25,False,37.0,2,call,1,20.0,12.0,,,17.0
+abu_dhabi_grand_prix,abu_dhabi_grand_prix,TSU,clean,12,32,32.0,36.5,41.25,False,37.0,2,call,2,20.0,12.0,,,17.0
+abu_dhabi_grand_prix,abu_dhabi_grand_prix,TSU,clean,12,32,32.0,36.5,41.25,False,37.0,2,call,3,22.0,10.0,,,15.0
+abu_dhabi_grand_prix,abu_dhabi_grand_prix,TSU,clean,12,32,32.0,36.5,41.25,False,37.0,2,call,4,18.0,14.0,,,19.0
+abu_dhabi_grand_prix,abu_dhabi_grand_prix,TSU,clean,12,32,32.0,36.5,41.25,False,37.0,3,call,0,21.0,11.0,,,16.0
+abu_dhabi_grand_prix,abu_dhabi_grand_prix,TSU,clean,12,32,32.0,36.5,41.25,False,37.0,3,call,1,21.0,11.0,,,16.0
+abu_dhabi_grand_prix,abu_dhabi_grand_prix,TSU,clean,12,32,32.0,36.5,41.25,False,37.0,3,call,2,21.0,11.0,,,16.0
+abu_dhabi_grand_prix,abu_dhabi_grand_prix,TSU,clean,12,32,32.0,36.5,41.25,False,37.0,3,call,3,21.0,11.0,,,16.0
+abu_dhabi_grand_prix,abu_dhabi_grand_prix,TSU,clean,12,32,32.0,36.5,41.25,False,37.0,3,call,4,21.0,11.0,,,16.0
+abu_dhabi_grand_prix,abu_dhabi_grand_prix,VER,clean,12,23,14.0,16.0,18.0,True,29.0,2,call,0,27.0,4.0,0.0,11.0,2.0
+abu_dhabi_grand_prix,abu_dhabi_grand_prix,VER,clean,12,23,14.0,16.0,18.0,True,29.0,2,call,1,25.0,2.0,0.0,9.0,4.0
+abu_dhabi_grand_prix,abu_dhabi_grand_prix,VER,clean,12,23,14.0,16.0,18.0,True,29.0,2,call,2,24.0,1.0,0.0,8.0,5.0
+abu_dhabi_grand_prix,abu_dhabi_grand_prix,VER,clean,12,23,14.0,16.0,18.0,True,29.0,2,call,3,27.0,4.0,0.0,11.0,2.0
+abu_dhabi_grand_prix,abu_dhabi_grand_prix,VER,clean,12,23,14.0,16.0,18.0,True,29.0,2,call,4,26.0,3.0,0.0,10.0,3.0
+abu_dhabi_grand_prix,abu_dhabi_grand_prix,VER,clean,12,23,14.0,16.0,18.0,True,29.0,3,call,0,16.0,7.0,1.0,0.0,13.0
+abu_dhabi_grand_prix,abu_dhabi_grand_prix,VER,clean,12,23,14.0,16.0,18.0,True,29.0,3,call,1,16.0,7.0,1.0,0.0,13.0
+abu_dhabi_grand_prix,abu_dhabi_grand_prix,VER,clean,12,23,14.0,16.0,18.0,True,29.0,3,call,2,16.0,7.0,1.0,0.0,13.0
+abu_dhabi_grand_prix,abu_dhabi_grand_prix,VER,clean,12,23,14.0,16.0,18.0,True,29.0,3,call,3,16.0,7.0,1.0,0.0,13.0
+abu_dhabi_grand_prix,abu_dhabi_grand_prix,VER,clean,12,23,14.0,16.0,18.0,True,29.0,3,call,4,16.0,7.0,1.0,0.0,13.0
+saudi_arabian_grand_prix,saudi_arabian_grand_prix,ANT,adverse,10,19,,,,False,,2,call,0,20.0,1.0,,,
+saudi_arabian_grand_prix,saudi_arabian_grand_prix,ANT,adverse,10,19,,,,False,,2,call,1,22.0,3.0,,,
+saudi_arabian_grand_prix,saudi_arabian_grand_prix,ANT,adverse,10,19,,,,False,,2,call,2,22.0,3.0,,,
+saudi_arabian_grand_prix,saudi_arabian_grand_prix,ANT,adverse,10,19,,,,False,,2,call,3,23.0,4.0,,,
+saudi_arabian_grand_prix,saudi_arabian_grand_prix,ANT,adverse,10,19,,,,False,,2,call,4,22.0,3.0,,,
+saudi_arabian_grand_prix,saudi_arabian_grand_prix,ANT,adverse,10,19,,,,False,,3,call,0,25.0,6.0,,,
+saudi_arabian_grand_prix,saudi_arabian_grand_prix,ANT,adverse,10,19,,,,False,,3,call,1,25.0,6.0,,,
+saudi_arabian_grand_prix,saudi_arabian_grand_prix,ANT,adverse,10,19,,,,False,,3,call,2,25.0,6.0,,,
+saudi_arabian_grand_prix,saudi_arabian_grand_prix,ANT,adverse,10,19,,,,False,,3,call,3,25.0,6.0,,,
+saudi_arabian_grand_prix,saudi_arabian_grand_prix,ANT,adverse,10,19,,,,False,,3,call,4,25.0,6.0,,,
+saudi_arabian_grand_prix,saudi_arabian_grand_prix,NOR,adverse,10,34,,,,False,,2,call,0,24.0,10.0,,,
+saudi_arabian_grand_prix,saudi_arabian_grand_prix,NOR,adverse,10,34,,,,False,,2,call,1,24.0,10.0,,,
+saudi_arabian_grand_prix,saudi_arabian_grand_prix,NOR,adverse,10,34,,,,False,,2,call,2,24.0,10.0,,,
+saudi_arabian_grand_prix,saudi_arabian_grand_prix,NOR,adverse,10,34,,,,False,,2,call,3,25.0,9.0,,,
+saudi_arabian_grand_prix,saudi_arabian_grand_prix,NOR,adverse,10,34,,,,False,,2,call,4,24.0,10.0,,,
+saudi_arabian_grand_prix,saudi_arabian_grand_prix,NOR,adverse,10,34,,,,False,,3,call,0,25.0,9.0,,,
+saudi_arabian_grand_prix,saudi_arabian_grand_prix,NOR,adverse,10,34,,,,False,,3,call,1,25.0,9.0,,,
+saudi_arabian_grand_prix,saudi_arabian_grand_prix,NOR,adverse,10,34,,,,False,,3,call,2,25.0,9.0,,,
+saudi_arabian_grand_prix,saudi_arabian_grand_prix,NOR,adverse,10,34,,,,False,,3,call,3,25.0,9.0,,,
+saudi_arabian_grand_prix,saudi_arabian_grand_prix,NOR,adverse,10,34,,,,False,,3,call,4,25.0,9.0,,,
+saudi_arabian_grand_prix,saudi_arabian_grand_prix,PIA,adverse,10,19,,,,False,,2,call,0,21.0,2.0,,,
+saudi_arabian_grand_prix,saudi_arabian_grand_prix,PIA,adverse,10,19,,,,False,,2,call,1,22.0,3.0,,,
+saudi_arabian_grand_prix,saudi_arabian_grand_prix,PIA,adverse,10,19,,,,False,,2,call,2,22.0,3.0,,,
+saudi_arabian_grand_prix,saudi_arabian_grand_prix,PIA,adverse,10,19,,,,False,,2,call,3,22.0,3.0,,,
+saudi_arabian_grand_prix,saudi_arabian_grand_prix,PIA,adverse,10,19,,,,False,,2,call,4,20.0,1.0,,,
+saudi_arabian_grand_prix,saudi_arabian_grand_prix,PIA,adverse,10,19,,,,False,,3,call,0,25.0,6.0,,,
+saudi_arabian_grand_prix,saudi_arabian_grand_prix,PIA,adverse,10,19,,,,False,,3,call,1,25.0,6.0,,,
+saudi_arabian_grand_prix,saudi_arabian_grand_prix,PIA,adverse,10,19,,,,False,,3,call,2,25.0,6.0,,,
+saudi_arabian_grand_prix,saudi_arabian_grand_prix,PIA,adverse,10,19,,,,False,,3,call,3,25.0,6.0,,,
+saudi_arabian_grand_prix,saudi_arabian_grand_prix,PIA,adverse,10,19,,,,False,,3,call,4,25.0,6.0,,,
+saudi_arabian_grand_prix,saudi_arabian_grand_prix,RUS,adverse,10,20,,,,False,,2,call,0,22.0,2.0,,,
+saudi_arabian_grand_prix,saudi_arabian_grand_prix,RUS,adverse,10,20,,,,False,,2,call,1,20.0,0.0,,,
+saudi_arabian_grand_prix,saudi_arabian_grand_prix,RUS,adverse,10,20,,,,False,,2,call,2,20.0,0.0,,,
+saudi_arabian_grand_prix,saudi_arabian_grand_prix,RUS,adverse,10,20,,,,False,,2,call,3,22.0,2.0,,,
+saudi_arabian_grand_prix,saudi_arabian_grand_prix,RUS,adverse,10,20,,,,False,,2,call,4,23.0,3.0,,,
+saudi_arabian_grand_prix,saudi_arabian_grand_prix,RUS,adverse,10,20,,,,False,,3,call,0,25.0,5.0,,,
+saudi_arabian_grand_prix,saudi_arabian_grand_prix,RUS,adverse,10,20,,,,False,,3,call,1,25.0,5.0,,,
+saudi_arabian_grand_prix,saudi_arabian_grand_prix,RUS,adverse,10,20,,,,False,,3,call,2,25.0,5.0,,,
+saudi_arabian_grand_prix,saudi_arabian_grand_prix,RUS,adverse,10,20,,,,False,,3,call,3,25.0,5.0,,,
+saudi_arabian_grand_prix,saudi_arabian_grand_prix,RUS,adverse,10,20,,,,False,,3,call,4,25.0,5.0,,,
+saudi_arabian_grand_prix,saudi_arabian_grand_prix,VER,adverse,10,21,,,,False,,2,call,0,20.0,1.0,,,
+saudi_arabian_grand_prix,saudi_arabian_grand_prix,VER,adverse,10,21,,,,False,,2,call,1,20.0,1.0,,,
+saudi_arabian_grand_prix,saudi_arabian_grand_prix,VER,adverse,10,21,,,,False,,2,call,2,22.0,1.0,,,
+saudi_arabian_grand_prix,saudi_arabian_grand_prix,VER,adverse,10,21,,,,False,,2,call,3,23.0,2.0,,,
+saudi_arabian_grand_prix,saudi_arabian_grand_prix,VER,adverse,10,21,,,,False,,2,call,4,23.0,2.0,,,
+saudi_arabian_grand_prix,saudi_arabian_grand_prix,VER,adverse,10,21,,,,False,,3,call,0,18.0,3.0,,,
+saudi_arabian_grand_prix,saudi_arabian_grand_prix,VER,adverse,10,21,,,,False,,3,call,1,18.0,3.0,,,
+saudi_arabian_grand_prix,saudi_arabian_grand_prix,VER,adverse,10,21,,,,False,,3,call,2,18.0,3.0,,,
+saudi_arabian_grand_prix,saudi_arabian_grand_prix,VER,adverse,10,21,,,,False,,3,call,3,18.0,3.0,,,
+saudi_arabian_grand_prix,saudi_arabian_grand_prix,VER,adverse,10,21,,,,False,,3,call,4,18.0,3.0,,,
+united_states_grand_prix,united_states_grand_prix,ANT,adverse,11,31,,,,False,,2,call,0,15.0,16.0,,,
+united_states_grand_prix,united_states_grand_prix,ANT,adverse,11,31,,,,False,,2,call,1,17.0,14.0,,,
+united_states_grand_prix,united_states_grand_prix,ANT,adverse,11,31,,,,False,,2,call,2,16.0,15.0,,,
+united_states_grand_prix,united_states_grand_prix,ANT,adverse,11,31,,,,False,,2,call,3,16.0,15.0,,,
+united_states_grand_prix,united_states_grand_prix,ANT,adverse,11,31,,,,False,,2,call,4,20.0,11.0,,,
+united_states_grand_prix,united_states_grand_prix,ANT,adverse,11,31,,,,False,,3,call,0,28.0,3.0,,,
+united_states_grand_prix,united_states_grand_prix,ANT,adverse,11,31,,,,False,,3,call,1,28.0,3.0,,,
+united_states_grand_prix,united_states_grand_prix,ANT,adverse,11,31,,,,False,,3,call,2,28.0,3.0,,,
+united_states_grand_prix,united_states_grand_prix,ANT,adverse,11,31,,,,False,,3,call,3,28.0,3.0,,,
+united_states_grand_prix,united_states_grand_prix,ANT,adverse,11,31,,,,False,,3,call,4,28.0,3.0,,,
+united_states_grand_prix,united_states_grand_prix,NOR,adverse,11,32,,,,False,,2,call,0,23.0,9.0,,,
+united_states_grand_prix,united_states_grand_prix,NOR,adverse,11,32,,,,False,,2,call,1,23.0,9.0,,,
+united_states_grand_prix,united_states_grand_prix,NOR,adverse,11,32,,,,False,,2,call,2,21.0,11.0,,,
+united_states_grand_prix,united_states_grand_prix,NOR,adverse,11,32,,,,False,,2,call,3,23.0,9.0,,,
+united_states_grand_prix,united_states_grand_prix,NOR,adverse,11,32,,,,False,,2,call,4,20.0,12.0,,,
+united_states_grand_prix,united_states_grand_prix,NOR,adverse,11,32,,,,False,,3,call,0,28.0,4.0,,,
+united_states_grand_prix,united_states_grand_prix,NOR,adverse,11,32,,,,False,,3,call,1,28.0,4.0,,,
+united_states_grand_prix,united_states_grand_prix,NOR,adverse,11,32,,,,False,,3,call,2,28.0,4.0,,,
+united_states_grand_prix,united_states_grand_prix,NOR,adverse,11,32,,,,False,,3,call,3,28.0,4.0,,,
+united_states_grand_prix,united_states_grand_prix,NOR,adverse,11,32,,,,False,,3,call,4,28.0,4.0,,,
+united_states_grand_prix,united_states_grand_prix,PIA,adverse,11,30,,,,False,,2,call,0,22.0,8.0,,,
+united_states_grand_prix,united_states_grand_prix,PIA,adverse,11,30,,,,False,,2,call,1,24.0,6.0,,,
+united_states_grand_prix,united_states_grand_prix,PIA,adverse,11,30,,,,False,,2,call,2,24.0,6.0,,,
+united_states_grand_prix,united_states_grand_prix,PIA,adverse,11,30,,,,False,,2,call,3,24.0,6.0,,,
+united_states_grand_prix,united_states_grand_prix,PIA,adverse,11,30,,,,False,,2,call,4,22.0,8.0,,,
+united_states_grand_prix,united_states_grand_prix,PIA,adverse,11,30,,,,False,,3,call,0,47.0,17.0,,,
+united_states_grand_prix,united_states_grand_prix,PIA,adverse,11,30,,,,False,,3,call,1,48.0,18.0,,,
+united_states_grand_prix,united_states_grand_prix,PIA,adverse,11,30,,,,False,,3,call,2,36.0,6.0,,,
+united_states_grand_prix,united_states_grand_prix,PIA,adverse,11,30,,,,False,,3,call,3,47.0,17.0,,,
+united_states_grand_prix,united_states_grand_prix,PIA,adverse,11,30,,,,False,,3,call,4,47.0,17.0,,,
+united_states_grand_prix,united_states_grand_prix,RUS,adverse,11,33,,,,False,,2,call,0,21.0,12.0,,,
+united_states_grand_prix,united_states_grand_prix,RUS,adverse,11,33,,,,False,,2,call,1,22.0,11.0,,,
+united_states_grand_prix,united_states_grand_prix,RUS,adverse,11,33,,,,False,,2,call,2,23.0,10.0,,,
+united_states_grand_prix,united_states_grand_prix,RUS,adverse,11,33,,,,False,,2,call,3,24.0,9.0,,,
+united_states_grand_prix,united_states_grand_prix,RUS,adverse,11,33,,,,False,,2,call,4,22.0,11.0,,,
+united_states_grand_prix,united_states_grand_prix,RUS,adverse,11,33,,,,False,,3,call,0,47.0,14.0,,,
+united_states_grand_prix,united_states_grand_prix,RUS,adverse,11,33,,,,False,,3,call,1,47.0,14.0,,,
+united_states_grand_prix,united_states_grand_prix,RUS,adverse,11,33,,,,False,,3,call,2,47.0,14.0,,,
+united_states_grand_prix,united_states_grand_prix,RUS,adverse,11,33,,,,False,,3,call,3,47.0,14.0,,,
+united_states_grand_prix,united_states_grand_prix,RUS,adverse,11,33,,,,False,,3,call,4,40.0,7.0,,,
+united_states_grand_prix,united_states_grand_prix,TSU,adverse,11,29,,,,False,,2,call,0,22.0,7.0,,,
+united_states_grand_prix,united_states_grand_prix,TSU,adverse,11,29,,,,False,,2,call,1,22.0,7.0,,,
+united_states_grand_prix,united_states_grand_prix,TSU,adverse,11,29,,,,False,,2,call,2,20.0,9.0,,,
+united_states_grand_prix,united_states_grand_prix,TSU,adverse,11,29,,,,False,,2,call,3,24.0,5.0,,,
+united_states_grand_prix,united_states_grand_prix,TSU,adverse,11,29,,,,False,,2,call,4,22.0,7.0,,,
+united_states_grand_prix,united_states_grand_prix,TSU,adverse,11,29,,,,False,,3,call,0,28.0,1.0,,,
+united_states_grand_prix,united_states_grand_prix,TSU,adverse,11,29,,,,False,,3,call,1,28.0,1.0,,,
+united_states_grand_prix,united_states_grand_prix,TSU,adverse,11,29,,,,False,,3,call,2,28.0,1.0,,,
+united_states_grand_prix,united_states_grand_prix,TSU,adverse,11,29,,,,False,,3,call,3,28.0,1.0,,,
+united_states_grand_prix,united_states_grand_prix,TSU,adverse,11,29,,,,False,,3,call,4,28.0,1.0,,,
+united_states_grand_prix,united_states_grand_prix,VER,adverse,11,33,,,,False,,2,call,0,24.0,9.0,,,
+united_states_grand_prix,united_states_grand_prix,VER,adverse,11,33,,,,False,,2,call,1,25.0,8.0,,,
+united_states_grand_prix,united_states_grand_prix,VER,adverse,11,33,,,,False,,2,call,2,24.0,9.0,,,
+united_states_grand_prix,united_states_grand_prix,VER,adverse,11,33,,,,False,,2,call,3,21.0,12.0,,,
+united_states_grand_prix,united_states_grand_prix,VER,adverse,11,33,,,,False,,2,call,4,21.0,12.0,,,
+united_states_grand_prix,united_states_grand_prix,VER,adverse,11,33,,,,False,,3,call,0,28.0,5.0,,,
+united_states_grand_prix,united_states_grand_prix,VER,adverse,11,33,,,,False,,3,call,1,28.0,5.0,,,
+united_states_grand_prix,united_states_grand_prix,VER,adverse,11,33,,,,False,,3,call,2,28.0,5.0,,,
+united_states_grand_prix,united_states_grand_prix,VER,adverse,11,33,,,,False,,3,call,3,28.0,5.0,,,
+united_states_grand_prix,united_states_grand_prix,VER,adverse,11,33,,,,False,,3,call,4,28.0,5.0,,,
+abu_dhabi_grand_prix,abu_dhabi_grand_prix,ANT,clean,12,32,32.0,36.5,41.25,False,33.0,2,case_median,0,15.0,17.0,,,18.0
+abu_dhabi_grand_prix,abu_dhabi_grand_prix,NOR,clean,12,16,14.0,16.0,18.0,True,13.0,2,case_median,0,24.0,8.0,0.0,8.0,11.0
+abu_dhabi_grand_prix,abu_dhabi_grand_prix,PIA,clean,12,41,32.0,36.5,41.25,False,41.0,2,case_median,0,27.0,14.0,,,14.0
+abu_dhabi_grand_prix,abu_dhabi_grand_prix,TSU,clean,12,32,32.0,36.5,41.25,False,37.0,2,case_median,0,20.0,12.0,,,17.0
+abu_dhabi_grand_prix,abu_dhabi_grand_prix,VER,clean,12,23,14.0,16.0,18.0,True,29.0,2,case_median,0,26.0,3.0,0.0,10.0,3.0
+hungarian_grand_prix,hungarian_grand_prix,ANT,clean,14,21,18.5,21.0,34.5,True,32.0,2,case_median,0,27.0,6.0,1.0,6.0,5.0
+hungarian_grand_prix,hungarian_grand_prix,NOR,clean,14,31,18.5,21.0,34.5,True,35.0,2,case_median,0,24.0,7.0,1.0,3.0,11.0
+hungarian_grand_prix,hungarian_grand_prix,PIA,clean,14,18,18.5,21.0,34.5,True,29.0,2,case_median,0,23.0,5.0,1.0,2.0,6.0
+hungarian_grand_prix,hungarian_grand_prix,RUS,clean,14,19,18.5,21.0,34.5,True,29.0,2,case_median,0,25.0,6.0,1.0,4.0,4.0
+hungarian_grand_prix,hungarian_grand_prix,TSU,clean,14,20,18.5,21.0,34.5,True,26.0,2,case_median,0,25.0,5.0,1.0,4.0,1.0
+italian_grand_prix,italian_grand_prix,ANT,clean,11,28,20.0,30.0,37.0,True,40.0,2,case_median,0,23.0,5.0,1.0,7.0,17.0
+italian_grand_prix,italian_grand_prix,NOR,clean,11,46,20.0,30.0,37.0,True,35.0,2,case_median,0,23.0,23.0,1.0,7.0,12.0
+italian_grand_prix,italian_grand_prix,PIA,clean,11,45,20.0,30.0,37.0,True,48.0,2,case_median,0,23.0,22.0,1.0,7.0,25.0
+italian_grand_prix,italian_grand_prix,RUS,clean,11,27,20.0,30.0,37.0,True,31.0,2,case_median,0,21.0,6.0,1.0,9.0,10.0
+italian_grand_prix,italian_grand_prix,TSU,clean,11,19,20.0,30.0,37.0,True,32.0,2,case_median,0,24.0,5.0,1.0,6.0,8.0
+italian_grand_prix,italian_grand_prix,VER,clean,11,37,20.0,30.0,37.0,True,33.0,2,case_median,0,23.0,14.0,1.0,7.0,10.0
+japanese_grand_prix,japanese_grand_prix,ANT,clean,11,31,21.0,23.0,24.5,True,22.0,2,case_median,0,23.0,8.0,1.0,0.0,1.0
+japanese_grand_prix,japanese_grand_prix,NOR,clean,11,21,21.0,23.0,24.5,True,22.0,2,case_median,0,24.0,3.0,1.0,1.0,2.0
+japanese_grand_prix,japanese_grand_prix,PIA,clean,11,20,21.0,23.0,24.5,True,12.0,2,case_median,0,23.0,3.0,1.0,0.0,11.0
+japanese_grand_prix,japanese_grand_prix,RUS,clean,11,19,21.0,23.0,24.5,True,12.0,2,case_median,0,23.0,4.0,1.0,0.0,11.0
+japanese_grand_prix,japanese_grand_prix,TSU,clean,11,23,21.0,23.0,24.5,True,12.0,2,case_median,0,24.0,1.0,1.0,1.0,12.0
+japanese_grand_prix,japanese_grand_prix,VER,clean,11,21,21.0,23.0,24.5,True,18.0,2,case_median,0,24.0,3.0,1.0,1.0,6.0
+saudi_arabian_grand_prix,saudi_arabian_grand_prix,ANT,adverse,10,19,,,,False,,2,case_median,0,22.0,3.0,,,
+saudi_arabian_grand_prix,saudi_arabian_grand_prix,NOR,adverse,10,34,,,,False,,2,case_median,0,24.0,10.0,,,
+saudi_arabian_grand_prix,saudi_arabian_grand_prix,PIA,adverse,10,19,,,,False,,2,case_median,0,22.0,3.0,,,
+saudi_arabian_grand_prix,saudi_arabian_grand_prix,RUS,adverse,10,20,,,,False,,2,case_median,0,22.0,2.0,,,
+saudi_arabian_grand_prix,saudi_arabian_grand_prix,VER,adverse,10,21,,,,False,,2,case_median,0,22.0,1.0,,,
+spanish_grand_prix,spanish_grand_prix,ANT,clean,13,21,10.75,16.5,19.75,True,19.0,2,case_median,0,20.0,1.0,0.0,3.5,1.0
+spanish_grand_prix,spanish_grand_prix,NOR,clean,13,21,10.75,16.5,19.75,True,23.0,2,case_median,0,22.0,1.0,0.0,5.5,1.0
+spanish_grand_prix,spanish_grand_prix,PIA,clean,13,22,10.75,16.5,19.75,True,20.0,2,case_median,0,20.0,2.0,0.0,3.5,0.0
+spanish_grand_prix,spanish_grand_prix,RUS,clean,13,20,10.75,16.5,19.75,True,18.0,2,case_median,0,16.0,4.0,1.0,0.5,2.0
+united_states_grand_prix,united_states_grand_prix,ANT,adverse,11,31,,,,False,,2,case_median,0,16.0,15.0,,,
+united_states_grand_prix,united_states_grand_prix,NOR,adverse,11,32,,,,False,,2,case_median,0,23.0,9.0,,,
+united_states_grand_prix,united_states_grand_prix,PIA,adverse,11,30,,,,False,,2,case_median,0,24.0,6.0,,,
+united_states_grand_prix,united_states_grand_prix,RUS,adverse,11,33,,,,False,,2,case_median,0,22.0,11.0,,,
+united_states_grand_prix,united_states_grand_prix,TSU,adverse,11,29,,,,False,,2,case_median,0,22.0,7.0,,,
+united_states_grand_prix,united_states_grand_prix,VER,adverse,11,33,,,,False,,2,case_median,0,24.0,9.0,,,
+abu_dhabi_grand_prix,abu_dhabi_grand_prix,ANT,clean,12,32,32.0,36.5,41.25,False,33.0,3,case_median,0,46.0,14.0,,,13.0
+abu_dhabi_grand_prix,abu_dhabi_grand_prix,NOR,clean,12,16,14.0,16.0,18.0,True,13.0,3,case_median,0,27.0,11.0,0.0,11.0,14.0
+abu_dhabi_grand_prix,abu_dhabi_grand_prix,PIA,clean,12,41,32.0,36.5,41.25,False,41.0,3,case_median,0,38.0,3.0,,,3.0
+abu_dhabi_grand_prix,abu_dhabi_grand_prix,TSU,clean,12,32,32.0,36.5,41.25,False,37.0,3,case_median,0,21.0,11.0,,,16.0
+abu_dhabi_grand_prix,abu_dhabi_grand_prix,VER,clean,12,23,14.0,16.0,18.0,True,29.0,3,case_median,0,16.0,7.0,1.0,0.0,13.0
+hungarian_grand_prix,hungarian_grand_prix,ANT,clean,14,21,18.5,21.0,34.5,True,32.0,3,case_median,0,34.0,13.0,1.0,13.0,2.0
+hungarian_grand_prix,hungarian_grand_prix,NOR,clean,14,31,18.5,21.0,34.5,True,35.0,3,case_median,0,34.0,3.0,1.0,13.0,1.0
+hungarian_grand_prix,hungarian_grand_prix,PIA,clean,14,18,18.5,21.0,34.5,True,29.0,3,case_median,0,34.0,16.0,1.0,13.0,5.0
+hungarian_grand_prix,hungarian_grand_prix,RUS,clean,14,19,18.5,21.0,34.5,True,29.0,3,case_median,0,34.0,15.0,1.0,13.0,5.0
+hungarian_grand_prix,hungarian_grand_prix,TSU,clean,14,20,18.5,21.0,34.5,True,26.0,3,case_median,0,34.0,14.0,1.0,13.0,8.0
+italian_grand_prix,italian_grand_prix,ANT,clean,11,28,20.0,30.0,37.0,True,40.0,3,case_median,0,26.0,2.0,1.0,4.0,14.0
+italian_grand_prix,italian_grand_prix,NOR,clean,11,46,20.0,30.0,37.0,True,35.0,3,case_median,0,26.0,20.0,1.0,4.0,9.0
+italian_grand_prix,italian_grand_prix,PIA,clean,11,45,20.0,30.0,37.0,True,48.0,3,case_median,0,26.0,19.0,1.0,4.0,22.0
+italian_grand_prix,italian_grand_prix,RUS,clean,11,27,20.0,30.0,37.0,True,31.0,3,case_median,0,26.0,1.0,1.0,4.0,5.0
+italian_grand_prix,italian_grand_prix,TSU,clean,11,19,20.0,30.0,37.0,True,32.0,3,case_median,0,26.0,7.0,1.0,4.0,6.0
+italian_grand_prix,italian_grand_prix,VER,clean,11,37,20.0,30.0,37.0,True,33.0,3,case_median,0,26.0,11.0,1.0,4.0,7.0
+japanese_grand_prix,japanese_grand_prix,ANT,clean,11,31,21.0,23.0,24.5,True,22.0,3,case_median,0,39.0,8.0,0.0,16.0,17.0
+japanese_grand_prix,japanese_grand_prix,NOR,clean,11,21,21.0,23.0,24.5,True,22.0,3,case_median,0,39.0,18.0,0.0,16.0,17.0
+japanese_grand_prix,japanese_grand_prix,PIA,clean,11,20,21.0,23.0,24.5,True,12.0,3,case_median,0,34.0,14.0,0.0,11.0,22.0
+japanese_grand_prix,japanese_grand_prix,RUS,clean,11,19,21.0,23.0,24.5,True,12.0,3,case_median,0,42.0,23.0,0.0,19.0,30.0
+japanese_grand_prix,japanese_grand_prix,TSU,clean,11,23,21.0,23.0,24.5,True,12.0,3,case_median,0,48.0,25.0,0.0,25.0,36.0
+japanese_grand_prix,japanese_grand_prix,VER,clean,11,21,21.0,23.0,24.5,True,18.0,3,case_median,0,38.0,17.0,0.0,15.0,20.0
+saudi_arabian_grand_prix,saudi_arabian_grand_prix,ANT,adverse,10,19,,,,False,,3,case_median,0,25.0,6.0,,,
+saudi_arabian_grand_prix,saudi_arabian_grand_prix,NOR,adverse,10,34,,,,False,,3,case_median,0,25.0,9.0,,,
+saudi_arabian_grand_prix,saudi_arabian_grand_prix,PIA,adverse,10,19,,,,False,,3,case_median,0,25.0,6.0,,,
+saudi_arabian_grand_prix,saudi_arabian_grand_prix,RUS,adverse,10,20,,,,False,,3,case_median,0,25.0,5.0,,,
+saudi_arabian_grand_prix,saudi_arabian_grand_prix,VER,adverse,10,21,,,,False,,3,case_median,0,18.0,3.0,,,
+spanish_grand_prix,spanish_grand_prix,ANT,clean,13,21,10.75,16.5,19.75,True,19.0,3,case_median,0,28.0,7.0,0.0,11.5,9.0
+spanish_grand_prix,spanish_grand_prix,NOR,clean,13,21,10.75,16.5,19.75,True,23.0,3,case_median,0,28.0,7.0,0.0,11.5,5.0
+spanish_grand_prix,spanish_grand_prix,PIA,clean,13,22,10.75,16.5,19.75,True,20.0,3,case_median,0,16.0,6.0,1.0,0.5,4.0
+spanish_grand_prix,spanish_grand_prix,RUS,clean,13,20,10.75,16.5,19.75,True,18.0,3,case_median,0,19.0,1.0,1.0,2.5,1.0
+united_states_grand_prix,united_states_grand_prix,ANT,adverse,11,31,,,,False,,3,case_median,0,28.0,3.0,,,
+united_states_grand_prix,united_states_grand_prix,NOR,adverse,11,32,,,,False,,3,case_median,0,28.0,4.0,,,
+united_states_grand_prix,united_states_grand_prix,PIA,adverse,11,30,,,,False,,3,case_median,0,47.0,17.0,,,
+united_states_grand_prix,united_states_grand_prix,RUS,adverse,11,33,,,,False,,3,case_median,0,47.0,14.0,,,
+united_states_grand_prix,united_states_grand_prix,TSU,adverse,11,29,,,,False,,3,case_median,0,28.0,1.0,,,
+united_states_grand_prix,united_states_grand_prix,VER,adverse,11,33,,,,False,,3,case_median,0,28.0,5.0,,,

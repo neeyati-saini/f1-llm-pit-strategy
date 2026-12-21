@@ -1,0 +1,299 @@
+race,race_slug,driver,tier,decision_lap,actual_lap,setup,basis,repeat,pit_lap,compound,lap_offset,delta_s,outcome,delta_clamped_s,outcome_clamped,team_rank,advisor_rank,rank_gain,team_compound,scorable,reason,compound_match,compound_only_delta_s
+Abu Dhabi Grand Prix,abu_dhabi_grand_prix,ANT,clean,12,32,2,case_median,0,15,MEDIUM,-17,28.844965912595583,loss,28.844965912595583,loss,15,16.0,-1.0,MEDIUM,True,,True,
+Abu Dhabi Grand Prix,abu_dhabi_grand_prix,ANT,clean,12,32,2,call,0,15,MEDIUM,-17,28.844965912595583,loss,28.844965912595583,loss,15,16.0,-1.0,MEDIUM,True,,True,
+Abu Dhabi Grand Prix,abu_dhabi_grand_prix,ANT,clean,12,32,2,call,1,15,MEDIUM,-17,28.844965912595583,loss,28.844965912595583,loss,15,16.0,-1.0,MEDIUM,True,,True,
+Abu Dhabi Grand Prix,abu_dhabi_grand_prix,ANT,clean,12,32,2,call,2,14,MEDIUM,-18,31.83030208270442,loss,31.83030208270442,loss,15,16.0,-1.0,MEDIUM,True,,True,
+Abu Dhabi Grand Prix,abu_dhabi_grand_prix,NOR,clean,12,16,2,case_median,0,24,HARD,8,3.8731273101708155,loss,3.8731273101708155,loss,3,3.0,0.0,HARD,True,,True,
+Abu Dhabi Grand Prix,abu_dhabi_grand_prix,NOR,clean,12,16,2,call,0,24,HARD,8,3.8731273101708155,loss,3.8731273101708155,loss,3,3.0,0.0,HARD,True,,True,
+Abu Dhabi Grand Prix,abu_dhabi_grand_prix,NOR,clean,12,16,2,call,1,24,HARD,8,3.8731273101708155,loss,3.8731273101708155,loss,3,3.0,0.0,HARD,True,,True,
+Abu Dhabi Grand Prix,abu_dhabi_grand_prix,NOR,clean,12,16,2,call,2,25,HARD,9,5.00155495862613,loss,5.00155495862613,loss,3,3.0,0.0,HARD,True,,True,
+Abu Dhabi Grand Prix,abu_dhabi_grand_prix,PIA,clean,12,41,2,case_median,0,26,MEDIUM,-15,3.975216021648123,loss,3.975216021648123,loss,2,2.0,0.0,MEDIUM,True,,True,
+Abu Dhabi Grand Prix,abu_dhabi_grand_prix,PIA,clean,12,41,2,call,0,28,MEDIUM,-13,1.583914429674678,tie,1.583914429674678,tie,2,2.0,0.0,MEDIUM,True,,True,
+Abu Dhabi Grand Prix,abu_dhabi_grand_prix,PIA,clean,12,41,2,call,1,24,MEDIUM,-17,6.93921693334066,loss,6.93921693334066,loss,2,3.0,-1.0,MEDIUM,True,,True,
+Abu Dhabi Grand Prix,abu_dhabi_grand_prix,PIA,clean,12,41,2,call,2,26,MEDIUM,-15,3.975216021648123,loss,3.975216021648123,loss,2,2.0,0.0,MEDIUM,True,,True,
+Abu Dhabi Grand Prix,abu_dhabi_grand_prix,TSU,clean,12,32,2,case_median,0,20,MEDIUM,-12,16.065907510997874,loss,16.065907510997874,loss,14,16.0,-2.0,MEDIUM,True,,True,
+Abu Dhabi Grand Prix,abu_dhabi_grand_prix,TSU,clean,12,32,2,call,0,22,MEDIUM,-10,11.95650795986721,loss,11.95650795986721,loss,14,16.0,-2.0,MEDIUM,True,,True,
+Abu Dhabi Grand Prix,abu_dhabi_grand_prix,TSU,clean,12,32,2,call,1,20,MEDIUM,-12,16.065907510997874,loss,16.065907510997874,loss,14,16.0,-2.0,MEDIUM,True,,True,
+Abu Dhabi Grand Prix,abu_dhabi_grand_prix,TSU,clean,12,32,2,call,2,20,MEDIUM,-12,16.065907510997874,loss,16.065907510997874,loss,14,16.0,-2.0,MEDIUM,True,,True,
+Abu Dhabi Grand Prix,abu_dhabi_grand_prix,VER,clean,12,23,2,case_median,0,25,HARD,2,0.38685397295661517,tie,0.38685397295661517,tie,1,1.0,0.0,HARD,True,,True,
+Abu Dhabi Grand Prix,abu_dhabi_grand_prix,VER,clean,12,23,2,call,0,27,HARD,4,1.346407265632351,tie,1.346407265632351,tie,1,1.0,0.0,HARD,True,,True,
+Abu Dhabi Grand Prix,abu_dhabi_grand_prix,VER,clean,12,23,2,call,1,25,HARD,2,0.38685397295661517,tie,0.38685397295661517,tie,1,1.0,0.0,HARD,True,,True,
+Abu Dhabi Grand Prix,abu_dhabi_grand_prix,VER,clean,12,23,2,call,2,24,HARD,1,0.12183957151341929,tie,0.12183957151341929,tie,1,1.0,0.0,HARD,True,,True,
+Hungarian Grand Prix,hungarian_grand_prix,ANT,clean,14,21,2,case_median,0,27,HARD,6,-4.888172288482281,win,-4.888172288482281,win,10,,,HARD,True,,True,
+Hungarian Grand Prix,hungarian_grand_prix,ANT,clean,14,21,2,call,0,26,HARD,5,-4.307440883995781,win,-4.307440883995781,win,10,,,HARD,True,,True,
+Hungarian Grand Prix,hungarian_grand_prix,ANT,clean,14,21,2,call,1,28,HARD,7,-5.375318102197909,win,-5.375318102197909,win,10,,,HARD,True,,True,
+Hungarian Grand Prix,hungarian_grand_prix,ANT,clean,14,21,2,call,2,27,HARD,6,-4.888172288482281,win,-4.888172288482281,win,10,,,HARD,True,,True,
+Hungarian Grand Prix,hungarian_grand_prix,NOR,clean,14,31,2,case_median,0,23,HARD,-8,4.271508872808468,loss,4.271508872808468,loss,1,2.0,-1.0,HARD,True,,True,
+Hungarian Grand Prix,hungarian_grand_prix,NOR,clean,14,31,2,call,0,19,HARD,-12,8.653317487713977,loss,8.653317487713977,loss,1,2.0,-1.0,HARD,True,,True,
+Hungarian Grand Prix,hungarian_grand_prix,NOR,clean,14,31,2,call,1,25,HARD,-6,2.642118109981041,loss,2.642118109981041,loss,1,2.0,-1.0,HARD,True,,True,
+Hungarian Grand Prix,hungarian_grand_prix,NOR,clean,14,31,2,call,2,23,HARD,-8,4.271508872808468,loss,4.271508872808468,loss,1,2.0,-1.0,HARD,True,,True,
+Hungarian Grand Prix,hungarian_grand_prix,PIA,clean,14,18,2,case_median,0,24,HARD,6,0.28689581619110527,tie,0.28689581619110527,tie,2,2.0,0.0,HARD,True,,True,
+Hungarian Grand Prix,hungarian_grand_prix,PIA,clean,14,18,2,call,0,24,HARD,6,0.28689581619110527,tie,0.28689581619110527,tie,2,2.0,0.0,HARD,True,,True,
+Hungarian Grand Prix,hungarian_grand_prix,PIA,clean,14,18,2,call,1,25,HARD,7,0.6622613532543795,tie,0.6622613532543795,tie,2,2.0,0.0,HARD,True,,True,
+Hungarian Grand Prix,hungarian_grand_prix,PIA,clean,14,18,2,call,2,23,HARD,5,0.005115869898702385,tie,0.005115869898702385,tie,2,2.0,0.0,HARD,True,,True,
+Hungarian Grand Prix,hungarian_grand_prix,RUS,clean,14,19,2,case_median,0,25,HARD,6,1.3971780599003552,tie,1.3971780599003552,tie,3,3.0,0.0,HARD,True,,True,
+Hungarian Grand Prix,hungarian_grand_prix,RUS,clean,14,19,2,call,0,24,HARD,5,0.9303510729897368,tie,0.9303510729897368,tie,3,3.0,0.0,HARD,True,,True,
+Hungarian Grand Prix,hungarian_grand_prix,RUS,clean,14,19,2,call,1,25,HARD,6,1.3971780599003552,tie,1.3971780599003552,tie,3,3.0,0.0,HARD,True,,True,
+Hungarian Grand Prix,hungarian_grand_prix,RUS,clean,14,19,2,call,2,26,HARD,7,1.9575906375818448,tie,1.9575906375818448,tie,3,3.0,0.0,HARD,True,,True,
+Hungarian Grand Prix,hungarian_grand_prix,TSU,clean,14,20,2,case_median,0,25,HARD,5,2.6414472593998966,loss,2.6414472593998966,loss,18,,,SOFT,True,,False,-1.698853306143647
+Hungarian Grand Prix,hungarian_grand_prix,TSU,clean,14,20,2,call,0,25,HARD,5,2.6414472593998966,loss,2.6414472593998966,loss,18,,,SOFT,True,,False,-1.698853306143647
+Hungarian Grand Prix,hungarian_grand_prix,TSU,clean,14,20,2,call,1,28,HARD,8,5.200979015511692,loss,5.200979015511692,loss,18,,,SOFT,True,,False,-1.698853306143647
+Hungarian Grand Prix,hungarian_grand_prix,TSU,clean,14,20,2,call,2,25,HARD,5,2.6414472593998966,loss,2.6414472593998966,loss,18,,,SOFT,True,,False,-1.698853306143647
+Italian Grand Prix,italian_grand_prix,ANT,clean,11,28,2,case_median,0,23,HARD,-5,0.4572258464808314,tie,0.4572258464808314,tie,8,8.0,0.0,HARD,True,,True,
+Italian Grand Prix,italian_grand_prix,ANT,clean,11,28,2,call,0,23,HARD,-5,0.4572258464808314,tie,0.4572258464808314,tie,8,8.0,0.0,HARD,True,,True,
+Italian Grand Prix,italian_grand_prix,ANT,clean,11,28,2,call,1,22,HARD,-6,0.6460718209791523,tie,0.6460718209791523,tie,8,8.0,0.0,HARD,True,,True,
+Italian Grand Prix,italian_grand_prix,ANT,clean,11,28,2,call,2,24,HARD,-4,0.3008468070498935,tie,0.3008468070498935,tie,8,8.0,0.0,HARD,True,,True,
+Italian Grand Prix,italian_grand_prix,NOR,clean,11,46,2,case_median,0,23,HARD,-23,-3.9312235783968745,win,-3.9312235783968745,win,2,2.0,0.0,SOFT,True,,False,-0.40419593419105837
+Italian Grand Prix,italian_grand_prix,NOR,clean,11,46,2,call,0,23,HARD,-23,-3.9312235783968745,win,-3.9312235783968745,win,2,2.0,0.0,SOFT,True,,False,-0.40419593419105837
+Italian Grand Prix,italian_grand_prix,NOR,clean,11,46,2,call,1,24,HARD,-22,-4.096971384054029,win,-4.096971384054029,win,2,2.0,0.0,SOFT,True,,False,-0.40419593419105837
+Italian Grand Prix,italian_grand_prix,NOR,clean,11,46,2,call,2,23,HARD,-23,-3.9312235783968745,win,-3.9312235783968745,win,2,2.0,0.0,SOFT,True,,False,-0.40419593419105837
+Italian Grand Prix,italian_grand_prix,PIA,clean,11,45,2,case_median,0,23,HARD,-22,-3.423630244183471,win,-3.423630244183471,win,3,2.0,1.0,SOFT,True,,False,-0.4544961320291705
+Italian Grand Prix,italian_grand_prix,PIA,clean,11,45,2,call,0,23,HARD,-22,-3.423630244183471,win,-3.423630244183471,win,3,2.0,1.0,SOFT,True,,False,-0.4544961320291705
+Italian Grand Prix,italian_grand_prix,PIA,clean,11,45,2,call,1,24,HARD,-21,-3.589378049840626,win,-3.589378049840626,win,3,2.0,1.0,SOFT,True,,False,-0.4544961320291705
+Italian Grand Prix,italian_grand_prix,PIA,clean,11,45,2,call,2,23,HARD,-22,-3.423630244183471,win,-3.423630244183471,win,3,2.0,1.0,SOFT,True,,False,-0.4544961320291705
+Italian Grand Prix,italian_grand_prix,RUS,clean,11,27,2,case_median,0,22,HARD,-5,0.6195605218177462,tie,0.6195605218177462,tie,5,5.0,0.0,HARD,True,,True,
+Italian Grand Prix,italian_grand_prix,RUS,clean,11,27,2,call,0,23,HARD,-4,0.4307145473194254,tie,0.4307145473194254,tie,5,5.0,0.0,HARD,True,,True,
+Italian Grand Prix,italian_grand_prix,RUS,clean,11,27,2,call,1,22,HARD,-5,0.6195605218177462,tie,0.6195605218177462,tie,5,5.0,0.0,HARD,True,,True,
+Italian Grand Prix,italian_grand_prix,RUS,clean,11,27,2,call,2,21,HARD,-6,0.840873431383443,tie,0.840873431383443,tie,5,5.0,0.0,HARD,True,,True,
+Italian Grand Prix,italian_grand_prix,TSU,clean,11,19,2,case_median,0,24,HARD,5,-1.1065645478285262,tie,-1.1065645478285262,tie,13,13.0,0.0,HARD,True,,True,
+Italian Grand Prix,italian_grand_prix,TSU,clean,11,19,2,call,0,24,HARD,5,-1.1065645478285262,tie,-1.1065645478285262,tie,13,13.0,0.0,HARD,True,,True,
+Italian Grand Prix,italian_grand_prix,TSU,clean,11,19,2,call,1,24,HARD,5,-1.1065645478285262,tie,-1.1065645478285262,tie,13,13.0,0.0,HARD,True,,True,
+Italian Grand Prix,italian_grand_prix,TSU,clean,11,19,2,call,2,24,HARD,5,-1.1065645478285262,tie,-1.1065645478285262,tie,13,13.0,0.0,HARD,True,,True,
+Italian Grand Prix,italian_grand_prix,VER,clean,11,37,2,case_median,0,23,HARD,-14,-0.7651845390988825,tie,-0.7651845390988825,tie,1,1.0,0.0,HARD,True,,True,
+Italian Grand Prix,italian_grand_prix,VER,clean,11,37,2,call,0,23,HARD,-14,-0.7651845390988825,tie,-0.7651845390988825,tie,1,1.0,0.0,HARD,True,,True,
+Italian Grand Prix,italian_grand_prix,VER,clean,11,37,2,call,1,24,HARD,-13,-0.9215635785298204,tie,-0.9215635785298204,tie,1,1.0,0.0,HARD,True,,True,
+Italian Grand Prix,italian_grand_prix,VER,clean,11,37,2,call,2,23,HARD,-14,-0.7651845390988825,tie,-0.7651845390988825,tie,1,1.0,0.0,HARD,True,,True,
+Japanese Grand Prix,japanese_grand_prix,ANT,clean,11,31,2,case_median,0,23,HARD,-8,-4.506697188191119,win,-4.506697188191119,win,6,4.0,2.0,HARD,True,,True,
+Japanese Grand Prix,japanese_grand_prix,ANT,clean,11,31,2,call,0,23,HARD,-8,-4.506697188191119,win,-4.506697188191119,win,6,4.0,2.0,HARD,True,,True,
+Japanese Grand Prix,japanese_grand_prix,ANT,clean,11,31,2,call,1,22,HARD,-9,-4.827122388352841,win,-4.827122388352841,win,6,4.0,2.0,HARD,True,,True,
+Japanese Grand Prix,japanese_grand_prix,ANT,clean,11,31,2,call,2,25,HARD,-6,-3.7039054889595704,win,-3.7039054889595704,win,6,4.0,2.0,HARD,True,,True,
+Japanese Grand Prix,japanese_grand_prix,NOR,clean,11,21,2,case_median,0,25,HARD,4,1.3896616665856314,tie,1.3896616665856314,tie,2,3.0,-1.0,HARD,True,,True,
+Japanese Grand Prix,japanese_grand_prix,NOR,clean,11,21,2,call,0,22,HARD,1,0.2664447671923611,tie,0.2664447671923611,tie,2,2.0,0.0,HARD,True,,True,
+Japanese Grand Prix,japanese_grand_prix,NOR,clean,11,21,2,call,1,25,HARD,4,1.3896616665856314,tie,1.3896616665856314,tie,2,3.0,-1.0,HARD,True,,True,
+Japanese Grand Prix,japanese_grand_prix,NOR,clean,11,21,2,call,2,26,HARD,5,1.8720281656554647,tie,1.8720281656554647,tie,2,3.0,-1.0,HARD,True,,True,
+Japanese Grand Prix,japanese_grand_prix,PIA,clean,11,20,2,case_median,0,22,HARD,2,0.4789091014153328,tie,0.4789091014153328,tie,3,3.0,0.0,HARD,True,,True,
+Japanese Grand Prix,japanese_grand_prix,PIA,clean,11,20,2,call,0,23,HARD,3,0.7993343015770549,tie,0.7993343015770549,tie,3,3.0,0.0,HARD,True,,True,
+Japanese Grand Prix,japanese_grand_prix,PIA,clean,11,20,2,call,1,22,HARD,2,0.4789091014153328,tie,0.4789091014153328,tie,3,3.0,0.0,HARD,True,,True,
+Japanese Grand Prix,japanese_grand_prix,PIA,clean,11,20,2,call,2,22,HARD,2,0.4789091014153328,tie,0.4789091014153328,tie,3,3.0,0.0,HARD,True,,True,
+Japanese Grand Prix,japanese_grand_prix,RUS,clean,11,19,2,case_median,0,24,HARD,5,1.3322238359617415,tie,1.3322238359617415,tie,5,6.0,-1.0,HARD,True,,True,
+Japanese Grand Prix,japanese_grand_prix,RUS,clean,11,19,2,call,0,22,HARD,3,0.6373930026689365,tie,0.6373930026689365,tie,5,5.0,0.0,HARD,True,,True,
+Japanese Grand Prix,japanese_grand_prix,RUS,clean,11,19,2,call,1,24,HARD,5,1.3322238359617415,tie,1.3322238359617415,tie,5,6.0,-1.0,HARD,True,,True,
+Japanese Grand Prix,japanese_grand_prix,RUS,clean,11,19,2,call,2,24,HARD,5,1.3322238359617415,tie,1.3322238359617415,tie,5,6.0,-1.0,HARD,True,,True,
+Japanese Grand Prix,japanese_grand_prix,TSU,clean,11,23,2,case_median,0,24,HARD,1,0.374405633131083,tie,0.374405633131083,tie,12,12.0,0.0,HARD,True,,True,
+Japanese Grand Prix,japanese_grand_prix,TSU,clean,11,23,2,call,0,24,HARD,1,0.374405633131083,tie,0.374405633131083,tie,12,12.0,0.0,HARD,True,,True,
+Japanese Grand Prix,japanese_grand_prix,TSU,clean,11,23,2,call,1,25,HARD,2,0.8027916992315483,tie,0.8027916992315483,tie,12,12.0,0.0,HARD,True,,True,
+Japanese Grand Prix,japanese_grand_prix,TSU,clean,11,23,2,call,2,22,HARD,-1,-0.32042520016172205,tie,-0.32042520016172205,tie,12,12.0,0.0,HARD,True,,True,
+Japanese Grand Prix,japanese_grand_prix,VER,clean,11,21,2,case_median,0,24,HARD,3,0.9612756004851661,tie,0.9612756004851661,tie,1,1.0,0.0,HARD,True,,True,
+Japanese Grand Prix,japanese_grand_prix,VER,clean,11,21,2,call,0,24,HARD,3,0.9612756004851661,tie,0.9612756004851661,tie,1,1.0,0.0,HARD,True,,True,
+Japanese Grand Prix,japanese_grand_prix,VER,clean,11,21,2,call,1,23,HARD,2,0.5868699673540831,tie,0.5868699673540831,tie,1,1.0,0.0,HARD,True,,True,
+Japanese Grand Prix,japanese_grand_prix,VER,clean,11,21,2,call,2,25,HARD,4,1.3896616665856314,tie,1.3896616665856314,tie,1,1.0,0.0,HARD,True,,True,
+Saudi Arabian Grand Prix,saudi_arabian_grand_prix,ANT,adverse,10,19,2,case_median,0,22,HARD,3,-0.5411967424040327,tie,-0.5411967424040327,tie,6,6.0,0.0,HARD,True,,True,
+Saudi Arabian Grand Prix,saudi_arabian_grand_prix,ANT,adverse,10,19,2,call,0,20,HARD,1,-0.2654826685147924,tie,-0.2654826685147924,tie,6,6.0,0.0,HARD,True,,True,
+Saudi Arabian Grand Prix,saudi_arabian_grand_prix,ANT,adverse,10,19,2,call,1,22,HARD,3,-0.5411967424040327,tie,-0.5411967424040327,tie,6,6.0,0.0,HARD,True,,True,
+Saudi Arabian Grand Prix,saudi_arabian_grand_prix,ANT,adverse,10,19,2,call,2,22,HARD,3,-0.5411967424040327,tie,-0.5411967424040327,tie,6,6.0,0.0,HARD,True,,True,
+Saudi Arabian Grand Prix,saudi_arabian_grand_prix,NOR,adverse,10,34,2,case_median,0,24,MEDIUM,-10,-1.3785703694461944,tie,-1.3785703694461944,tie,4,3.0,1.0,MEDIUM,True,,True,
+Saudi Arabian Grand Prix,saudi_arabian_grand_prix,NOR,adverse,10,34,2,call,0,24,MEDIUM,-10,-1.3785703694461944,tie,-1.3785703694461944,tie,4,3.0,1.0,MEDIUM,True,,True,
+Saudi Arabian Grand Prix,saudi_arabian_grand_prix,NOR,adverse,10,34,2,call,1,24,MEDIUM,-10,-1.3785703694461944,tie,-1.3785703694461944,tie,4,3.0,1.0,MEDIUM,True,,True,
+Saudi Arabian Grand Prix,saudi_arabian_grand_prix,NOR,adverse,10,34,2,call,2,24,MEDIUM,-10,-1.3785703694461944,tie,-1.3785703694461944,tie,4,3.0,1.0,MEDIUM,True,,True,
+Saudi Arabian Grand Prix,saudi_arabian_grand_prix,PIA,adverse,10,19,2,case_median,0,22,HARD,3,-0.5411967424040327,tie,-0.5411967424040327,tie,1,1.0,0.0,HARD,True,,True,
+Saudi Arabian Grand Prix,saudi_arabian_grand_prix,PIA,adverse,10,19,2,call,0,21,HARD,2,-0.44588158264947,tie,-0.44588158264947,tie,1,1.0,0.0,HARD,True,,True,
+Saudi Arabian Grand Prix,saudi_arabian_grand_prix,PIA,adverse,10,19,2,call,1,22,HARD,3,-0.5411967424040327,tie,-0.5411967424040327,tie,1,1.0,0.0,HARD,True,,True,
+Saudi Arabian Grand Prix,saudi_arabian_grand_prix,PIA,adverse,10,19,2,call,2,22,HARD,3,-0.5411967424040327,tie,-0.5411967424040327,tie,1,1.0,0.0,HARD,True,,True,
+Saudi Arabian Grand Prix,saudi_arabian_grand_prix,RUS,adverse,10,20,2,case_median,0,20,HARD,0,0.0,tie,0.0,tie,5,5.0,0.0,HARD,True,,True,
+Saudi Arabian Grand Prix,saudi_arabian_grand_prix,RUS,adverse,10,20,2,call,0,22,HARD,2,-0.2757140738892403,tie,-0.2757140738892403,tie,5,5.0,0.0,HARD,True,,True,
+Saudi Arabian Grand Prix,saudi_arabian_grand_prix,RUS,adverse,10,20,2,call,1,20,HARD,0,0.0,tie,0.0,tie,5,5.0,0.0,HARD,True,,True,
+Saudi Arabian Grand Prix,saudi_arabian_grand_prix,RUS,adverse,10,20,2,call,2,20,HARD,0,0.0,tie,0.0,tie,5,5.0,0.0,HARD,True,,True,
+Saudi Arabian Grand Prix,saudi_arabian_grand_prix,VER,adverse,10,21,2,case_median,0,20,HARD,-1,0.18039891413467757,tie,0.18039891413467757,tie,2,2.0,0.0,HARD,True,,True,
+Saudi Arabian Grand Prix,saudi_arabian_grand_prix,VER,adverse,10,21,2,call,0,20,HARD,-1,0.18039891413467757,tie,0.18039891413467757,tie,2,2.0,0.0,HARD,True,,True,
+Saudi Arabian Grand Prix,saudi_arabian_grand_prix,VER,adverse,10,21,2,call,1,20,HARD,-1,0.18039891413467757,tie,0.18039891413467757,tie,2,2.0,0.0,HARD,True,,True,
+Saudi Arabian Grand Prix,saudi_arabian_grand_prix,VER,adverse,10,21,2,call,2,22,HARD,1,-0.09531515975456273,tie,-0.09531515975456273,tie,2,2.0,0.0,HARD,True,,True,
+Spanish Grand Prix,spanish_grand_prix,ANT,clean,13,21,2,case_median,0,20,HARD,-1,-0.01624124889347911,tie,-0.01624124889347911,tie,18,,,MEDIUM,True,,False,11.634002493823473
+Spanish Grand Prix,spanish_grand_prix,ANT,clean,13,21,2,call,0,22,HARD,1,0.16912136656742405,tie,0.16912136656742405,tie,18,,,MEDIUM,True,,False,11.634002493823473
+Spanish Grand Prix,spanish_grand_prix,ANT,clean,13,21,2,call,1,20,HARD,-1,-0.01624124889347911,tie,-0.01624124889347911,tie,18,,,MEDIUM,True,,False,11.634002493823473
+Spanish Grand Prix,spanish_grand_prix,ANT,clean,13,21,2,call,2,20,HARD,-1,-0.01624124889347911,tie,-0.01624124889347911,tie,18,,,MEDIUM,True,,False,11.634002493823473
+Spanish Grand Prix,spanish_grand_prix,NOR,clean,13,21,2,case_median,0,22,HARD,1,-0.051379028697311924,tie,-0.051379028697311924,tie,2,2.0,0.0,MEDIUM,True,,False,10.631339047903282
+Spanish Grand Prix,spanish_grand_prix,NOR,clean,13,21,2,call,0,22,HARD,1,-0.051379028697311924,tie,-0.051379028697311924,tie,2,2.0,0.0,MEDIUM,True,,False,10.631339047903282
+Spanish Grand Prix,spanish_grand_prix,NOR,clean,13,21,2,call,1,22,HARD,1,-0.051379028697311924,tie,-0.051379028697311924,tie,2,2.0,0.0,MEDIUM,True,,False,10.631339047903282
+Spanish Grand Prix,spanish_grand_prix,NOR,clean,13,21,2,call,2,22,HARD,1,-0.051379028697311924,tie,-0.051379028697311924,tie,2,2.0,0.0,MEDIUM,True,,False,10.631339047903282
+Spanish Grand Prix,spanish_grand_prix,PIA,clean,13,22,2,case_median,0,20,HARD,-2,0.3747081539471253,tie,0.3747081539471253,tie,1,1.0,0.0,MEDIUM,True,,False,10.631339047903225
+Spanish Grand Prix,spanish_grand_prix,PIA,clean,13,22,2,call,0,20,HARD,-2,0.3747081539471253,tie,0.3747081539471253,tie,1,1.0,0.0,MEDIUM,True,,False,10.631339047903225
+Spanish Grand Prix,spanish_grand_prix,PIA,clean,13,22,2,call,1,20,HARD,-2,0.3747081539471253,tie,0.3747081539471253,tie,1,1.0,0.0,MEDIUM,True,,False,10.631339047903225
+Spanish Grand Prix,spanish_grand_prix,PIA,clean,13,22,2,call,2,22,HARD,0,0.0,tie,0.0,tie,1,1.0,0.0,MEDIUM,True,,False,10.631339047903225
+Spanish Grand Prix,spanish_grand_prix,RUS,clean,13,20,2,case_median,0,16,HARD,-4,-0.4412834808912294,tie,-0.4412834808912294,tie,4,4.0,0.0,MEDIUM,True,,False,5.528723594156588
+Spanish Grand Prix,spanish_grand_prix,RUS,clean,13,20,2,call,0,16,HARD,-4,-0.4412834808912294,tie,-0.4412834808912294,tie,4,4.0,0.0,MEDIUM,True,,False,5.528723594156588
+Spanish Grand Prix,spanish_grand_prix,RUS,clean,13,20,2,call,1,17,HARD,-3,-0.5602827871793465,tie,-0.5602827871793465,tie,4,4.0,0.0,MEDIUM,True,,False,5.528723594156588
+Spanish Grand Prix,spanish_grand_prix,RUS,clean,13,20,2,call,2,16,HARD,-4,-0.4412834808912294,tie,-0.4412834808912294,tie,4,4.0,0.0,MEDIUM,True,,False,5.528723594156588
+United States Grand Prix,united_states_grand_prix,ANT,adverse,11,31,2,case_median,0,16,HARD,-15,10.589089266491634,loss,10.589089266491634,loss,13,15.0,-2.0,SOFT,True,,False,12.1330977831066
+United States Grand Prix,united_states_grand_prix,ANT,adverse,11,31,2,call,0,15,HARD,-16,12.057353840906352,loss,12.057353840906352,loss,13,15.0,-2.0,SOFT,True,,False,12.1330977831066
+United States Grand Prix,united_states_grand_prix,ANT,adverse,11,31,2,call,1,17,HARD,-14,9.216115353324646,loss,9.216115353324646,loss,13,15.0,-2.0,SOFT,True,,False,12.1330977831066
+United States Grand Prix,united_states_grand_prix,ANT,adverse,11,31,2,call,2,16,HARD,-15,10.589089266491634,loss,10.589089266491634,loss,13,15.0,-2.0,SOFT,True,,False,12.1330977831066
+United States Grand Prix,united_states_grand_prix,NOR,adverse,11,32,2,case_median,0,23,HARD,-9,2.9229897549762143,loss,2.9229897549762143,loss,2,2.0,0.0,SOFT,True,,False,12.143326944367843
+United States Grand Prix,united_states_grand_prix,NOR,adverse,11,32,2,call,0,23,HARD,-9,2.9229897549762143,loss,2.9229897549762143,loss,2,2.0,0.0,SOFT,True,,False,12.143326944367843
+United States Grand Prix,united_states_grand_prix,NOR,adverse,11,32,2,call,1,23,HARD,-9,2.9229897549762143,loss,2.9229897549762143,loss,2,2.0,0.0,SOFT,True,,False,12.143326944367843
+United States Grand Prix,united_states_grand_prix,NOR,adverse,11,32,2,call,2,21,HARD,-11,4.620740307584988,loss,4.620740307584988,loss,2,2.0,0.0,SOFT,True,,False,12.143326944367843
+United States Grand Prix,united_states_grand_prix,PIA,adverse,11,30,2,case_median,0,24,HARD,-6,2.2345318203940465,loss,2.2345318203940465,loss,5,5.0,0.0,SOFT,True,,False,12.081572532463241
+United States Grand Prix,united_states_grand_prix,PIA,adverse,11,30,2,call,0,22,HARD,-8,3.741701050507345,loss,3.741701050507345,loss,5,5.0,0.0,SOFT,True,,False,12.081572532463241
+United States Grand Prix,united_states_grand_prix,PIA,adverse,11,30,2,call,1,24,HARD,-6,2.2345318203940465,loss,2.2345318203940465,loss,5,5.0,0.0,SOFT,True,,False,12.081572532463241
+United States Grand Prix,united_states_grand_prix,PIA,adverse,11,30,2,call,2,24,HARD,-6,2.2345318203940465,loss,2.2345318203940465,loss,5,5.0,0.0,SOFT,True,,False,12.081572532463241
+United States Grand Prix,united_states_grand_prix,RUS,adverse,11,33,2,case_median,0,22,HARD,-11,3.572543033859816,loss,3.572543033859816,loss,6,6.0,0.0,SOFT,True,,False,12.11226001624695
+United States Grand Prix,united_states_grand_prix,RUS,adverse,11,33,2,call,0,21,HARD,-12,4.469063640788072,loss,4.469063640788072,loss,6,6.0,0.0,SOFT,True,,False,12.11226001624695
+United States Grand Prix,united_states_grand_prix,RUS,adverse,11,33,2,call,1,22,HARD,-11,3.572543033859816,loss,3.572543033859816,loss,6,6.0,0.0,SOFT,True,,False,12.11226001624695
+United States Grand Prix,united_states_grand_prix,RUS,adverse,11,33,2,call,2,23,HARD,-10,2.771313088179298,loss,2.771313088179298,loss,6,6.0,0.0,SOFT,True,,False,12.11226001624695
+United States Grand Prix,united_states_grand_prix,TSU,adverse,11,29,2,case_median,0,22,HARD,-7,3.6075057335610268,loss,3.6075057335610268,loss,7,7.0,0.0,SOFT,True,,False,11.988751192437732
+United States Grand Prix,united_states_grand_prix,TSU,adverse,11,29,2,call,0,22,HARD,-7,3.6075057335610268,loss,3.6075057335610268,loss,7,7.0,0.0,SOFT,True,,False,11.988751192437732
+United States Grand Prix,united_states_grand_prix,TSU,adverse,11,29,2,call,1,22,HARD,-7,3.6075057335610268,loss,3.6075057335610268,loss,7,7.0,0.0,SOFT,True,,False,11.988751192437732
+United States Grand Prix,united_states_grand_prix,TSU,adverse,11,29,2,call,2,20,HARD,-9,5.4958376086652905,loss,5.4958376086652905,loss,7,8.0,-1.0,SOFT,True,,False,11.988751192437732
+United States Grand Prix,united_states_grand_prix,VER,adverse,11,33,2,case_median,0,24,HARD,-9,2.0653738037465175,loss,2.0653738037465175,loss,1,1.0,0.0,SOFT,True,,False,12.11226001624695
+United States Grand Prix,united_states_grand_prix,VER,adverse,11,33,2,call,0,24,HARD,-9,2.0653738037465175,loss,2.0653738037465175,loss,1,1.0,0.0,SOFT,True,,False,12.11226001624695
+United States Grand Prix,united_states_grand_prix,VER,adverse,11,33,2,call,1,25,HARD,-8,1.454725180561482,tie,1.454725180561482,tie,1,1.0,0.0,SOFT,True,,False,12.11226001624695
+United States Grand Prix,united_states_grand_prix,VER,adverse,11,33,2,call,2,24,HARD,-9,2.0653738037465175,loss,2.0653738037465175,loss,1,1.0,0.0,SOFT,True,,False,12.11226001624695
+Abu Dhabi Grand Prix,abu_dhabi_grand_prix,ANT,clean,12,32,2 v3,case_median,0,23,MEDIUM,-9,10.116570429196528,loss,10.116570429196528,loss,15,16.0,-1.0,MEDIUM,True,,True,
+Abu Dhabi Grand Prix,abu_dhabi_grand_prix,ANT,clean,12,32,2 v3,call,0,14,MEDIUM,-18,31.83030208270442,loss,31.83030208270442,loss,15,16.0,-1.0,MEDIUM,True,,True,
+Abu Dhabi Grand Prix,abu_dhabi_grand_prix,ANT,clean,12,32,2 v3,call,1,23,MEDIUM,-9,10.116570429196528,loss,10.116570429196528,loss,15,16.0,-1.0,MEDIUM,True,,True,
+Abu Dhabi Grand Prix,abu_dhabi_grand_prix,ANT,clean,12,32,2 v3,call,2,27,MEDIUM,-5,4.188568605811469,loss,4.188568605811469,loss,15,16.0,-1.0,MEDIUM,True,,True,
+Abu Dhabi Grand Prix,abu_dhabi_grand_prix,NOR,clean,12,16,2 v3,case_median,0,30,HARD,14,12.791315649849295,loss,12.791315649849295,loss,3,4.0,-1.0,HARD,True,,True,
+Abu Dhabi Grand Prix,abu_dhabi_grand_prix,NOR,clean,12,16,2 v3,call,0,31,HARD,15,14.778792277883255,loss,14.778792277883255,loss,3,4.0,-1.0,HARD,True,,True,
+Abu Dhabi Grand Prix,abu_dhabi_grand_prix,NOR,clean,12,16,2 v3,call,1,30,HARD,14,12.791315649849295,loss,12.791315649849295,loss,3,4.0,-1.0,HARD,True,,True,
+Abu Dhabi Grand Prix,abu_dhabi_grand_prix,NOR,clean,12,16,2 v3,call,2,26,HARD,10,6.273157437011221,loss,6.273157437011221,loss,3,3.0,0.0,HARD,True,,True,
+Abu Dhabi Grand Prix,abu_dhabi_grand_prix,PIA,clean,12,41,2 v3,case_median,0,29,MEDIUM,-12,0.6030258785826135,tie,0.6030258785826135,tie,2,2.0,0.0,MEDIUM,True,,True,
+Abu Dhabi Grand Prix,abu_dhabi_grand_prix,PIA,clean,12,41,2 v3,call,0,29,MEDIUM,-12,0.6030258785826135,tie,0.6030258785826135,tie,2,2.0,0.0,MEDIUM,True,,True,
+Abu Dhabi Grand Prix,abu_dhabi_grand_prix,PIA,clean,12,41,2 v3,call,1,29,HARD,-12,0.6030258785826135,tie,0.6030258785826135,tie,2,2.0,0.0,MEDIUM,True,,False,1.005029295949683
+Abu Dhabi Grand Prix,abu_dhabi_grand_prix,PIA,clean,12,41,2 v3,call,2,29,MEDIUM,-12,0.6030258785826135,tie,0.6030258785826135,tie,2,2.0,0.0,MEDIUM,True,,True,
+Abu Dhabi Grand Prix,abu_dhabi_grand_prix,TSU,clean,12,32,2 v3,case_median,0,29,MEDIUM,-3,2.0836166736975628,loss,2.0836166736975628,loss,14,16.0,-2.0,MEDIUM,True,,True,
+Abu Dhabi Grand Prix,abu_dhabi_grand_prix,TSU,clean,12,32,2 v3,call,0,33,MEDIUM,1,-0.4081892313729867,tie,-0.4081892313729867,tie,14,14.0,0.0,MEDIUM,True,,True,
+Abu Dhabi Grand Prix,abu_dhabi_grand_prix,TSU,clean,12,32,2 v3,call,1,29,MEDIUM,-3,2.0836166736975628,loss,2.0836166736975628,loss,14,16.0,-2.0,MEDIUM,True,,True,
+Abu Dhabi Grand Prix,abu_dhabi_grand_prix,TSU,clean,12,32,2 v3,call,2,29,MEDIUM,-3,2.0836166736975628,loss,2.0836166736975628,loss,14,16.0,-2.0,MEDIUM,True,,True,
+Abu Dhabi Grand Prix,abu_dhabi_grand_prix,VER,clean,12,23,2 v3,case_median,0,26,HARD,3,0.7950432043296161,tie,0.7950432043296161,tie,1,1.0,0.0,HARD,True,,True,
+Abu Dhabi Grand Prix,abu_dhabi_grand_prix,VER,clean,12,23,2 v3,call,0,26,HARD,3,0.7950432043296161,tie,0.7950432043296161,tie,1,1.0,0.0,HARD,True,,True,
+Abu Dhabi Grand Prix,abu_dhabi_grand_prix,VER,clean,12,23,2 v3,call,1,23,HARD,0,0.0,tie,0.0,tie,1,1.0,0.0,HARD,True,,True,
+Abu Dhabi Grand Prix,abu_dhabi_grand_prix,VER,clean,12,23,2 v3,call,2,30,HARD,7,3.8595484291192292,loss,3.8595484291192292,loss,1,1.0,0.0,HARD,True,,True,
+Hungarian Grand Prix,hungarian_grand_prix,ANT,clean,14,21,2 v3,case_median,0,30,HARD,9,-6.06885295731648,win,-6.06885295731648,win,10,,,HARD,True,,True,
+Hungarian Grand Prix,hungarian_grand_prix,ANT,clean,14,21,2 v3,call,0,25,HARD,4,-3.633123888738396,win,-3.633123888738396,win,10,,,HARD,True,,True,
+Hungarian Grand Prix,hungarian_grand_prix,ANT,clean,14,21,2 v3,call,1,32,HARD,11,-6.388045449351509,win,-6.388045449351509,win,10,,,HARD,True,,True,
+Hungarian Grand Prix,hungarian_grand_prix,ANT,clean,14,21,2 v3,call,2,30,HARD,9,-6.06885295731648,win,-6.06885295731648,win,10,,,HARD,True,,True,
+Hungarian Grand Prix,hungarian_grand_prix,NOR,clean,14,31,2 v3,case_median,0,25,HARD,-6,2.642118109981041,loss,2.642118109981041,loss,1,2.0,-1.0,HARD,True,,True,
+Hungarian Grand Prix,hungarian_grand_prix,NOR,clean,14,31,2 v3,call,0,23,HARD,-8,4.271508872808468,loss,4.271508872808468,loss,1,2.0,-1.0,HARD,True,,True,
+Hungarian Grand Prix,hungarian_grand_prix,NOR,clean,14,31,2 v3,call,1,25,HARD,-6,2.642118109981041,loss,2.642118109981041,loss,1,2.0,-1.0,HARD,True,,True,
+Hungarian Grand Prix,hungarian_grand_prix,NOR,clean,14,31,2 v3,call,2,28,HARD,-3,0.8999238965215284,tie,0.8999238965215284,tie,1,2.0,-1.0,HARD,True,,True,
+Hungarian Grand Prix,hungarian_grand_prix,PIA,clean,14,18,2 v3,case_median,0,30,HARD,12,3.942872900134091,loss,3.942872900134091,loss,2,2.0,0.0,HARD,True,,True,
+Hungarian Grand Prix,hungarian_grand_prix,PIA,clean,14,18,2 v3,call,0,20,HARD,2,-0.2787104243531786,tie,-0.2787104243531786,tie,2,2.0,0.0,HARD,True,,True,
+Hungarian Grand Prix,hungarian_grand_prix,PIA,clean,14,18,2 v3,call,1,30,HARD,12,3.942872900134091,loss,3.942872900134091,loss,2,2.0,0.0,HARD,True,,True,
+Hungarian Grand Prix,hungarian_grand_prix,PIA,clean,14,18,2 v3,call,2,30,HARD,12,3.942872900134091,loss,3.942872900134091,loss,2,2.0,0.0,HARD,True,,True,
+Hungarian Grand Prix,hungarian_grand_prix,RUS,clean,14,19,2 v3,case_median,0,30,HARD,11,5.135096856016688,loss,5.135096856016688,loss,3,3.0,0.0,HARD,True,,True,
+Hungarian Grand Prix,hungarian_grand_prix,RUS,clean,14,19,2 v3,call,0,27,HARD,8,2.6115888060342343,loss,2.6115888060342343,loss,3,3.0,0.0,HARD,True,,True,
+Hungarian Grand Prix,hungarian_grand_prix,RUS,clean,14,19,2 v3,call,1,30,HARD,11,5.135096856016688,loss,5.135096856016688,loss,3,3.0,0.0,HARD,True,,True,
+Hungarian Grand Prix,hungarian_grand_prix,RUS,clean,14,19,2 v3,call,2,30,HARD,11,5.135096856016688,loss,5.135096856016688,loss,3,3.0,0.0,HARD,True,,True,
+Hungarian Grand Prix,hungarian_grand_prix,TSU,clean,14,20,2 v3,case_median,0,30,HARD,10,7.3134432697828515,loss,7.3134432697828515,loss,18,,,SOFT,True,,False,-1.698853306143647
+Hungarian Grand Prix,hungarian_grand_prix,TSU,clean,14,20,2 v3,call,0,35,HARD,15,14.015988031148822,loss,14.015988031148822,loss,18,,,SOFT,True,,False,-1.698853306143647
+Hungarian Grand Prix,hungarian_grand_prix,TSU,clean,14,20,2 v3,call,1,30,HARD,10,7.3134432697828515,loss,7.3134432697828515,loss,18,,,SOFT,True,,False,-1.698853306143647
+Hungarian Grand Prix,hungarian_grand_prix,TSU,clean,14,20,2 v3,call,2,30,HARD,10,7.3134432697828515,loss,7.3134432697828515,loss,18,,,SOFT,True,,False,-1.698853306143647
+Italian Grand Prix,italian_grand_prix,ANT,clean,11,28,2 v3,case_median,0,24,HARD,-4,0.3008468070498935,tie,0.3008468070498935,tie,8,8.0,0.0,HARD,True,,True,
+Italian Grand Prix,italian_grand_prix,ANT,clean,11,28,2 v3,call,0,25,HARD,-3,0.1769347026863457,tie,0.1769347026863457,tie,8,8.0,0.0,HARD,True,,True,
+Italian Grand Prix,italian_grand_prix,ANT,clean,11,28,2 v3,call,1,24,HARD,-4,0.3008468070498935,tie,0.3008468070498935,tie,8,8.0,0.0,HARD,True,,True,
+Italian Grand Prix,italian_grand_prix,ANT,clean,11,28,2 v3,call,2,22,HARD,-6,0.6460718209791523,tie,0.6460718209791523,tie,8,8.0,0.0,HARD,True,,True,
+Italian Grand Prix,italian_grand_prix,NOR,clean,11,46,2 v3,case_median,0,24,HARD,-22,-4.096971384054029,win,-4.096971384054029,win,2,2.0,0.0,SOFT,True,,False,-0.40419593419105837
+Italian Grand Prix,italian_grand_prix,NOR,clean,11,46,2 v3,call,0,24,HARD,-22,-4.096971384054029,win,-4.096971384054029,win,2,2.0,0.0,SOFT,True,,False,-0.40419593419105837
+Italian Grand Prix,italian_grand_prix,NOR,clean,11,46,2 v3,call,1,30,HARD,-16,-4.448723493575052,win,-4.448723493575052,win,2,2.0,0.0,SOFT,True,,False,-0.40419593419105837
+Italian Grand Prix,italian_grand_prix,NOR,clean,11,46,2 v3,call,2,22,HARD,-24,-3.7348693572910534,win,-3.7348693572910534,win,2,2.0,0.0,SOFT,True,,False,-0.40419593419105837
+Italian Grand Prix,italian_grand_prix,PIA,clean,11,45,2 v3,case_median,0,22,HARD,-23,-3.22727602307765,win,-3.22727602307765,win,3,2.0,1.0,SOFT,True,,False,-0.4544961320291705
+Italian Grand Prix,italian_grand_prix,PIA,clean,11,45,2 v3,call,0,22,HARD,-23,-3.22727602307765,win,-3.22727602307765,win,3,2.0,1.0,SOFT,True,,False,-0.4544961320291705
+Italian Grand Prix,italian_grand_prix,PIA,clean,11,45,2 v3,call,1,21,HARD,-24,-3.0003153865231766,win,-3.0003153865231766,win,3,2.0,1.0,SOFT,True,,False,-0.4544961320291705
+Italian Grand Prix,italian_grand_prix,PIA,clean,11,45,2 v3,call,2,22,HARD,-23,-3.22727602307765,win,-3.22727602307765,win,3,2.0,1.0,SOFT,True,,False,-0.4544961320291705
+Italian Grand Prix,italian_grand_prix,RUS,clean,11,27,2 v3,case_median,0,22,HARD,-5,0.6195605218177462,tie,0.6195605218177462,tie,5,5.0,0.0,HARD,True,,True,
+Italian Grand Prix,italian_grand_prix,RUS,clean,11,27,2 v3,call,0,21,HARD,-6,0.840873431383443,tie,0.840873431383443,tie,5,5.0,0.0,HARD,True,,True,
+Italian Grand Prix,italian_grand_prix,RUS,clean,11,27,2 v3,call,1,22,HARD,-5,0.6195605218177462,tie,0.6195605218177462,tie,5,5.0,0.0,HARD,True,,True,
+Italian Grand Prix,italian_grand_prix,RUS,clean,11,27,2 v3,call,2,22,HARD,-5,0.6195605218177462,tie,0.6195605218177462,tie,5,5.0,0.0,HARD,True,,True,
+Italian Grand Prix,italian_grand_prix,TSU,clean,11,19,2 v3,case_median,0,25,HARD,6,-1.230476652192074,tie,-1.230476652192074,tie,13,13.0,0.0,HARD,True,,True,
+Italian Grand Prix,italian_grand_prix,TSU,clean,11,19,2 v3,call,0,25,HARD,6,-1.230476652192074,tie,-1.230476652192074,tie,13,13.0,0.0,HARD,True,,True,
+Italian Grand Prix,italian_grand_prix,TSU,clean,11,19,2 v3,call,1,27,HARD,8,-1.3809000557170137,tie,-1.3809000557170137,tie,13,13.0,0.0,HARD,True,,True,
+Italian Grand Prix,italian_grand_prix,TSU,clean,11,19,2 v3,call,2,22,HARD,3,-0.7613395338992675,tie,-0.7613395338992675,tie,13,13.0,0.0,HARD,True,,True,
+Italian Grand Prix,italian_grand_prix,VER,clean,11,37,2 v3,case_median,0,24,HARD,-13,-0.9215635785298204,tie,-0.9215635785298204,tie,1,1.0,0.0,HARD,True,,True,
+Italian Grand Prix,italian_grand_prix,VER,clean,11,37,2 v3,call,0,24,HARD,-13,-0.9215635785298204,tie,-0.9215635785298204,tie,1,1.0,0.0,HARD,True,,True,
+Italian Grand Prix,italian_grand_prix,VER,clean,11,37,2 v3,call,1,27,HARD,-10,-1.1958990864183079,tie,-1.1958990864183079,tie,1,1.0,0.0,HARD,True,,True,
+Italian Grand Prix,italian_grand_prix,VER,clean,11,37,2 v3,call,2,22,HARD,-15,-0.5763385646005617,tie,-0.5763385646005617,tie,1,1.0,0.0,HARD,True,,True,
+Japanese Grand Prix,japanese_grand_prix,ANT,clean,11,31,2 v3,case_median,0,22,HARD,-9,-4.827122388352841,win,-4.827122388352841,win,6,4.0,2.0,HARD,True,,True,
+Japanese Grand Prix,japanese_grand_prix,ANT,clean,11,31,2 v3,call,0,22,HARD,-9,-4.827122388352841,win,-4.827122388352841,win,6,4.0,2.0,HARD,True,,True,
+Japanese Grand Prix,japanese_grand_prix,ANT,clean,11,31,2 v3,call,1,25,HARD,-6,-3.7039054889595704,win,-3.7039054889595704,win,6,4.0,2.0,HARD,True,,True,
+Japanese Grand Prix,japanese_grand_prix,ANT,clean,11,31,2 v3,call,2,24,HARD,-7,-4.132291555060036,win,-4.132291555060036,win,6,4.0,2.0,HARD,True,,True,
+Japanese Grand Prix,japanese_grand_prix,ANT,clean,11,31,2 v3,call,3,21,HARD,-10,-5.093567155545202,win,-5.093567155545202,win,6,4.0,2.0,HARD,True,,True,
+Japanese Grand Prix,japanese_grand_prix,ANT,clean,11,31,2 v3,call,4,22,HARD,-9,-4.827122388352841,win,-4.827122388352841,win,6,4.0,2.0,HARD,True,,True,
+Japanese Grand Prix,japanese_grand_prix,NOR,clean,11,21,2 v3,case_median,0,26,HARD,5,1.8720281656554647,tie,1.8720281656554647,tie,2,3.0,-1.0,HARD,True,,True,
+Japanese Grand Prix,japanese_grand_prix,NOR,clean,11,21,2 v3,call,0,28,HARD,7,2.9987024627032426,loss,2.9987024627032426,loss,2,3.0,-1.0,HARD,True,,True,
+Japanese Grand Prix,japanese_grand_prix,NOR,clean,11,21,2 v3,call,1,24,HARD,3,0.9612756004851661,tie,0.9612756004851661,tie,2,3.0,-1.0,HARD,True,,True,
+Japanese Grand Prix,japanese_grand_prix,NOR,clean,11,21,2 v3,call,2,26,HARD,5,1.8720281656554647,tie,1.8720281656554647,tie,2,3.0,-1.0,HARD,True,,True,
+Japanese Grand Prix,japanese_grand_prix,PIA,clean,11,20,2 v3,case_median,0,28,HARD,8,3.2111667969262143,loss,3.2111667969262143,loss,3,3.0,0.0,HARD,True,,True,
+Japanese Grand Prix,japanese_grand_prix,PIA,clean,11,20,2 v3,call,0,28,HARD,8,3.2111667969262143,loss,3.2111667969262143,loss,3,3.0,0.0,HARD,True,,True,
+Japanese Grand Prix,japanese_grand_prix,PIA,clean,11,20,2 v3,call,1,30,HARD,10,4.553762825851486,loss,4.553762825851486,loss,3,3.0,0.0,HARD,True,,True,
+Japanese Grand Prix,japanese_grand_prix,PIA,clean,11,20,2 v3,call,2,22,HARD,2,0.4789091014153328,tie,0.4789091014153328,tie,3,3.0,0.0,HARD,True,,True,
+Japanese Grand Prix,japanese_grand_prix,RUS,clean,11,19,2 v3,case_median,0,25,HARD,6,1.7606099020622068,tie,1.7606099020622068,tie,5,6.0,-1.0,HARD,True,,True,
+Japanese Grand Prix,japanese_grand_prix,RUS,clean,11,19,2 v3,call,0,25,HARD,6,1.7606099020622068,tie,1.7606099020622068,tie,5,6.0,-1.0,HARD,True,,True,
+Japanese Grand Prix,japanese_grand_prix,RUS,clean,11,19,2 v3,call,1,27,HARD,8,2.7793233331712415,loss,2.7793233331712415,loss,5,6.0,-1.0,HARD,True,,True,
+Japanese Grand Prix,japanese_grand_prix,RUS,clean,11,19,2 v3,call,2,22,HARD,3,0.6373930026689365,tie,0.6373930026689365,tie,5,5.0,0.0,HARD,True,,True,
+Japanese Grand Prix,japanese_grand_prix,TSU,clean,11,23,2 v3,case_median,0,26,HARD,3,1.2851581983013816,tie,1.2851581983013816,tie,12,12.0,0.0,HARD,True,,True,
+Japanese Grand Prix,japanese_grand_prix,TSU,clean,11,23,2 v3,call,0,22,HARD,-1,-0.32042520016172205,tie,-0.32042520016172205,tie,12,12.0,0.0,HARD,True,,True,
+Japanese Grand Prix,japanese_grand_prix,TSU,clean,11,23,2 v3,call,1,26,HARD,3,1.2851581983013816,tie,1.2851581983013816,tie,12,12.0,0.0,HARD,True,,True,
+Japanese Grand Prix,japanese_grand_prix,TSU,clean,11,23,2 v3,call,2,28,HARD,5,2.4118324953491594,loss,2.4118324953491594,loss,12,12.0,0.0,HARD,True,,True,
+Japanese Grand Prix,japanese_grand_prix,VER,clean,11,21,2 v3,case_median,0,25,HARD,4,1.3896616665856314,tie,1.3896616665856314,tie,1,1.0,0.0,HARD,True,,True,
+Japanese Grand Prix,japanese_grand_prix,VER,clean,11,21,2 v3,call,0,24,HARD,3,0.9612756004851661,tie,0.9612756004851661,tie,1,1.0,0.0,HARD,True,,True,
+Japanese Grand Prix,japanese_grand_prix,VER,clean,11,21,2 v3,call,1,33,HARD,12,6.760045782286696,loss,6.760045782286696,loss,1,3.0,-2.0,HARD,True,,True,
+Japanese Grand Prix,japanese_grand_prix,VER,clean,11,21,2 v3,call,2,25,HARD,4,1.3896616665856314,tie,1.3896616665856314,tie,1,1.0,0.0,HARD,True,,True,
+Saudi Arabian Grand Prix,saudi_arabian_grand_prix,ANT,adverse,10,19,2 v3,case_median,0,25,HARD,6,-0.31663969538700343,tie,-0.31663969538700343,tie,6,6.0,0.0,HARD,True,,True,
+Saudi Arabian Grand Prix,saudi_arabian_grand_prix,ANT,adverse,10,19,2 v3,call,0,25,HARD,6,-0.31663969538700343,tie,-0.31663969538700343,tie,6,6.0,0.0,HARD,True,,True,
+Saudi Arabian Grand Prix,saudi_arabian_grand_prix,ANT,adverse,10,19,2 v3,call,1,21,HARD,2,-0.44588158264947,tie,-0.44588158264947,tie,6,6.0,0.0,HARD,True,,True,
+Saudi Arabian Grand Prix,saudi_arabian_grand_prix,ANT,adverse,10,19,2 v3,call,2,25,HARD,6,-0.31663969538700343,tie,-0.31663969538700343,tie,6,6.0,0.0,HARD,True,,True,
+Saudi Arabian Grand Prix,saudi_arabian_grand_prix,NOR,adverse,10,34,2 v3,case_median,0,33,MEDIUM,-1,-0.5207339316551582,tie,-0.5207339316551582,tie,4,4.0,0.0,MEDIUM,True,,True,
+Saudi Arabian Grand Prix,saudi_arabian_grand_prix,NOR,adverse,10,34,2 v3,call,0,33,MEDIUM,-1,-0.5207339316551582,tie,-0.5207339316551582,tie,4,4.0,0.0,MEDIUM,True,,True,
+Saudi Arabian Grand Prix,saudi_arabian_grand_prix,NOR,adverse,10,34,2 v3,call,1,28,MEDIUM,-6,-1.8481472742291416,tie,-1.8481472742291416,tie,4,3.0,1.0,MEDIUM,True,,True,
+Saudi Arabian Grand Prix,saudi_arabian_grand_prix,NOR,adverse,10,34,2 v3,call,2,33,MEDIUM,-1,-0.5207339316551582,tie,-0.5207339316551582,tie,4,4.0,0.0,MEDIUM,True,,True,
+Saudi Arabian Grand Prix,saudi_arabian_grand_prix,PIA,adverse,10,19,2 v3,case_median,0,25,HARD,6,-0.31663969538700343,tie,-0.31663969538700343,tie,1,1.0,0.0,HARD,True,,True,
+Saudi Arabian Grand Prix,saudi_arabian_grand_prix,PIA,adverse,10,19,2 v3,call,0,25,HARD,6,-0.31663969538700343,tie,-0.31663969538700343,tie,1,1.0,0.0,HARD,True,,True,
+Saudi Arabian Grand Prix,saudi_arabian_grand_prix,PIA,adverse,10,19,2 v3,call,1,25,HARD,6,-0.31663969538700343,tie,-0.31663969538700343,tie,1,1.0,0.0,HARD,True,,True,
+Saudi Arabian Grand Prix,saudi_arabian_grand_prix,PIA,adverse,10,19,2 v3,call,2,21,HARD,2,-0.44588158264947,tie,-0.44588158264947,tie,1,1.0,0.0,HARD,True,,True,
+Saudi Arabian Grand Prix,saudi_arabian_grand_prix,RUS,adverse,10,20,2 v3,case_median,0,21,HARD,1,-0.18039891413467757,tie,-0.18039891413467757,tie,5,5.0,0.0,HARD,True,,True,
+Saudi Arabian Grand Prix,saudi_arabian_grand_prix,RUS,adverse,10,20,2 v3,call,0,25,HARD,5,-0.05115702687221102,tie,-0.05115702687221102,tie,5,5.0,0.0,HARD,True,,True,
+Saudi Arabian Grand Prix,saudi_arabian_grand_prix,RUS,adverse,10,20,2 v3,call,1,21,HARD,1,-0.18039891413467757,tie,-0.18039891413467757,tie,5,5.0,0.0,HARD,True,,True,
+Saudi Arabian Grand Prix,saudi_arabian_grand_prix,RUS,adverse,10,20,2 v3,call,2,21,HARD,1,-0.18039891413467757,tie,-0.18039891413467757,tie,5,5.0,0.0,HARD,True,,True,
+Saudi Arabian Grand Prix,saudi_arabian_grand_prix,VER,adverse,10,21,2 v3,case_median,0,25,HARD,4,0.12924188726246655,tie,0.12924188726246655,tie,2,2.0,0.0,HARD,True,,True,
+Saudi Arabian Grand Prix,saudi_arabian_grand_prix,VER,adverse,10,21,2 v3,call,0,25,HARD,4,0.12924188726246655,tie,0.12924188726246655,tie,2,2.0,0.0,HARD,True,,True,
+Saudi Arabian Grand Prix,saudi_arabian_grand_prix,VER,adverse,10,21,2 v3,call,1,25,HARD,4,0.12924188726246655,tie,0.12924188726246655,tie,2,2.0,0.0,HARD,True,,True,
+Saudi Arabian Grand Prix,saudi_arabian_grand_prix,VER,adverse,10,21,2 v3,call,2,21,HARD,0,0.0,tie,0.0,tie,2,2.0,0.0,HARD,True,,True,
+Spanish Grand Prix,spanish_grand_prix,ANT,clean,13,21,2 v3,case_median,0,28,HARD,7,4.39433203712494,loss,4.39433203712494,loss,18,,,MEDIUM,True,,False,11.634002493823473
+Spanish Grand Prix,spanish_grand_prix,ANT,clean,13,21,2 v3,call,0,24,HARD,3,0.9660044527241354,tie,0.9660044527241354,tie,18,,,MEDIUM,True,,False,11.634002493823473
+Spanish Grand Prix,spanish_grand_prix,ANT,clean,13,21,2 v3,call,1,28,HARD,7,4.39433203712494,loss,4.39433203712494,loss,18,,,MEDIUM,True,,False,11.634002493823473
+Spanish Grand Prix,spanish_grand_prix,ANT,clean,13,21,2 v3,call,2,28,HARD,7,4.39433203712494,loss,4.39433203712494,loss,18,,,MEDIUM,True,,False,11.634002493823473
+Spanish Grand Prix,spanish_grand_prix,NOR,clean,13,21,2 v3,case_median,0,24,HARD,3,0.30450326692991325,tie,0.30450326692991325,tie,2,2.0,0.0,MEDIUM,True,,False,10.631339047903282
+Spanish Grand Prix,spanish_grand_prix,NOR,clean,13,21,2 v3,call,0,24,HARD,3,0.30450326692991325,tie,0.30450326692991325,tie,2,2.0,0.0,MEDIUM,True,,False,10.631339047903282
+Spanish Grand Prix,spanish_grand_prix,NOR,clean,13,21,2 v3,call,1,26,HARD,5,1.2719060332529182,tie,1.2719060332529182,tie,2,2.0,0.0,MEDIUM,True,,False,10.631339047903282
+Spanish Grand Prix,spanish_grand_prix,NOR,clean,13,21,2 v3,call,2,24,HARD,3,0.30450326692991325,tie,0.30450326692991325,tie,2,2.0,0.0,MEDIUM,True,,False,10.631339047903282
+Spanish Grand Prix,spanish_grand_prix,PIA,clean,13,22,2 v3,case_median,0,24,HARD,2,0.23681231674865444,tie,0.23681231674865444,tie,1,1.0,0.0,MEDIUM,True,,False,10.631339047903225
+Spanish Grand Prix,spanish_grand_prix,PIA,clean,13,22,2 v3,call,0,26,HARD,4,1.085145104193117,tie,1.085145104193117,tie,1,1.0,0.0,MEDIUM,True,,False,10.631339047903225
+Spanish Grand Prix,spanish_grand_prix,PIA,clean,13,22,2 v3,call,1,24,HARD,2,0.23681231674865444,tie,0.23681231674865444,tie,1,1.0,0.0,MEDIUM,True,,False,10.631339047903225
+Spanish Grand Prix,spanish_grand_prix,PIA,clean,13,22,2 v3,call,2,24,HARD,2,0.23681231674865444,tie,0.23681231674865444,tie,1,1.0,0.0,MEDIUM,True,,False,10.631339047903225
+Spanish Grand Prix,spanish_grand_prix,RUS,clean,13,20,2 v3,case_median,0,22,HARD,2,1.1379224464893127,tie,1.1379224464893127,tie,4,5.0,-1.0,MEDIUM,True,,False,5.528723594156588
+Spanish Grand Prix,spanish_grand_prix,RUS,clean,13,20,2 v3,call,0,24,HARD,4,2.8873653636744336,loss,2.8873653636744336,loss,4,6.0,-2.0,MEDIUM,True,,False,5.528723594156588
+Spanish Grand Prix,spanish_grand_prix,RUS,clean,13,20,2 v3,call,1,18,HARD,-2,-0.5264019757935046,tie,-0.5264019757935046,tie,4,4.0,0.0,MEDIUM,True,,False,5.528723594156588
+Spanish Grand Prix,spanish_grand_prix,RUS,clean,13,20,2 v3,call,2,22,HARD,2,1.1379224464893127,tie,1.1379224464893127,tie,4,5.0,-1.0,MEDIUM,True,,False,5.528723594156588
+United States Grand Prix,united_states_grand_prix,ANT,adverse,11,31,2 v3,case_median,0,22,HARD,-9,3.780605706205911,loss,3.780605706205911,loss,13,13.0,0.0,SOFT,True,,False,12.1330977831066
+United States Grand Prix,united_states_grand_prix,ANT,adverse,11,31,2 v3,call,0,22,HARD,-9,3.780605706205911,loss,3.780605706205911,loss,13,13.0,0.0,SOFT,True,,False,12.1330977831066
+United States Grand Prix,united_states_grand_prix,ANT,adverse,11,31,2 v3,call,1,22,HARD,-9,3.780605706205911,loss,3.780605706205911,loss,13,13.0,0.0,SOFT,True,,False,12.1330977831066
+United States Grand Prix,united_states_grand_prix,ANT,adverse,11,31,2 v3,call,2,22,HARD,-9,3.780605706205911,loss,3.780605706205911,loss,13,13.0,0.0,SOFT,True,,False,12.1330977831066
+United States Grand Prix,united_states_grand_prix,NOR,adverse,11,32,2 v3,case_median,0,25,HARD,-7,1.6064018473583985,tie,1.6064018473583985,tie,2,2.0,0.0,SOFT,True,,False,12.143326944367843
+United States Grand Prix,united_states_grand_prix,NOR,adverse,11,32,2 v3,call,0,22,HARD,-10,3.7242197006567324,loss,3.7242197006567324,loss,2,2.0,0.0,SOFT,True,,False,12.143326944367843
+United States Grand Prix,united_states_grand_prix,NOR,adverse,11,32,2 v3,call,1,28,HARD,-4,0.3461999452897615,tie,0.3461999452897615,tie,2,2.0,0.0,SOFT,True,,False,12.143326944367843
+United States Grand Prix,united_states_grand_prix,NOR,adverse,11,32,2 v3,call,2,25,HARD,-7,1.6064018473583985,tie,1.6064018473583985,tie,2,2.0,0.0,SOFT,True,,False,12.143326944367843
+United States Grand Prix,united_states_grand_prix,PIA,adverse,11,30,2 v3,case_median,0,26,HARD,-4,1.1085252352717205,tie,1.1085252352717205,tie,5,5.0,0.0,SOFT,True,,False,12.081572532463241
+United States Grand Prix,united_states_grand_prix,PIA,adverse,11,30,2 v3,call,0,26,HARD,-4,1.1085252352717205,tie,1.1085252352717205,tie,5,5.0,0.0,SOFT,True,,False,12.081572532463241
+United States Grand Prix,united_states_grand_prix,PIA,adverse,11,30,2 v3,call,1,24,HARD,-6,2.2345318203940465,loss,2.2345318203940465,loss,5,5.0,0.0,SOFT,True,,False,12.081572532463241
+United States Grand Prix,united_states_grand_prix,PIA,adverse,11,30,2 v3,call,2,28,HARD,-2,0.36368129514037406,tie,0.36368129514037406,tie,5,5.0,0.0,SOFT,True,,False,12.081572532463241
+United States Grand Prix,united_states_grand_prix,RUS,adverse,11,33,2 v3,case_median,0,26,HARD,-7,0.9393672186241915,tie,0.9393672186241915,tie,6,6.0,0.0,SOFT,True,,False,12.11226001624695
+United States Grand Prix,united_states_grand_prix,RUS,adverse,11,33,2 v3,call,0,28,HARD,-5,0.194523278492845,tie,0.194523278492845,tie,6,6.0,0.0,SOFT,True,,False,12.11226001624695
+United States Grand Prix,united_states_grand_prix,RUS,adverse,11,33,2 v3,call,1,26,HARD,-7,0.9393672186241915,tie,0.9393672186241915,tie,6,6.0,0.0,SOFT,True,,False,12.11226001624695
+United States Grand Prix,united_states_grand_prix,RUS,adverse,11,33,2 v3,call,2,24,HARD,-9,2.0653738037465175,loss,2.0653738037465175,loss,6,6.0,0.0,SOFT,True,,False,12.11226001624695
+United States Grand Prix,united_states_grand_prix,TSU,adverse,11,29,2 v3,case_median,0,25,HARD,-4,1.489687880262693,tie,1.489687880262693,tie,7,7.0,0.0,SOFT,True,,False,11.988751192437732
+United States Grand Prix,united_states_grand_prix,TSU,adverse,11,29,2 v3,call,0,28,HARD,-1,0.22948597819405592,tie,0.22948597819405592,tie,7,7.0,0.0,SOFT,True,,False,11.988751192437732
+United States Grand Prix,united_states_grand_prix,TSU,adverse,11,29,2 v3,call,1,22,HARD,-7,3.6075057335610268,loss,3.6075057335610268,loss,7,7.0,0.0,SOFT,True,,False,11.988751192437732
+United States Grand Prix,united_states_grand_prix,TSU,adverse,11,29,2 v3,call,2,25,HARD,-4,1.489687880262693,tie,1.489687880262693,tie,7,7.0,0.0,SOFT,True,,False,11.988751192437732
+United States Grand Prix,united_states_grand_prix,VER,adverse,11,33,2 v3,case_median,0,28,HARD,-5,0.194523278492845,tie,0.194523278492845,tie,1,1.0,0.0,SOFT,True,,False,12.11226001624695
+United States Grand Prix,united_states_grand_prix,VER,adverse,11,33,2 v3,call,0,28,HARD,-5,0.194523278492845,tie,0.194523278492845,tie,1,1.0,0.0,SOFT,True,,False,12.11226001624695
+United States Grand Prix,united_states_grand_prix,VER,adverse,11,33,2 v3,call,1,30,HARD,-3,-0.16915801664752905,tie,-0.16915801664752905,tie,1,1.0,0.0,SOFT,True,,False,12.11226001624695
+United States Grand Prix,united_states_grand_prix,VER,adverse,11,33,2 v3,call,2,28,HARD,-5,0.194523278492845,tie,0.194523278492845,tie,1,1.0,0.0,SOFT,True,,False,12.11226001624695

@@ -1,0 +1,477 @@
+season,round,event,driver,team,total_laps,decision_lap,start_compound,actual_lap,laps_completed,status,exclusion_reason,eligible,in_scope_team,tier,tier_reason,window_lo,window_median,window_hi,window_n,window_reliable,scored_candidate,role
+2025,24,Abu Dhabi Grand Prix,ALB,Williams,58,12,SOFT,8.0,58,Finished,first_stop_too_early,False,False,clean,,7.5,8.0,8.0,3,False,False,normal
+2025,24,Abu Dhabi Grand Prix,ALO,Aston Martin,58,12,MEDIUM,16.0,58,Finished,,True,False,clean,,14.0,16.0,18.0,13,True,False,normal
+2025,24,Abu Dhabi Grand Prix,ANT,Mercedes,58,12,HARD,32.0,58,Finished,,True,True,clean,,32.0,36.5,41.25,4,False,True,normal
+2025,24,Abu Dhabi Grand Prix,BEA,Haas F1 Team,58,12,MEDIUM,14.0,58,Finished,first_stop_too_early,False,False,clean,,14.0,16.0,18.0,13,True,False,normal
+2025,24,Abu Dhabi Grand Prix,BOR,Kick Sauber,58,12,MEDIUM,15.0,58,Finished,first_stop_too_early,False,False,clean,,14.0,16.0,18.0,13,True,False,normal
+2025,24,Abu Dhabi Grand Prix,COL,Alpine,58,12,MEDIUM,15.0,57,Lapped,first_stop_too_early,False,False,clean,,14.0,16.0,18.0,13,True,False,normal
+2025,24,Abu Dhabi Grand Prix,GAS,Alpine,58,12,MEDIUM,13.0,57,Lapped,first_stop_too_early,False,False,clean,,14.0,16.0,18.0,13,True,False,normal
+2025,24,Abu Dhabi Grand Prix,HAD,Racing Bulls,58,12,MEDIUM,14.0,57,Lapped,first_stop_too_early,False,False,clean,,14.0,16.0,18.0,13,True,False,normal
+2025,24,Abu Dhabi Grand Prix,HAM,Ferrari,58,12,SOFT,8.0,58,Finished,first_stop_too_early,False,False,clean,,7.5,8.0,8.0,3,False,False,normal
+2025,24,Abu Dhabi Grand Prix,HUL,Kick Sauber,58,12,SOFT,7.0,58,Finished,first_stop_too_early,False,False,clean,,7.5,8.0,8.0,3,False,False,normal
+2025,24,Abu Dhabi Grand Prix,LAW,Racing Bulls,58,12,MEDIUM,21.0,57,Lapped,,True,False,clean,,14.0,16.0,18.0,13,True,False,normal
+2025,24,Abu Dhabi Grand Prix,LEC,Ferrari,58,12,MEDIUM,16.0,58,Finished,,True,False,clean,,14.0,16.0,18.0,13,True,False,normal
+2025,24,Abu Dhabi Grand Prix,NOR,McLaren,58,12,MEDIUM,16.0,58,Finished,,True,True,clean,,14.0,16.0,18.0,13,True,True,normal
+2025,24,Abu Dhabi Grand Prix,OCO,Haas F1 Team,58,12,MEDIUM,19.0,58,Finished,,True,False,clean,,14.0,16.0,18.0,13,True,False,normal
+2025,24,Abu Dhabi Grand Prix,PIA,McLaren,58,12,HARD,41.0,58,Finished,,True,True,clean,,32.0,36.5,41.25,4,False,True,normal
+2025,24,Abu Dhabi Grand Prix,RUS,Mercedes,58,12,MEDIUM,14.0,58,Finished,first_stop_too_early,False,True,clean,,14.0,16.0,18.0,13,True,False,normal
+2025,24,Abu Dhabi Grand Prix,SAI,Williams,58,12,MEDIUM,18.0,58,Finished,,True,False,clean,,14.0,16.0,18.0,13,True,False,normal
+2025,24,Abu Dhabi Grand Prix,STR,Aston Martin,58,12,HARD,42.0,58,Finished,,True,False,clean,,32.0,36.5,41.25,4,False,False,normal
+2025,24,Abu Dhabi Grand Prix,TSU,Red Bull Racing,58,12,HARD,32.0,58,Finished,,True,True,clean,,32.0,36.5,41.25,4,False,True,normal
+2025,24,Abu Dhabi Grand Prix,VER,Red Bull Racing,58,12,MEDIUM,23.0,58,Finished,,True,True,clean,,14.0,16.0,18.0,13,True,True,normal
+2025,1,Australian Grand Prix,ALB,Williams,57,11,INTERMEDIATE,2.0,57,Finished,first_stop_too_early,False,False,adverse,sc_vsc_red_in_first_stint;wet_in_first_stint,,,,0,False,False,
+2025,1,Australian Grand Prix,ALO,Aston Martin,57,11,INTERMEDIATE,2.0,33,Retired,first_stop_too_early,False,False,adverse,sc_vsc_red_in_first_stint;wet_in_first_stint,,,,0,False,False,
+2025,1,Australian Grand Prix,ANT,Mercedes,57,11,INTERMEDIATE,2.0,57,Finished,first_stop_too_early,False,True,adverse,sc_vsc_red_in_first_stint;wet_in_first_stint,,,,0,False,False,
+2025,1,Australian Grand Prix,BEA,Haas F1 Team,57,11,INTERMEDIATE,2.0,57,Finished,first_stop_too_early,False,False,adverse,sc_vsc_red_in_first_stint;wet_in_first_stint,,,,0,False,False,
+2025,1,Australian Grand Prix,BOR,Kick Sauber,57,11,INTERMEDIATE,2.0,46,Retired,first_stop_too_early,False,False,adverse,sc_vsc_red_in_first_stint;wet_in_first_stint,,,,0,False,False,
+2025,1,Australian Grand Prix,DOO,Alpine,57,11,INTERMEDIATE,,1,Retired,no_stop_retired,False,False,adverse,sc_vsc_red_in_first_stint;wet_in_first_stint,,,,0,False,False,
+2025,1,Australian Grand Prix,GAS,Alpine,57,11,INTERMEDIATE,2.0,57,Finished,first_stop_too_early,False,False,adverse,sc_vsc_red_in_first_stint;wet_in_first_stint,,,,0,False,False,
+2025,1,Australian Grand Prix,HAD,Racing Bulls,57,11,INTERMEDIATE,,1,Retired,no_stop_retired,False,False,adverse,sc_vsc_red_in_first_stint;wet_in_first_stint,,,,0,False,False,
+2025,1,Australian Grand Prix,HAM,Ferrari,57,11,INTERMEDIATE,2.0,57,Finished,first_stop_too_early,False,False,adverse,sc_vsc_red_in_first_stint;wet_in_first_stint,,,,0,False,False,
+2025,1,Australian Grand Prix,HUL,Kick Sauber,57,11,INTERMEDIATE,2.0,57,Finished,first_stop_too_early,False,False,adverse,sc_vsc_red_in_first_stint;wet_in_first_stint,,,,0,False,False,
+2025,1,Australian Grand Prix,LAW,Red Bull Racing,57,11,INTERMEDIATE,2.0,47,Retired,first_stop_too_early,False,True,adverse,sc_vsc_red_in_first_stint;wet_in_first_stint,,,,0,False,False,
+2025,1,Australian Grand Prix,LEC,Ferrari,57,11,INTERMEDIATE,2.0,57,Finished,first_stop_too_early,False,False,adverse,sc_vsc_red_in_first_stint;wet_in_first_stint,,,,0,False,False,
+2025,1,Australian Grand Prix,NOR,McLaren,57,11,INTERMEDIATE,2.0,57,Finished,first_stop_too_early,False,True,adverse,sc_vsc_red_in_first_stint;wet_in_first_stint,,,,0,False,False,
+2025,1,Australian Grand Prix,OCO,Haas F1 Team,57,11,INTERMEDIATE,2.0,57,Finished,first_stop_too_early,False,False,adverse,sc_vsc_red_in_first_stint;wet_in_first_stint,,,,0,False,False,
+2025,1,Australian Grand Prix,PIA,McLaren,57,11,INTERMEDIATE,2.0,57,Finished,first_stop_too_early,False,True,adverse,sc_vsc_red_in_first_stint;wet_in_first_stint,,,,0,False,False,
+2025,1,Australian Grand Prix,RUS,Mercedes,57,11,INTERMEDIATE,2.0,57,Finished,first_stop_too_early,False,True,adverse,sc_vsc_red_in_first_stint;wet_in_first_stint,,,,0,False,False,
+2025,1,Australian Grand Prix,SAI,Williams,57,11,INTERMEDIATE,,1,Retired,no_stop_retired,False,False,adverse,sc_vsc_red_in_first_stint;wet_in_first_stint,,,,0,False,False,
+2025,1,Australian Grand Prix,STR,Aston Martin,57,11,INTERMEDIATE,2.0,57,Finished,first_stop_too_early,False,False,adverse,sc_vsc_red_in_first_stint;wet_in_first_stint,,,,0,False,False,
+2025,1,Australian Grand Prix,TSU,Racing Bulls,57,11,INTERMEDIATE,2.0,57,Finished,first_stop_too_early,False,False,adverse,sc_vsc_red_in_first_stint;wet_in_first_stint,,,,0,False,False,
+2025,1,Australian Grand Prix,VER,Red Bull Racing,57,11,INTERMEDIATE,2.0,57,Finished,first_stop_too_early,False,True,adverse,sc_vsc_red_in_first_stint;wet_in_first_stint,,,,0,False,False,
+2025,11,Austrian Grand Prix,ALB,Williams,70,14,MEDIUM,13.0,15,Retired,first_stop_too_early,False,False,adverse,sc_vsc_red_in_first_stint,,,,0,False,False,
+2025,11,Austrian Grand Prix,ALO,Aston Martin,70,14,MEDIUM,33.0,69,Lapped,,True,False,adverse,sc_vsc_red_in_first_stint,,,,0,False,False,
+2025,11,Austrian Grand Prix,ANT,Mercedes,70,14,MEDIUM,,1,Retired,no_stop_retired,False,True,adverse,sc_vsc_red_in_first_stint,,,,0,False,False,
+2025,11,Austrian Grand Prix,BEA,Haas F1 Team,70,14,SOFT,11.0,69,Lapped,first_stop_too_early,False,False,adverse,sc_vsc_red_in_first_stint,,,,0,False,False,
+2025,11,Austrian Grand Prix,BOR,Kick Sauber,70,14,MEDIUM,21.0,69,Lapped,,True,False,adverse,sc_vsc_red_in_first_stint,,,,0,False,False,
+2025,11,Austrian Grand Prix,COL,Alpine,70,14,SOFT,13.0,69,Lapped,first_stop_too_early,False,False,adverse,sc_vsc_red_in_first_stint,,,,0,False,False,
+2025,11,Austrian Grand Prix,GAS,Alpine,70,14,SOFT,12.0,69,Lapped,first_stop_too_early,False,False,adverse,sc_vsc_red_in_first_stint,,,,0,False,False,
+2025,11,Austrian Grand Prix,HAD,Racing Bulls,70,14,SOFT,2.0,69,Lapped,first_stop_too_early,False,False,adverse,sc_vsc_red_in_first_stint,,,,0,False,False,
+2025,11,Austrian Grand Prix,HAM,Ferrari,70,14,MEDIUM,26.0,70,Finished,,True,False,adverse,sc_vsc_red_in_first_stint,,,,0,False,False,
+2025,11,Austrian Grand Prix,HUL,Kick Sauber,70,14,SOFT,12.0,69,Lapped,first_stop_too_early,False,False,adverse,sc_vsc_red_in_first_stint,,,,0,False,False,
+2025,11,Austrian Grand Prix,LAW,Racing Bulls,70,14,MEDIUM,32.0,70,Finished,,True,False,adverse,sc_vsc_red_in_first_stint,,,,0,False,False,
+2025,11,Austrian Grand Prix,LEC,Ferrari,70,14,MEDIUM,25.0,70,Finished,,True,False,adverse,sc_vsc_red_in_first_stint,,,,0,False,False,
+2025,11,Austrian Grand Prix,NOR,McLaren,70,14,MEDIUM,20.0,70,Finished,,True,True,adverse,sc_vsc_red_in_first_stint,,,,0,False,True,
+2025,11,Austrian Grand Prix,OCO,Haas F1 Team,70,14,MEDIUM,19.0,69,Lapped,,True,False,adverse,sc_vsc_red_in_first_stint,,,,0,False,False,
+2025,11,Austrian Grand Prix,PIA,McLaren,70,14,MEDIUM,24.0,70,Finished,,True,True,adverse,sc_vsc_red_in_first_stint,,,,0,False,True,
+2025,11,Austrian Grand Prix,RUS,Mercedes,70,14,MEDIUM,18.0,70,Finished,,True,True,adverse,sc_vsc_red_in_first_stint,,,,0,False,True,
+2025,11,Austrian Grand Prix,STR,Aston Martin,70,14,MEDIUM,26.0,69,Lapped,,True,False,adverse,sc_vsc_red_in_first_stint,,,,0,False,False,
+2025,11,Austrian Grand Prix,TSU,Red Bull Racing,70,14,MEDIUM,18.0,68,Lapped,,True,True,adverse,sc_vsc_red_in_first_stint,,,,0,False,True,
+2025,11,Austrian Grand Prix,VER,Red Bull Racing,70,14,MEDIUM,,1,Retired,no_stop_retired,False,True,adverse,sc_vsc_red_in_first_stint,,,,0,False,False,
+2025,17,Azerbaijan Grand Prix,ALB,Williams,51,10,MEDIUM,1.0,51,Finished,first_stop_too_early,False,False,adverse,sc_vsc_red_in_first_stint,,,,0,False,False,stress_test
+2025,17,Azerbaijan Grand Prix,ALO,Aston Martin,51,10,MEDIUM,21.0,51,Finished,,True,False,adverse,sc_vsc_red_in_first_stint,,,,0,False,False,stress_test
+2025,17,Azerbaijan Grand Prix,ANT,Mercedes,51,10,MEDIUM,18.0,51,Finished,,True,True,adverse,sc_vsc_red_in_first_stint,,,,0,False,True,stress_test
+2025,17,Azerbaijan Grand Prix,BEA,Haas F1 Team,51,10,HARD,28.0,51,Finished,,True,False,adverse,sc_vsc_red_in_first_stint,,,,0,False,False,stress_test
+2025,17,Azerbaijan Grand Prix,BOR,Kick Sauber,51,10,HARD,26.0,51,Finished,,True,False,adverse,sc_vsc_red_in_first_stint,,,,0,False,False,stress_test
+2025,17,Azerbaijan Grand Prix,COL,Alpine,51,10,MEDIUM,16.0,50,Lapped,,True,False,adverse,sc_vsc_red_in_first_stint,,,,0,False,False,stress_test
+2025,17,Azerbaijan Grand Prix,GAS,Alpine,51,10,HARD,35.0,50,Lapped,,True,False,adverse,sc_vsc_red_in_first_stint,,,,0,False,False,stress_test
+2025,17,Azerbaijan Grand Prix,HAD,Racing Bulls,51,10,MEDIUM,29.0,51,Finished,,True,False,adverse,sc_vsc_red_in_first_stint,,,,0,False,False,stress_test
+2025,17,Azerbaijan Grand Prix,HAM,Ferrari,51,10,HARD,36.0,51,Finished,,True,False,adverse,sc_vsc_red_in_first_stint,,,,0,False,False,stress_test
+2025,17,Azerbaijan Grand Prix,HUL,Kick Sauber,51,10,HARD,36.0,51,Finished,,True,False,adverse,sc_vsc_red_in_first_stint,,,,0,False,False,stress_test
+2025,17,Azerbaijan Grand Prix,LAW,Racing Bulls,51,10,MEDIUM,20.0,51,Finished,,True,False,adverse,sc_vsc_red_in_first_stint,,,,0,False,False,stress_test
+2025,17,Azerbaijan Grand Prix,LEC,Ferrari,51,10,MEDIUM,19.0,51,Finished,,True,False,adverse,sc_vsc_red_in_first_stint,,,,0,False,False,stress_test
+2025,17,Azerbaijan Grand Prix,NOR,McLaren,51,10,MEDIUM,37.0,51,Finished,,True,True,adverse,sc_vsc_red_in_first_stint,,,,0,False,True,stress_test
+2025,17,Azerbaijan Grand Prix,OCO,Haas F1 Team,51,10,HARD,1.0,51,Finished,first_stop_too_early,False,False,adverse,sc_vsc_red_in_first_stint,,,,0,False,False,stress_test
+2025,17,Azerbaijan Grand Prix,PIA,McLaren,51,10,MEDIUM,,1,Retired,no_stop_retired,False,True,adverse,sc_vsc_red_in_first_stint,,,,0,False,False,stress_test
+2025,17,Azerbaijan Grand Prix,RUS,Mercedes,51,10,HARD,39.0,51,Finished,,True,True,adverse,sc_vsc_red_in_first_stint,,,,0,False,True,stress_test
+2025,17,Azerbaijan Grand Prix,SAI,Williams,51,10,MEDIUM,27.0,51,Finished,,True,False,adverse,sc_vsc_red_in_first_stint,,,,0,False,False,stress_test
+2025,17,Azerbaijan Grand Prix,STR,Aston Martin,51,10,MEDIUM,37.0,51,Finished,,True,False,adverse,sc_vsc_red_in_first_stint,,,,0,False,False,stress_test
+2025,17,Azerbaijan Grand Prix,TSU,Red Bull Racing,51,10,HARD,38.0,51,Finished,,True,True,adverse,sc_vsc_red_in_first_stint,,,,0,False,True,stress_test
+2025,17,Azerbaijan Grand Prix,VER,Red Bull Racing,51,10,HARD,40.0,51,Finished,,True,True,adverse,sc_vsc_red_in_first_stint,,,,0,False,True,stress_test
+2025,4,Bahrain Grand Prix,ALB,Williams,57,11,SOFT,16.0,57,Finished,,True,False,clean,,9.5,11.0,13.5,15,True,False,
+2025,4,Bahrain Grand Prix,ALO,Aston Martin,57,11,MEDIUM,16.0,57,Finished,,True,False,clean,,14.0,16.0,17.0,5,True,False,
+2025,4,Bahrain Grand Prix,ANT,Mercedes,57,11,SOFT,12.0,57,Finished,first_stop_too_early,False,True,clean,,9.5,11.0,13.5,15,True,False,
+2025,4,Bahrain Grand Prix,BEA,Haas F1 Team,57,11,SOFT,14.0,57,Finished,first_stop_too_early,False,False,clean,,9.5,11.0,13.5,15,True,False,
+2025,4,Bahrain Grand Prix,BOR,Kick Sauber,57,11,MEDIUM,13.0,57,Finished,first_stop_too_early,False,False,clean,,14.0,16.0,17.0,5,True,False,
+2025,4,Bahrain Grand Prix,DOO,Alpine,57,11,SOFT,9.0,57,Finished,first_stop_too_early,False,False,clean,,9.5,11.0,13.5,15,True,False,
+2025,4,Bahrain Grand Prix,GAS,Alpine,57,11,SOFT,10.0,57,Finished,first_stop_too_early,False,False,clean,,9.5,11.0,13.5,15,True,False,
+2025,4,Bahrain Grand Prix,HAD,Racing Bulls,57,11,SOFT,6.0,57,Finished,first_stop_too_early,False,False,clean,,9.5,11.0,13.5,15,True,False,
+2025,4,Bahrain Grand Prix,HAM,Ferrari,57,11,MEDIUM,17.0,57,Finished,,True,False,clean,,14.0,16.0,17.0,5,True,False,
+2025,4,Bahrain Grand Prix,HUL,Kick Sauber,57,11,SOFT,5.0,57,Disqualified,first_stop_too_early,False,False,clean,,9.5,11.0,13.5,15,True,False,
+2025,4,Bahrain Grand Prix,LAW,Racing Bulls,57,11,MEDIUM,14.0,57,Finished,first_stop_too_early,False,False,clean,,14.0,16.0,17.0,5,True,False,
+2025,4,Bahrain Grand Prix,LEC,Ferrari,57,11,MEDIUM,17.0,57,Finished,,True,False,clean,,14.0,16.0,17.0,5,True,False,
+2025,4,Bahrain Grand Prix,NOR,McLaren,57,11,SOFT,10.0,57,Finished,first_stop_too_early,False,True,clean,,9.5,11.0,13.5,15,True,False,
+2025,4,Bahrain Grand Prix,OCO,Haas F1 Team,57,11,SOFT,8.0,57,Finished,first_stop_too_early,False,False,clean,,9.5,11.0,13.5,15,True,False,
+2025,4,Bahrain Grand Prix,PIA,McLaren,57,11,SOFT,14.0,57,Finished,first_stop_too_early,False,True,clean,,9.5,11.0,13.5,15,True,False,
+2025,4,Bahrain Grand Prix,RUS,Mercedes,57,11,SOFT,13.0,57,Finished,first_stop_too_early,False,True,clean,,9.5,11.0,13.5,15,True,False,
+2025,4,Bahrain Grand Prix,SAI,Williams,57,11,SOFT,14.0,45,Retired,first_stop_too_early,False,False,clean,,9.5,11.0,13.5,15,True,False,
+2025,4,Bahrain Grand Prix,STR,Aston Martin,57,11,SOFT,12.0,57,Finished,first_stop_too_early,False,False,clean,,9.5,11.0,13.5,15,True,False,
+2025,4,Bahrain Grand Prix,TSU,Red Bull Racing,57,11,SOFT,11.0,57,Finished,first_stop_too_early,False,True,clean,,9.5,11.0,13.5,15,True,False,
+2025,4,Bahrain Grand Prix,VER,Red Bull Racing,57,11,SOFT,10.0,57,Finished,first_stop_too_early,False,True,clean,,9.5,11.0,13.5,15,True,False,
+2025,13,Belgian Grand Prix,ALB,Williams,44,9,INTERMEDIATE,12.0,44,Finished,first_stop_too_early,False,False,adverse,sc_vsc_red_in_first_stint;wet_in_first_stint,,,,0,False,False,
+2025,13,Belgian Grand Prix,ALO,Aston Martin,44,9,INTERMEDIATE,11.0,44,Finished,first_stop_too_early,False,False,adverse,sc_vsc_red_in_first_stint;wet_in_first_stint,,,,0,False,False,
+2025,13,Belgian Grand Prix,ANT,Mercedes,44,9,INTERMEDIATE,12.0,44,Finished,first_stop_too_early,False,True,adverse,sc_vsc_red_in_first_stint;wet_in_first_stint,,,,0,False,False,
+2025,13,Belgian Grand Prix,BEA,Haas F1 Team,44,9,INTERMEDIATE,12.0,44,Finished,first_stop_too_early,False,False,adverse,sc_vsc_red_in_first_stint;wet_in_first_stint,,,,0,False,False,
+2025,13,Belgian Grand Prix,BOR,Kick Sauber,44,9,INTERMEDIATE,12.0,44,Finished,first_stop_too_early,False,False,adverse,sc_vsc_red_in_first_stint;wet_in_first_stint,,,,0,False,False,
+2025,13,Belgian Grand Prix,COL,Alpine,44,9,INTERMEDIATE,12.0,44,Finished,first_stop_too_early,False,False,adverse,sc_vsc_red_in_first_stint;wet_in_first_stint,,,,0,False,False,
+2025,13,Belgian Grand Prix,GAS,Alpine,44,9,INTERMEDIATE,11.0,44,Finished,first_stop_too_early,False,False,adverse,sc_vsc_red_in_first_stint;wet_in_first_stint,,,,0,False,False,
+2025,13,Belgian Grand Prix,HAD,Racing Bulls,44,9,INTERMEDIATE,13.0,43,Lapped,,True,False,adverse,sc_vsc_red_in_first_stint;wet_in_first_stint,,,,0,False,False,
+2025,13,Belgian Grand Prix,HAM,Ferrari,44,9,INTERMEDIATE,11.0,44,Finished,first_stop_too_early,False,False,adverse,sc_vsc_red_in_first_stint;wet_in_first_stint,,,,0,False,False,
+2025,13,Belgian Grand Prix,HUL,Kick Sauber,44,9,INTERMEDIATE,11.0,44,Finished,first_stop_too_early,False,False,adverse,sc_vsc_red_in_first_stint;wet_in_first_stint,,,,0,False,False,
+2025,13,Belgian Grand Prix,LAW,Racing Bulls,44,9,INTERMEDIATE,12.0,44,Finished,first_stop_too_early,False,False,adverse,sc_vsc_red_in_first_stint;wet_in_first_stint,,,,0,False,False,
+2025,13,Belgian Grand Prix,LEC,Ferrari,44,9,INTERMEDIATE,12.0,44,Finished,first_stop_too_early,False,False,adverse,sc_vsc_red_in_first_stint;wet_in_first_stint,,,,0,False,False,
+2025,13,Belgian Grand Prix,NOR,McLaren,44,9,INTERMEDIATE,13.0,44,Finished,,True,True,adverse,sc_vsc_red_in_first_stint;wet_in_first_stint,,,,0,False,True,
+2025,13,Belgian Grand Prix,OCO,Haas F1 Team,44,9,INTERMEDIATE,13.0,44,Finished,,True,False,adverse,sc_vsc_red_in_first_stint;wet_in_first_stint,,,,0,False,False,
+2025,13,Belgian Grand Prix,PIA,McLaren,44,9,INTERMEDIATE,12.0,44,Finished,first_stop_too_early,False,True,adverse,sc_vsc_red_in_first_stint;wet_in_first_stint,,,,0,False,False,
+2025,13,Belgian Grand Prix,RUS,Mercedes,44,9,INTERMEDIATE,12.0,44,Finished,first_stop_too_early,False,True,adverse,sc_vsc_red_in_first_stint;wet_in_first_stint,,,,0,False,False,
+2025,13,Belgian Grand Prix,SAI,Williams,44,9,INTERMEDIATE,12.0,44,Finished,first_stop_too_early,False,False,adverse,sc_vsc_red_in_first_stint;wet_in_first_stint,,,,0,False,False,
+2025,13,Belgian Grand Prix,STR,Aston Martin,44,9,INTERMEDIATE,12.0,44,Finished,first_stop_too_early,False,False,adverse,sc_vsc_red_in_first_stint;wet_in_first_stint,,,,0,False,False,
+2025,13,Belgian Grand Prix,TSU,Red Bull Racing,44,9,INTERMEDIATE,13.0,44,Finished,,True,True,adverse,sc_vsc_red_in_first_stint;wet_in_first_stint,,,,0,False,True,
+2025,13,Belgian Grand Prix,VER,Red Bull Racing,44,9,INTERMEDIATE,12.0,44,Finished,first_stop_too_early,False,True,adverse,sc_vsc_red_in_first_stint;wet_in_first_stint,,,,0,False,False,
+2025,12,British Grand Prix,ALB,Williams,52,10,INTERMEDIATE,12.0,52,Finished,first_stop_too_early,False,False,adverse,sc_vsc_red_in_first_stint;wet_in_first_stint,,,,0,False,False,
+2025,12,British Grand Prix,ALO,Aston Martin,52,10,INTERMEDIATE,11.0,52,Finished,first_stop_too_early,False,False,adverse,sc_vsc_red_in_first_stint;wet_in_first_stint,,,,0,False,False,
+2025,12,British Grand Prix,ANT,Mercedes,52,10,INTERMEDIATE,2.0,23,Retired,first_stop_too_early,False,True,adverse,sc_vsc_red_in_first_stint;wet_in_first_stint,,,,0,False,False,
+2025,12,British Grand Prix,BEA,Haas F1 Team,52,10,HARD,10.0,52,Finished,first_stop_too_early,False,False,adverse,sc_vsc_red_in_first_stint,,,,0,False,False,
+2025,12,British Grand Prix,BOR,Kick Sauber,52,10,MEDIUM,,4,Retired,no_stop_retired,False,False,adverse,sc_vsc_red_in_first_stint,,,,0,False,False,
+2025,12,British Grand Prix,GAS,Alpine,52,10,INTERMEDIATE,11.0,52,Finished,first_stop_too_early,False,False,adverse,sc_vsc_red_in_first_stint;wet_in_first_stint,,,,0,False,False,
+2025,12,British Grand Prix,HAD,Racing Bulls,52,10,MEDIUM,10.0,18,Retired,first_stop_too_early,False,False,adverse,sc_vsc_red_in_first_stint,,,,0,False,False,
+2025,12,British Grand Prix,HAM,Ferrari,52,10,INTERMEDIATE,11.0,52,Finished,first_stop_too_early,False,False,adverse,sc_vsc_red_in_first_stint;wet_in_first_stint,,,,0,False,False,
+2025,12,British Grand Prix,HUL,Kick Sauber,52,10,INTERMEDIATE,9.0,52,Finished,first_stop_too_early,False,False,adverse,sc_vsc_red_in_first_stint;wet_in_first_stint,,,,0,False,False,
+2025,12,British Grand Prix,LAW,Racing Bulls,52,10,INTERMEDIATE,,1,Retired,no_stop_retired,False,False,adverse,wet_in_first_stint,,,,0,False,False,
+2025,12,British Grand Prix,LEC,Ferrari,52,10,MEDIUM,10.0,52,Finished,first_stop_too_early,False,False,adverse,sc_vsc_red_in_first_stint,,,,0,False,False,
+2025,12,British Grand Prix,NOR,McLaren,52,10,INTERMEDIATE,11.0,52,Finished,first_stop_too_early,False,True,adverse,sc_vsc_red_in_first_stint;wet_in_first_stint,,,,0,False,False,
+2025,12,British Grand Prix,OCO,Haas F1 Team,52,10,INTERMEDIATE,18.0,52,Finished,,True,False,adverse,sc_vsc_red_in_first_stint;wet_in_first_stint,,,,0,False,False,
+2025,12,British Grand Prix,PIA,McLaren,52,10,INTERMEDIATE,11.0,52,Finished,first_stop_too_early,False,True,adverse,sc_vsc_red_in_first_stint;wet_in_first_stint,,,,0,False,False,
+2025,12,British Grand Prix,RUS,Mercedes,52,10,HARD,10.0,52,Finished,first_stop_too_early,False,True,adverse,sc_vsc_red_in_first_stint,,,,0,False,False,
+2025,12,British Grand Prix,SAI,Williams,52,10,INTERMEDIATE,11.0,52,Finished,first_stop_too_early,False,False,adverse,sc_vsc_red_in_first_stint;wet_in_first_stint,,,,0,False,False,
+2025,12,British Grand Prix,STR,Aston Martin,52,10,INTERMEDIATE,6.0,52,Finished,first_stop_too_early,False,False,adverse,sc_vsc_red_in_first_stint;wet_in_first_stint,,,,0,False,False,
+2025,12,British Grand Prix,TSU,Red Bull Racing,52,10,INTERMEDIATE,11.0,51,Lapped,first_stop_too_early,False,True,adverse,sc_vsc_red_in_first_stint;wet_in_first_stint,,,,0,False,False,
+2025,12,British Grand Prix,VER,Red Bull Racing,52,10,INTERMEDIATE,11.0,52,Finished,first_stop_too_early,False,True,adverse,sc_vsc_red_in_first_stint;wet_in_first_stint,,,,0,False,False,
+2025,10,Canadian Grand Prix,ALB,Williams,70,14,MEDIUM,23.0,47,Retired,,True,False,clean,,13.5,15.0,17.0,11,True,False,
+2025,10,Canadian Grand Prix,ALO,Aston Martin,70,14,MEDIUM,15.0,70,Finished,first_stop_too_early,False,False,clean,,13.5,15.0,17.0,11,True,False,
+2025,10,Canadian Grand Prix,ANT,Mercedes,70,14,MEDIUM,14.0,70,Finished,first_stop_too_early,False,True,clean,,13.5,15.0,17.0,11,True,False,
+2025,10,Canadian Grand Prix,BEA,Haas F1 Team,70,14,MEDIUM,18.0,69,Lapped,,True,False,clean,,13.5,15.0,17.0,11,True,False,
+2025,10,Canadian Grand Prix,BOR,Kick Sauber,70,14,HARD,49.0,69,Lapped,,True,False,clean,,29.0,49.0,56.0,9,True,False,
+2025,10,Canadian Grand Prix,COL,Alpine,70,14,MEDIUM,14.0,69,Lapped,first_stop_too_early,False,False,clean,,13.5,15.0,17.0,11,True,False,
+2025,10,Canadian Grand Prix,GAS,Alpine,70,14,HARD,53.0,69,Lapped,,True,False,clean,,29.0,49.0,56.0,9,True,False,
+2025,10,Canadian Grand Prix,HAD,Racing Bulls,70,14,MEDIUM,13.0,69,Lapped,first_stop_too_early,False,False,clean,,13.5,15.0,17.0,11,True,False,
+2025,10,Canadian Grand Prix,HAM,Ferrari,70,14,MEDIUM,15.0,70,Finished,first_stop_too_early,False,False,clean,,13.5,15.0,17.0,11,True,False,
+2025,10,Canadian Grand Prix,HUL,Kick Sauber,70,14,MEDIUM,19.0,70,Finished,,True,False,clean,,13.5,15.0,17.0,11,True,False,
+2025,10,Canadian Grand Prix,LAW,Racing Bulls,70,14,HARD,38.0,54,Retired,,True,False,clean,,29.0,49.0,56.0,9,True,False,
+2025,10,Canadian Grand Prix,LEC,Ferrari,70,14,HARD,28.0,70,Finished,,True,False,clean,,29.0,49.0,56.0,9,True,False,
+2025,10,Canadian Grand Prix,NOR,McLaren,70,14,HARD,29.0,67,Retired,,True,True,clean,,29.0,49.0,56.0,9,True,True,
+2025,10,Canadian Grand Prix,OCO,Haas F1 Team,70,14,HARD,57.0,69,Lapped,,True,False,clean,,29.0,49.0,56.0,9,True,False,
+2025,10,Canadian Grand Prix,PIA,McLaren,70,14,MEDIUM,16.0,70,Finished,first_stop_too_early,False,True,clean,,13.5,15.0,17.0,11,True,False,
+2025,10,Canadian Grand Prix,RUS,Mercedes,70,14,MEDIUM,13.0,70,Finished,first_stop_too_early,False,True,clean,,13.5,15.0,17.0,11,True,False,
+2025,10,Canadian Grand Prix,SAI,Williams,70,14,HARD,57.0,69,Lapped,,True,False,clean,,29.0,49.0,56.0,9,True,False,
+2025,10,Canadian Grand Prix,STR,Aston Martin,70,14,HARD,24.0,69,Lapped,,True,False,clean,,29.0,49.0,56.0,9,True,False,
+2025,10,Canadian Grand Prix,TSU,Red Bull Racing,70,14,HARD,56.0,69,Lapped,,True,True,clean,,29.0,49.0,56.0,9,True,True,
+2025,10,Canadian Grand Prix,VER,Red Bull Racing,70,14,MEDIUM,12.0,70,Finished,first_stop_too_early,False,True,clean,,13.5,15.0,17.0,11,True,False,
+2025,2,Chinese Grand Prix,ALB,Williams,56,11,MEDIUM,20.0,56,Finished,,True,False,clean,,11.0,13.0,15.0,17,True,False,
+2025,2,Chinese Grand Prix,ALO,Aston Martin,56,11,MEDIUM,4.0,4,Retired,first_stop_too_early,False,False,clean,,11.0,13.0,15.0,17,True,False,
+2025,2,Chinese Grand Prix,ANT,Mercedes,56,11,MEDIUM,12.0,56,Finished,first_stop_too_early,False,True,clean,,11.0,13.0,15.0,17,True,False,
+2025,2,Chinese Grand Prix,BEA,Haas F1 Team,56,11,HARD,26.0,56,Finished,,True,False,clean,,22.0,26.0,31.0,3,False,False,
+2025,2,Chinese Grand Prix,BOR,Kick Sauber,56,11,MEDIUM,1.0,55,Lapped,first_stop_too_early,False,False,clean,,11.0,13.0,15.0,17,True,False,
+2025,2,Chinese Grand Prix,DOO,Alpine,56,11,MEDIUM,11.0,56,Finished,first_stop_too_early,False,False,clean,,11.0,13.0,15.0,17,True,False,
+2025,2,Chinese Grand Prix,GAS,Alpine,56,11,MEDIUM,10.0,56,Disqualified,first_stop_too_early,False,False,clean,,11.0,13.0,15.0,17,True,False,
+2025,2,Chinese Grand Prix,HAD,Racing Bulls,56,11,MEDIUM,12.0,56,Finished,first_stop_too_early,False,False,clean,,11.0,13.0,15.0,17,True,False,
+2025,2,Chinese Grand Prix,HAM,Ferrari,56,11,MEDIUM,13.0,56,Disqualified,first_stop_too_early,False,False,clean,,11.0,13.0,15.0,17,True,False,
+2025,2,Chinese Grand Prix,HUL,Kick Sauber,56,11,MEDIUM,20.0,55,Lapped,,True,False,clean,,11.0,13.0,15.0,17,True,False,
+2025,2,Chinese Grand Prix,LAW,Red Bull Racing,56,11,HARD,18.0,56,Finished,,True,True,clean,,22.0,26.0,31.0,3,False,True,
+2025,2,Chinese Grand Prix,LEC,Ferrari,56,11,MEDIUM,15.0,56,Disqualified,,True,False,clean,,11.0,13.0,15.0,17,True,False,
+2025,2,Chinese Grand Prix,NOR,McLaren,56,11,MEDIUM,15.0,56,Finished,,True,True,clean,,11.0,13.0,15.0,17,True,True,
+2025,2,Chinese Grand Prix,OCO,Haas F1 Team,56,11,MEDIUM,11.0,56,Finished,first_stop_too_early,False,False,clean,,11.0,13.0,15.0,17,True,False,
+2025,2,Chinese Grand Prix,PIA,McLaren,56,11,MEDIUM,14.0,56,Finished,first_stop_too_early,False,True,clean,,11.0,13.0,15.0,17,True,False,
+2025,2,Chinese Grand Prix,RUS,Mercedes,56,11,MEDIUM,14.0,56,Finished,first_stop_too_early,False,True,clean,,11.0,13.0,15.0,17,True,False,
+2025,2,Chinese Grand Prix,SAI,Williams,56,11,MEDIUM,17.0,56,Finished,,True,False,clean,,11.0,13.0,15.0,17,True,False,
+2025,2,Chinese Grand Prix,STR,Aston Martin,56,11,HARD,36.0,56,Finished,,True,False,clean,,22.0,26.0,31.0,3,False,False,
+2025,2,Chinese Grand Prix,TSU,Racing Bulls,56,11,MEDIUM,11.0,55,Lapped,first_stop_too_early,False,False,clean,,11.0,13.0,15.0,17,True,False,
+2025,2,Chinese Grand Prix,VER,Red Bull Racing,56,11,MEDIUM,13.0,56,Finished,first_stop_too_early,False,True,clean,,11.0,13.0,15.0,17,True,False,
+2025,15,Dutch Grand Prix,ALB,Williams,72,14,MEDIUM,23.0,72,Finished,,True,False,adverse,sc_vsc_red_in_first_stint,15.5,20.0,22.0,4,False,False,
+2025,15,Dutch Grand Prix,ALO,Aston Martin,72,14,MEDIUM,18.0,72,Finished,,True,False,clean,,15.5,20.0,22.0,4,False,False,
+2025,15,Dutch Grand Prix,ANT,Mercedes,72,14,MEDIUM,23.0,72,Finished,,True,True,adverse,sc_vsc_red_in_first_stint,15.5,20.0,22.0,4,False,True,
+2025,15,Dutch Grand Prix,BEA,Haas F1 Team,72,14,HARD,53.0,72,Finished,,True,False,adverse,sc_vsc_red_in_first_stint,,,,0,False,False,
+2025,15,Dutch Grand Prix,BOR,Kick Sauber,72,14,MEDIUM,22.0,72,Finished,,True,False,clean,,15.5,20.0,22.0,4,False,False,
+2025,15,Dutch Grand Prix,COL,Alpine,72,14,SOFT,19.0,72,Finished,,True,False,clean,,19.0,19.0,19.0,3,False,False,
+2025,15,Dutch Grand Prix,GAS,Alpine,72,14,MEDIUM,23.0,72,Finished,,True,False,adverse,sc_vsc_red_in_first_stint,15.5,20.0,22.0,4,False,False,
+2025,15,Dutch Grand Prix,HAD,Racing Bulls,72,14,MEDIUM,23.0,72,Finished,,True,False,adverse,sc_vsc_red_in_first_stint,15.5,20.0,22.0,4,False,False,
+2025,15,Dutch Grand Prix,HAM,Ferrari,72,14,MEDIUM,,23,Retired,no_stop_retired,False,False,adverse,sc_vsc_red_in_first_stint,15.5,20.0,22.0,4,False,False,
+2025,15,Dutch Grand Prix,HUL,Kick Sauber,72,14,SOFT,19.0,72,Finished,,True,False,clean,,19.0,19.0,19.0,3,False,False,
+2025,15,Dutch Grand Prix,LAW,Racing Bulls,72,14,MEDIUM,23.0,72,Finished,,True,False,adverse,sc_vsc_red_in_first_stint,15.5,20.0,22.0,4,False,False,
+2025,15,Dutch Grand Prix,LEC,Ferrari,72,14,MEDIUM,22.0,52,Retired,,True,False,clean,,15.5,20.0,22.0,4,False,False,
+2025,15,Dutch Grand Prix,NOR,McLaren,72,14,MEDIUM,23.0,65,Retired,,True,True,adverse,sc_vsc_red_in_first_stint,15.5,20.0,22.0,4,False,True,
+2025,15,Dutch Grand Prix,OCO,Haas F1 Team,72,14,HARD,52.0,72,Finished,,True,False,adverse,sc_vsc_red_in_first_stint,,,,0,False,False,
+2025,15,Dutch Grand Prix,PIA,McLaren,72,14,MEDIUM,23.0,72,Finished,,True,True,adverse,sc_vsc_red_in_first_stint,15.5,20.0,22.0,4,False,True,
+2025,15,Dutch Grand Prix,RUS,Mercedes,72,14,MEDIUM,23.0,72,Finished,,True,True,adverse,sc_vsc_red_in_first_stint,15.5,20.0,22.0,4,False,True,
+2025,15,Dutch Grand Prix,SAI,Williams,72,14,MEDIUM,23.0,72,Finished,,True,False,adverse,sc_vsc_red_in_first_stint,15.5,20.0,22.0,4,False,False,
+2025,15,Dutch Grand Prix,STR,Aston Martin,72,14,MEDIUM,8.0,72,Finished,first_stop_too_early,False,False,clean,,15.5,20.0,22.0,4,False,False,
+2025,15,Dutch Grand Prix,TSU,Red Bull Racing,72,14,SOFT,19.0,72,Finished,,True,True,clean,,19.0,19.0,19.0,3,False,True,
+2025,15,Dutch Grand Prix,VER,Red Bull Racing,72,14,SOFT,23.0,72,Finished,,True,True,adverse,sc_vsc_red_in_first_stint,19.0,19.0,19.0,3,False,True,
+2025,7,Emilia Romagna Grand Prix,ALB,Williams,63,13,MEDIUM,29.0,63,Finished,,True,False,adverse,sc_vsc_red_in_first_stint,10.0,11.5,13.25,12,True,False,
+2025,7,Emilia Romagna Grand Prix,ALO,Aston Martin,63,13,MEDIUM,12.0,63,Finished,first_stop_too_early,False,False,clean,,10.0,11.5,13.25,12,True,False,
+2025,7,Emilia Romagna Grand Prix,ANT,Mercedes,63,13,HARD,29.0,45,Retired,,True,True,adverse,sc_vsc_red_in_first_stint,,,,0,False,True,
+2025,7,Emilia Romagna Grand Prix,BEA,Haas F1 Team,63,13,HARD,29.0,63,Finished,,True,False,adverse,sc_vsc_red_in_first_stint,,,,0,False,False,
+2025,7,Emilia Romagna Grand Prix,BOR,Kick Sauber,63,13,MEDIUM,12.0,63,Finished,first_stop_too_early,False,False,clean,,10.0,11.5,13.25,12,True,False,
+2025,7,Emilia Romagna Grand Prix,COL,Alpine,63,13,MEDIUM,22.0,63,Finished,,True,False,clean,,10.0,11.5,13.25,12,True,False,
+2025,7,Emilia Romagna Grand Prix,GAS,Alpine,63,13,MEDIUM,9.0,63,Finished,first_stop_too_early,False,False,clean,,10.0,11.5,13.25,12,True,False,
+2025,7,Emilia Romagna Grand Prix,HAD,Racing Bulls,63,13,MEDIUM,29.0,63,Finished,,True,False,adverse,sc_vsc_red_in_first_stint,10.0,11.5,13.25,12,True,False,
+2025,7,Emilia Romagna Grand Prix,HAM,Ferrari,63,13,HARD,29.0,63,Finished,,True,False,adverse,sc_vsc_red_in_first_stint,,,,0,False,False,
+2025,7,Emilia Romagna Grand Prix,HUL,Kick Sauber,63,13,HARD,29.0,63,Finished,,True,False,adverse,sc_vsc_red_in_first_stint,,,,0,False,False,
+2025,7,Emilia Romagna Grand Prix,LAW,Racing Bulls,63,13,MEDIUM,10.0,63,Finished,first_stop_too_early,False,False,clean,,10.0,11.5,13.25,12,True,False,
+2025,7,Emilia Romagna Grand Prix,LEC,Ferrari,63,13,MEDIUM,10.0,63,Finished,first_stop_too_early,False,False,clean,,10.0,11.5,13.25,12,True,False,
+2025,7,Emilia Romagna Grand Prix,NOR,McLaren,63,13,MEDIUM,28.0,63,Finished,,True,True,clean,,10.0,11.5,13.25,12,True,True,
+2025,7,Emilia Romagna Grand Prix,OCO,Haas F1 Team,63,13,MEDIUM,1.0,28,Retired,first_stop_too_early,False,False,clean,,10.0,11.5,13.25,12,True,False,
+2025,7,Emilia Romagna Grand Prix,PIA,McLaren,63,13,MEDIUM,13.0,63,Finished,first_stop_too_early,False,True,clean,,10.0,11.5,13.25,12,True,False,
+2025,7,Emilia Romagna Grand Prix,RUS,Mercedes,63,13,MEDIUM,11.0,63,Finished,first_stop_too_early,False,True,clean,,10.0,11.5,13.25,12,True,False,
+2025,7,Emilia Romagna Grand Prix,SAI,Williams,63,13,MEDIUM,11.0,63,Finished,first_stop_too_early,False,False,clean,,10.0,11.5,13.25,12,True,False,
+2025,7,Emilia Romagna Grand Prix,STR,Aston Martin,63,13,MEDIUM,14.0,63,Finished,first_stop_too_early,False,False,clean,,10.0,11.5,13.25,12,True,False,
+2025,7,Emilia Romagna Grand Prix,TSU,Red Bull Racing,63,13,HARD,29.0,63,Finished,,True,True,adverse,sc_vsc_red_in_first_stint,,,,0,False,True,
+2025,7,Emilia Romagna Grand Prix,VER,Red Bull Racing,63,13,MEDIUM,29.0,63,Finished,,True,True,adverse,sc_vsc_red_in_first_stint,10.0,11.5,13.25,12,True,True,
+2025,14,Hungarian Grand Prix,ALB,Williams,70,14,SOFT,14.0,69,Lapped,first_stop_too_early,False,False,clean,,9.5,14.0,14.5,3,False,False,high_deg
+2025,14,Hungarian Grand Prix,ALO,Aston Martin,70,14,MEDIUM,39.0,70,Finished,,True,False,clean,,18.5,21.0,34.5,15,True,False,high_deg
+2025,14,Hungarian Grand Prix,ANT,Mercedes,70,14,MEDIUM,21.0,69,Lapped,,True,True,clean,,18.5,21.0,34.5,15,True,True,high_deg
+2025,14,Hungarian Grand Prix,BEA,Haas F1 Team,70,14,MEDIUM,30.0,48,Retired,,True,False,clean,,18.5,21.0,34.5,15,True,False,high_deg
+2025,14,Hungarian Grand Prix,BOR,Kick Sauber,70,14,MEDIUM,40.0,70,Finished,,True,False,clean,,18.5,21.0,34.5,15,True,False,high_deg
+2025,14,Hungarian Grand Prix,COL,Alpine,70,14,MEDIUM,13.0,69,Lapped,first_stop_too_early,False,False,clean,,18.5,21.0,34.5,15,True,False,high_deg
+2025,14,Hungarian Grand Prix,GAS,Alpine,70,14,HARD,32.0,69,Lapped,,True,False,clean,,34.5,37.0,39.5,2,False,False,high_deg
+2025,14,Hungarian Grand Prix,HAD,Racing Bulls,70,14,MEDIUM,33.0,69,Lapped,,True,False,clean,,18.5,21.0,34.5,15,True,False,high_deg
+2025,14,Hungarian Grand Prix,HAM,Ferrari,70,14,HARD,42.0,69,Lapped,,True,False,clean,,34.5,37.0,39.5,2,False,False,high_deg
+2025,14,Hungarian Grand Prix,HUL,Kick Sauber,70,14,SOFT,5.0,69,Lapped,first_stop_too_early,False,False,clean,,9.5,14.0,14.5,3,False,False,high_deg
+2025,14,Hungarian Grand Prix,LAW,Racing Bulls,70,14,MEDIUM,40.0,70,Finished,,True,False,clean,,18.5,21.0,34.5,15,True,False,high_deg
+2025,14,Hungarian Grand Prix,LEC,Ferrari,70,14,MEDIUM,19.0,70,Finished,,True,False,clean,,18.5,21.0,34.5,15,True,False,high_deg
+2025,14,Hungarian Grand Prix,NOR,McLaren,70,14,MEDIUM,31.0,70,Finished,,True,True,clean,,18.5,21.0,34.5,15,True,True,high_deg
+2025,14,Hungarian Grand Prix,OCO,Haas F1 Team,70,14,MEDIUM,14.0,69,Lapped,first_stop_too_early,False,False,clean,,18.5,21.0,34.5,15,True,False,high_deg
+2025,14,Hungarian Grand Prix,PIA,McLaren,70,14,MEDIUM,18.0,70,Finished,,True,True,clean,,18.5,21.0,34.5,15,True,True,high_deg
+2025,14,Hungarian Grand Prix,RUS,Mercedes,70,14,MEDIUM,19.0,70,Finished,,True,True,clean,,18.5,21.0,34.5,15,True,True,high_deg
+2025,14,Hungarian Grand Prix,SAI,Williams,70,14,SOFT,15.0,69,Lapped,first_stop_too_early,False,False,clean,,9.5,14.0,14.5,3,False,False,high_deg
+2025,14,Hungarian Grand Prix,STR,Aston Martin,70,14,MEDIUM,36.0,70,Finished,,True,False,clean,,18.5,21.0,34.5,15,True,False,high_deg
+2025,14,Hungarian Grand Prix,TSU,Red Bull Racing,70,14,MEDIUM,20.0,69,Lapped,,True,True,clean,,18.5,21.0,34.5,15,True,True,high_deg
+2025,14,Hungarian Grand Prix,VER,Red Bull Racing,70,14,MEDIUM,17.0,70,Finished,first_stop_too_early,False,True,clean,,18.5,21.0,34.5,15,True,False,high_deg
+2025,16,Italian Grand Prix,ALB,Williams,53,11,HARD,41.0,53,Finished,,True,False,clean,,41.0,49.0,49.0,5,True,False,low_deg
+2025,16,Italian Grand Prix,ALO,Aston Martin,53,11,MEDIUM,20.0,24,Retired,,True,False,clean,,20.0,30.0,37.0,13,True,False,low_deg
+2025,16,Italian Grand Prix,ANT,Mercedes,53,11,MEDIUM,28.0,53,Finished,,True,True,clean,,20.0,30.0,37.0,13,True,True,low_deg
+2025,16,Italian Grand Prix,BEA,Haas F1 Team,53,11,MEDIUM,18.0,53,Finished,,True,False,clean,,20.0,30.0,37.0,13,True,False,low_deg
+2025,16,Italian Grand Prix,BOR,Kick Sauber,53,11,MEDIUM,20.0,53,Finished,,True,False,clean,,20.0,30.0,37.0,13,True,False,low_deg
+2025,16,Italian Grand Prix,COL,Alpine,53,11,MEDIUM,33.0,52,Lapped,,True,False,clean,,20.0,30.0,37.0,13,True,False,low_deg
+2025,16,Italian Grand Prix,GAS,Alpine,53,11,HARD,49.0,52,Lapped,,True,False,clean,,41.0,49.0,49.0,5,True,False,low_deg
+2025,16,Italian Grand Prix,HAD,Racing Bulls,53,11,HARD,32.0,53,Finished,,True,False,clean,,41.0,49.0,49.0,5,True,False,low_deg
+2025,16,Italian Grand Prix,HAM,Ferrari,53,11,MEDIUM,38.0,53,Finished,,True,False,clean,,20.0,30.0,37.0,13,True,False,low_deg
+2025,16,Italian Grand Prix,LAW,Racing Bulls,53,11,SOFT,9.0,53,Finished,first_stop_too_early,False,False,clean,,9.0,9.0,9.0,1,False,False,low_deg
+2025,16,Italian Grand Prix,LEC,Ferrari,53,11,MEDIUM,33.0,53,Finished,,True,False,clean,,20.0,30.0,37.0,13,True,False,low_deg
+2025,16,Italian Grand Prix,NOR,McLaren,53,11,MEDIUM,46.0,53,Finished,,True,True,clean,,20.0,30.0,37.0,13,True,True,low_deg
+2025,16,Italian Grand Prix,OCO,Haas F1 Team,53,11,HARD,51.0,52,Lapped,,True,False,clean,,41.0,49.0,49.0,5,True,False,low_deg
+2025,16,Italian Grand Prix,PIA,McLaren,53,11,MEDIUM,45.0,53,Finished,,True,True,clean,,20.0,30.0,37.0,13,True,True,low_deg
+2025,16,Italian Grand Prix,RUS,Mercedes,53,11,MEDIUM,27.0,53,Finished,,True,True,clean,,20.0,30.0,37.0,13,True,True,low_deg
+2025,16,Italian Grand Prix,SAI,Williams,53,11,MEDIUM,30.0,53,Finished,,True,False,clean,,20.0,30.0,37.0,13,True,False,low_deg
+2025,16,Italian Grand Prix,STR,Aston Martin,53,11,HARD,49.0,52,Lapped,,True,False,clean,,41.0,49.0,49.0,5,True,False,low_deg
+2025,16,Italian Grand Prix,TSU,Red Bull Racing,53,11,MEDIUM,19.0,53,Finished,,True,True,clean,,20.0,30.0,37.0,13,True,True,low_deg
+2025,16,Italian Grand Prix,VER,Red Bull Racing,53,11,MEDIUM,37.0,53,Finished,,True,True,clean,,20.0,30.0,37.0,13,True,True,low_deg
+2025,3,Japanese Grand Prix,ALB,Williams,53,11,MEDIUM,24.0,53,Finished,,True,False,clean,,21.0,23.0,24.5,15,True,False,low_deg
+2025,3,Japanese Grand Prix,ALO,Aston Martin,53,11,MEDIUM,24.0,53,Finished,,True,False,clean,,21.0,23.0,24.5,15,True,False,low_deg
+2025,3,Japanese Grand Prix,ANT,Mercedes,53,11,MEDIUM,31.0,53,Finished,,True,True,clean,,21.0,23.0,24.5,15,True,True,low_deg
+2025,3,Japanese Grand Prix,BEA,Haas F1 Team,53,11,MEDIUM,23.0,53,Finished,,True,False,clean,,21.0,23.0,24.5,15,True,False,low_deg
+2025,3,Japanese Grand Prix,BOR,Kick Sauber,53,11,HARD,31.0,53,Finished,,True,False,clean,,30.5,31.0,31.5,3,False,False,low_deg
+2025,3,Japanese Grand Prix,DOO,Alpine,53,11,SOFT,15.0,53,Finished,,True,False,clean,,10.5,12.0,13.5,2,False,False,low_deg
+2025,3,Japanese Grand Prix,GAS,Alpine,53,11,MEDIUM,24.0,53,Finished,,True,False,clean,,21.0,23.0,24.5,15,True,False,low_deg
+2025,3,Japanese Grand Prix,HAD,Racing Bulls,53,11,MEDIUM,25.0,53,Finished,,True,False,clean,,21.0,23.0,24.5,15,True,False,low_deg
+2025,3,Japanese Grand Prix,HAM,Ferrari,53,11,HARD,30.0,53,Finished,,True,False,clean,,30.5,31.0,31.5,3,False,False,low_deg
+2025,3,Japanese Grand Prix,HUL,Kick Sauber,53,11,MEDIUM,22.0,53,Finished,,True,False,clean,,21.0,23.0,24.5,15,True,False,low_deg
+2025,3,Japanese Grand Prix,LAW,Racing Bulls,53,11,MEDIUM,33.0,53,Finished,,True,False,clean,,21.0,23.0,24.5,15,True,False,low_deg
+2025,3,Japanese Grand Prix,LEC,Ferrari,53,11,MEDIUM,21.0,53,Finished,,True,False,clean,,21.0,23.0,24.5,15,True,False,low_deg
+2025,3,Japanese Grand Prix,NOR,McLaren,53,11,MEDIUM,21.0,53,Finished,,True,True,clean,,21.0,23.0,24.5,15,True,True,low_deg
+2025,3,Japanese Grand Prix,OCO,Haas F1 Team,53,11,HARD,32.0,53,Finished,,True,False,clean,,30.5,31.0,31.5,3,False,False,low_deg
+2025,3,Japanese Grand Prix,PIA,McLaren,53,11,MEDIUM,20.0,53,Finished,,True,True,clean,,21.0,23.0,24.5,15,True,True,low_deg
+2025,3,Japanese Grand Prix,RUS,Mercedes,53,11,MEDIUM,19.0,53,Finished,,True,True,clean,,21.0,23.0,24.5,15,True,True,low_deg
+2025,3,Japanese Grand Prix,SAI,Williams,53,11,MEDIUM,33.0,53,Finished,,True,False,clean,,21.0,23.0,24.5,15,True,False,low_deg
+2025,3,Japanese Grand Prix,STR,Aston Martin,53,11,SOFT,9.0,52,Lapped,first_stop_too_early,False,False,clean,,10.5,12.0,13.5,2,False,False,low_deg
+2025,3,Japanese Grand Prix,TSU,Red Bull Racing,53,11,MEDIUM,23.0,53,Finished,,True,True,clean,,21.0,23.0,24.5,15,True,True,low_deg
+2025,3,Japanese Grand Prix,VER,Red Bull Racing,53,11,MEDIUM,21.0,53,Finished,,True,True,clean,,21.0,23.0,24.5,15,True,True,low_deg
+2025,22,Las Vegas Grand Prix,ALB,Williams,50,10,HARD,13.0,35,Retired,first_stop_too_early,False,False,adverse,sc_vsc_red_in_first_stint,1.0,1.0,1.0,1,False,False,
+2025,22,Las Vegas Grand Prix,ALO,Aston Martin,50,10,MEDIUM,16.0,50,Finished,,True,False,adverse,sc_vsc_red_in_first_stint,1.0,1.0,1.0,1,False,False,
+2025,22,Las Vegas Grand Prix,ANT,Mercedes,50,10,SOFT,2.0,50,Finished,first_stop_too_early,False,True,adverse,sc_vsc_red_in_first_stint,,,,0,False,False,
+2025,22,Las Vegas Grand Prix,BEA,Haas F1 Team,50,10,MEDIUM,17.0,50,Finished,,True,False,adverse,sc_vsc_red_in_first_stint,1.0,1.0,1.0,1,False,False,
+2025,22,Las Vegas Grand Prix,BOR,Kick Sauber,50,10,HARD,1.0,2,Retired,first_stop_too_early,False,False,clean,,1.0,1.0,1.0,1,False,False,
+2025,22,Las Vegas Grand Prix,COL,Alpine,50,10,HARD,25.0,49,Lapped,,True,False,adverse,sc_vsc_red_in_first_stint,1.0,1.0,1.0,1,False,False,
+2025,22,Las Vegas Grand Prix,GAS,Alpine,50,10,MEDIUM,2.0,50,Finished,first_stop_too_early,False,False,adverse,sc_vsc_red_in_first_stint,1.0,1.0,1.0,1,False,False,
+2025,22,Las Vegas Grand Prix,HAD,Racing Bulls,50,10,MEDIUM,20.0,50,Finished,,True,False,adverse,sc_vsc_red_in_first_stint,1.0,1.0,1.0,1,False,False,
+2025,22,Las Vegas Grand Prix,HAM,Ferrari,50,10,HARD,29.0,50,Finished,,True,False,adverse,sc_vsc_red_in_first_stint,1.0,1.0,1.0,1,False,False,
+2025,22,Las Vegas Grand Prix,HUL,Kick Sauber,50,10,HARD,30.0,50,Finished,,True,False,adverse,sc_vsc_red_in_first_stint,1.0,1.0,1.0,1,False,False,
+2025,22,Las Vegas Grand Prix,LAW,Racing Bulls,50,10,MEDIUM,2.0,49,Lapped,first_stop_too_early,False,False,adverse,sc_vsc_red_in_first_stint,1.0,1.0,1.0,1,False,False,
+2025,22,Las Vegas Grand Prix,LEC,Ferrari,50,10,MEDIUM,24.0,50,Finished,,True,False,adverse,sc_vsc_red_in_first_stint,1.0,1.0,1.0,1,False,False,
+2025,22,Las Vegas Grand Prix,NOR,McLaren,50,10,MEDIUM,22.0,50,Disqualified,,True,True,adverse,sc_vsc_red_in_first_stint,1.0,1.0,1.0,1,False,True,
+2025,22,Las Vegas Grand Prix,OCO,Haas F1 Team,50,10,MEDIUM,27.0,50,Finished,,True,False,adverse,sc_vsc_red_in_first_stint,1.0,1.0,1.0,1,False,False,
+2025,22,Las Vegas Grand Prix,PIA,McLaren,50,10,MEDIUM,21.0,50,Disqualified,,True,True,adverse,sc_vsc_red_in_first_stint,1.0,1.0,1.0,1,False,True,
+2025,22,Las Vegas Grand Prix,RUS,Mercedes,50,10,MEDIUM,17.0,50,Finished,,True,True,adverse,sc_vsc_red_in_first_stint,1.0,1.0,1.0,1,False,True,
+2025,22,Las Vegas Grand Prix,SAI,Williams,50,10,MEDIUM,22.0,50,Finished,,True,False,adverse,sc_vsc_red_in_first_stint,1.0,1.0,1.0,1,False,False,
+2025,22,Las Vegas Grand Prix,STR,Aston Martin,50,10,MEDIUM,,1,Retired,no_stop_retired,False,False,clean,,1.0,1.0,1.0,1,False,False,
+2025,22,Las Vegas Grand Prix,TSU,Red Bull Racing,50,10,MEDIUM,1.0,50,Finished,first_stop_too_early,False,True,clean,,1.0,1.0,1.0,1,False,False,
+2025,22,Las Vegas Grand Prix,VER,Red Bull Racing,50,10,MEDIUM,25.0,50,Finished,,True,True,adverse,sc_vsc_red_in_first_stint,1.0,1.0,1.0,1,False,True,
+2025,20,Mexico City Grand Prix,ALB,Williams,71,14,HARD,41.0,70,Lapped,,True,False,clean,,42.75,44.5,46.25,2,False,False,
+2025,20,Mexico City Grand Prix,ALO,Aston Martin,71,14,SOFT,20.0,34,Retired,,True,False,clean,,22.75,24.5,26.25,12,True,False,
+2025,20,Mexico City Grand Prix,ANT,Mercedes,71,14,SOFT,22.0,71,Finished,,True,True,clean,,22.75,24.5,26.25,12,True,True,
+2025,20,Mexico City Grand Prix,BEA,Haas F1 Team,71,14,SOFT,24.0,71,Finished,,True,False,clean,,22.75,24.5,26.25,12,True,False,
+2025,20,Mexico City Grand Prix,BOR,Kick Sauber,71,14,MEDIUM,37.0,71,Finished,,True,False,clean,,33.25,35.0,36.75,6,True,False,
+2025,20,Mexico City Grand Prix,COL,Alpine,71,14,HARD,48.0,70,Lapped,,True,False,clean,,42.75,44.5,46.25,2,False,False,
+2025,20,Mexico City Grand Prix,GAS,Alpine,71,14,MEDIUM,33.0,70,Lapped,,True,False,clean,,33.25,35.0,36.75,6,True,False,
+2025,20,Mexico City Grand Prix,HAD,Racing Bulls,71,14,MEDIUM,34.0,70,Lapped,,True,False,clean,,33.25,35.0,36.75,6,True,False,
+2025,20,Mexico City Grand Prix,HAM,Ferrari,71,14,SOFT,23.0,71,Finished,,True,False,clean,,22.75,24.5,26.25,12,True,False,
+2025,20,Mexico City Grand Prix,HUL,Kick Sauber,71,14,SOFT,25.0,25,Retired,,True,False,clean,,22.75,24.5,26.25,12,True,False,
+2025,20,Mexico City Grand Prix,LAW,Racing Bulls,71,14,SOFT,2.0,5,Retired,first_stop_too_early,False,False,clean,,22.75,24.5,26.25,12,True,False,
+2025,20,Mexico City Grand Prix,LEC,Ferrari,71,14,SOFT,31.0,71,Finished,,True,False,clean,,22.75,24.5,26.25,12,True,False,
+2025,20,Mexico City Grand Prix,NOR,McLaren,71,14,SOFT,34.0,71,Finished,,True,True,clean,,22.75,24.5,26.25,12,True,True,
+2025,20,Mexico City Grand Prix,OCO,Haas F1 Team,71,14,SOFT,27.0,71,Finished,,True,False,clean,,22.75,24.5,26.25,12,True,False,
+2025,20,Mexico City Grand Prix,PIA,McLaren,71,14,SOFT,24.0,71,Finished,,True,True,clean,,22.75,24.5,26.25,12,True,True,
+2025,20,Mexico City Grand Prix,RUS,Mercedes,71,14,SOFT,25.0,71,Finished,,True,True,clean,,22.75,24.5,26.25,12,True,True,
+2025,20,Mexico City Grand Prix,SAI,Williams,71,14,MEDIUM,17.0,68,Retired,first_stop_too_early,False,False,clean,,33.25,35.0,36.75,6,True,False,
+2025,20,Mexico City Grand Prix,STR,Aston Martin,71,14,SOFT,26.0,70,Lapped,,True,False,clean,,22.75,24.5,26.25,12,True,False,
+2025,20,Mexico City Grand Prix,TSU,Red Bull Racing,71,14,MEDIUM,36.0,71,Finished,,True,True,clean,,33.25,35.0,36.75,6,True,True,
+2025,20,Mexico City Grand Prix,VER,Red Bull Racing,71,14,MEDIUM,37.0,71,Finished,,True,True,clean,,33.25,35.0,36.75,6,True,True,
+2025,6,Miami Grand Prix,ALB,Williams,57,11,MEDIUM,26.0,57,Finished,compound_unknown_at_decision_lap,False,False,adverse,sc_vsc_red_in_first_stint,,,,0,False,False,
+2025,6,Miami Grand Prix,ALO,Aston Martin,57,11,HARD,28.0,56,Lapped,compound_unknown_at_decision_lap,False,False,adverse,sc_vsc_red_in_first_stint,,,,0,False,False,
+2025,6,Miami Grand Prix,ANT,Mercedes,57,11,MEDIUM,25.0,57,Finished,compound_unknown_at_decision_lap,False,True,adverse,sc_vsc_red_in_first_stint,,,,0,False,False,
+2025,6,Miami Grand Prix,BEA,Haas F1 Team,57,11,HARD,,28,Retired,no_stop_retired,False,False,adverse,sc_vsc_red_in_first_stint,,,,0,False,False,
+2025,6,Miami Grand Prix,BOR,Kick Sauber,57,11,MEDIUM,19.0,31,Retired,,True,False,adverse,sc_vsc_red_in_first_stint,,,,0,False,False,
+2025,6,Miami Grand Prix,DOO,Alpine,57,11,MEDIUM,,1,Retired,no_stop_retired,False,False,clean,,,,,0,False,False,
+2025,6,Miami Grand Prix,GAS,Alpine,57,11,HARD,32.0,57,Finished,compound_unknown_at_decision_lap,False,False,adverse,sc_vsc_red_in_first_stint;wet_in_first_stint,,,,0,False,False,
+2025,6,Miami Grand Prix,HAD,Racing Bulls,57,11,MEDIUM,22.0,57,Finished,,True,False,adverse,sc_vsc_red_in_first_stint,,,,0,False,False,
+2025,6,Miami Grand Prix,HAM,Ferrari,57,11,HARD,28.0,57,Finished,compound_unknown_at_decision_lap,False,False,adverse,sc_vsc_red_in_first_stint,,,,0,False,False,
+2025,6,Miami Grand Prix,HUL,Kick Sauber,57,11,HARD,36.0,56,Lapped,compound_unknown_at_decision_lap,False,False,adverse,sc_vsc_red_in_first_stint;wet_in_first_stint,,,,0,False,False,
+2025,6,Miami Grand Prix,LAW,Racing Bulls,57,11,HARD,28.0,36,Retired,compound_unknown_at_decision_lap,False,False,adverse,sc_vsc_red_in_first_stint,,,,0,False,False,
+2025,6,Miami Grand Prix,LEC,Ferrari,57,11,MEDIUM,29.0,57,Finished,compound_unknown_at_decision_lap,False,False,adverse,sc_vsc_red_in_first_stint,,,,0,False,False,
+2025,6,Miami Grand Prix,NOR,McLaren,57,11,MEDIUM,29.0,57,Finished,compound_unknown_at_decision_lap,False,True,adverse,sc_vsc_red_in_first_stint,,,,0,False,False,
+2025,6,Miami Grand Prix,OCO,Haas F1 Team,57,11,MEDIUM,23.0,57,Finished,,True,False,adverse,sc_vsc_red_in_first_stint,,,,0,False,False,
+2025,6,Miami Grand Prix,PIA,McLaren,57,11,MEDIUM,29.0,57,Finished,compound_unknown_at_decision_lap,False,True,adverse,sc_vsc_red_in_first_stint,,,,0,False,False,
+2025,6,Miami Grand Prix,RUS,Mercedes,57,11,HARD,29.0,57,Finished,compound_unknown_at_decision_lap,False,True,adverse,sc_vsc_red_in_first_stint,,,,0,False,False,
+2025,6,Miami Grand Prix,SAI,Williams,57,11,MEDIUM,25.0,57,Finished,compound_unknown_at_decision_lap,False,False,adverse,sc_vsc_red_in_first_stint,,,,0,False,False,
+2025,6,Miami Grand Prix,STR,Aston Martin,57,11,MEDIUM,20.0,56,Lapped,,True,False,adverse,sc_vsc_red_in_first_stint,,,,0,False,False,
+2025,6,Miami Grand Prix,TSU,Red Bull Racing,57,11,MEDIUM,27.0,57,Finished,compound_unknown_at_decision_lap,False,True,adverse,sc_vsc_red_in_first_stint,,,,0,False,False,
+2025,6,Miami Grand Prix,VER,Red Bull Racing,57,11,MEDIUM,26.0,57,Finished,compound_unknown_at_decision_lap,False,True,adverse,sc_vsc_red_in_first_stint,,,,0,False,False,
+2025,8,Monaco Grand Prix,ALB,Williams,78,16,MEDIUM,32.0,76,Lapped,,True,False,adverse,sc_vsc_red_in_first_stint,,,,0,False,False,
+2025,8,Monaco Grand Prix,ALO,Aston Martin,78,16,HARD,16.0,37,Retired,first_stop_too_early,False,False,adverse,sc_vsc_red_in_first_stint,,,,0,False,False,
+2025,8,Monaco Grand Prix,ANT,Mercedes,78,16,HARD,69.0,75,Lapped,,True,True,adverse,sc_vsc_red_in_first_stint,,,,0,False,True,
+2025,8,Monaco Grand Prix,BEA,Haas F1 Team,78,16,MEDIUM,1.0,76,Lapped,first_stop_too_early,False,False,adverse,sc_vsc_red_in_first_stint,,,,0,False,False,
+2025,8,Monaco Grand Prix,BOR,Kick Sauber,78,16,MEDIUM,1.0,76,Lapped,first_stop_too_early,False,False,adverse,sc_vsc_red_in_first_stint,,,,0,False,False,
+2025,8,Monaco Grand Prix,COL,Alpine,78,16,HARD,13.0,76,Lapped,first_stop_too_early,False,False,adverse,sc_vsc_red_in_first_stint,,,,0,False,False,
+2025,8,Monaco Grand Prix,GAS,Alpine,78,16,MEDIUM,1.0,8,Retired,first_stop_too_early,False,False,adverse,sc_vsc_red_in_first_stint,,,,0,False,False,
+2025,8,Monaco Grand Prix,HAD,Racing Bulls,78,16,MEDIUM,14.0,77,Lapped,first_stop_too_early,False,False,adverse,sc_vsc_red_in_first_stint,,,,0,False,False,
+2025,8,Monaco Grand Prix,HAM,Ferrari,78,16,HARD,18.0,78,Finished,first_stop_too_early,False,False,adverse,sc_vsc_red_in_first_stint,,,,0,False,False,
+2025,8,Monaco Grand Prix,HUL,Kick Sauber,78,16,MEDIUM,12.0,76,Lapped,first_stop_too_early,False,False,adverse,sc_vsc_red_in_first_stint,,,,0,False,False,
+2025,8,Monaco Grand Prix,LAW,Racing Bulls,78,16,MEDIUM,31.0,77,Lapped,,True,False,adverse,sc_vsc_red_in_first_stint,,,,0,False,False,
+2025,8,Monaco Grand Prix,LEC,Ferrari,78,16,MEDIUM,22.0,78,Finished,,True,False,adverse,sc_vsc_red_in_first_stint,,,,0,False,False,
+2025,8,Monaco Grand Prix,NOR,McLaren,78,16,MEDIUM,19.0,78,Finished,first_stop_too_early,False,True,adverse,sc_vsc_red_in_first_stint,,,,0,False,False,
+2025,8,Monaco Grand Prix,OCO,Haas F1 Team,78,16,MEDIUM,16.0,77,Lapped,first_stop_too_early,False,False,adverse,sc_vsc_red_in_first_stint,,,,0,False,False,
+2025,8,Monaco Grand Prix,PIA,McLaren,78,16,MEDIUM,20.0,78,Finished,,True,True,adverse,sc_vsc_red_in_first_stint,,,,0,False,True,
+2025,8,Monaco Grand Prix,RUS,Mercedes,78,16,HARD,53.0,76,Lapped,,True,True,adverse,sc_vsc_red_in_first_stint,,,,0,False,True,
+2025,8,Monaco Grand Prix,SAI,Williams,78,16,HARD,48.0,76,Lapped,,True,False,adverse,sc_vsc_red_in_first_stint,,,,0,False,False,
+2025,8,Monaco Grand Prix,STR,Aston Martin,78,16,HARD,17.0,76,Lapped,first_stop_too_early,False,False,adverse,sc_vsc_red_in_first_stint,,,,0,False,False,
+2025,8,Monaco Grand Prix,TSU,Red Bull Racing,78,16,SOFT,1.0,76,Lapped,first_stop_too_early,False,True,adverse,sc_vsc_red_in_first_stint,,,,0,False,False,
+2025,8,Monaco Grand Prix,VER,Red Bull Racing,78,16,HARD,28.0,78,Finished,,True,True,adverse,sc_vsc_red_in_first_stint,,,,0,False,True,
+2025,23,Qatar Grand Prix,ALB,Williams,57,11,HARD,7.0,57,Finished,first_stop_too_early,False,False,adverse,sc_vsc_red_in_first_stint,,,,0,False,False,
+2025,23,Qatar Grand Prix,ALO,Aston Martin,57,11,MEDIUM,7.0,57,Finished,first_stop_too_early,False,False,adverse,sc_vsc_red_in_first_stint,,,,0,False,False,
+2025,23,Qatar Grand Prix,ANT,Mercedes,57,11,MEDIUM,7.0,57,Finished,first_stop_too_early,False,True,adverse,sc_vsc_red_in_first_stint,,,,0,False,False,
+2025,23,Qatar Grand Prix,BEA,Haas F1 Team,57,11,MEDIUM,7.0,41,Retired,first_stop_too_early,False,False,adverse,sc_vsc_red_in_first_stint,,,,0,False,False,
+2025,23,Qatar Grand Prix,BOR,Kick Sauber,57,11,MEDIUM,7.0,57,Finished,first_stop_too_early,False,False,adverse,sc_vsc_red_in_first_stint,,,,0,False,False,
+2025,23,Qatar Grand Prix,COL,Alpine,57,11,HARD,7.0,56,Lapped,first_stop_too_early,False,False,adverse,sc_vsc_red_in_first_stint,,,,0,False,False,
+2025,23,Qatar Grand Prix,GAS,Alpine,57,11,MEDIUM,7.0,56,Lapped,first_stop_too_early,False,False,adverse,sc_vsc_red_in_first_stint,,,,0,False,False,
+2025,23,Qatar Grand Prix,HAD,Racing Bulls,57,11,MEDIUM,7.0,55,Retired,first_stop_too_early,False,False,adverse,sc_vsc_red_in_first_stint,,,,0,False,False,
+2025,23,Qatar Grand Prix,HAM,Ferrari,57,11,SOFT,7.0,57,Finished,first_stop_too_early,False,False,adverse,sc_vsc_red_in_first_stint,,,,0,False,False,
+2025,23,Qatar Grand Prix,HUL,Kick Sauber,57,11,SOFT,,7,Retired,no_stop_retired,False,False,adverse,sc_vsc_red_in_first_stint,,,,0,False,False,
+2025,23,Qatar Grand Prix,LAW,Racing Bulls,57,11,MEDIUM,7.0,57,Finished,first_stop_too_early,False,False,adverse,sc_vsc_red_in_first_stint,,,,0,False,False,
+2025,23,Qatar Grand Prix,LEC,Ferrari,57,11,MEDIUM,7.0,57,Finished,first_stop_too_early,False,False,adverse,sc_vsc_red_in_first_stint,,,,0,False,False,
+2025,23,Qatar Grand Prix,NOR,McLaren,57,11,MEDIUM,25.0,57,Finished,,True,True,adverse,sc_vsc_red_in_first_stint,,,,0,False,True,
+2025,23,Qatar Grand Prix,OCO,Haas F1 Team,57,11,MEDIUM,8.0,56,Lapped,first_stop_too_early,False,False,adverse,sc_vsc_red_in_first_stint,,,,0,False,False,
+2025,23,Qatar Grand Prix,PIA,McLaren,57,11,MEDIUM,24.0,57,Finished,,True,True,adverse,sc_vsc_red_in_first_stint,,,,0,False,True,
+2025,23,Qatar Grand Prix,RUS,Mercedes,57,11,MEDIUM,7.0,57,Finished,first_stop_too_early,False,True,adverse,sc_vsc_red_in_first_stint,,,,0,False,False,
+2025,23,Qatar Grand Prix,SAI,Williams,57,11,MEDIUM,7.0,57,Finished,first_stop_too_early,False,False,adverse,sc_vsc_red_in_first_stint,,,,0,False,False,
+2025,23,Qatar Grand Prix,STR,Aston Martin,57,11,MEDIUM,7.0,55,Retired,first_stop_too_early,False,False,adverse,sc_vsc_red_in_first_stint,,,,0,False,False,
+2025,23,Qatar Grand Prix,TSU,Red Bull Racing,57,11,MEDIUM,7.0,57,Finished,first_stop_too_early,False,True,adverse,sc_vsc_red_in_first_stint,,,,0,False,False,
+2025,23,Qatar Grand Prix,VER,Red Bull Racing,57,11,MEDIUM,7.0,57,Finished,first_stop_too_early,False,True,adverse,sc_vsc_red_in_first_stint,,,,0,False,False,
+2025,21,São Paulo Grand Prix,ALB,Williams,71,14,MEDIUM,35.0,71,Finished,,True,False,adverse,sc_vsc_red_in_first_stint,,,,0,False,False,
+2025,21,São Paulo Grand Prix,ALO,Aston Martin,71,14,HARD,28.0,71,Finished,,True,False,adverse,sc_vsc_red_in_first_stint,,,,0,False,False,
+2025,21,São Paulo Grand Prix,ANT,Mercedes,71,14,SOFT,21.0,71,Finished,,True,True,adverse,sc_vsc_red_in_first_stint,,,,0,False,True,
+2025,21,São Paulo Grand Prix,BEA,Haas F1 Team,71,14,SOFT,17.0,71,Finished,first_stop_too_early,False,False,adverse,sc_vsc_red_in_first_stint,,,,0,False,False,
+2025,21,São Paulo Grand Prix,BOR,Kick Sauber,71,14,SOFT,,1,Retired,no_stop_retired,False,False,clean,,,,,0,False,False,
+2025,21,São Paulo Grand Prix,COL,Alpine,71,14,MEDIUM,29.0,71,Finished,,True,False,adverse,sc_vsc_red_in_first_stint,,,,0,False,False,
+2025,21,São Paulo Grand Prix,GAS,Alpine,71,14,SOFT,18.0,71,Finished,,True,False,adverse,sc_vsc_red_in_first_stint,,,,0,False,False,
+2025,21,São Paulo Grand Prix,HAD,Racing Bulls,71,14,SOFT,18.0,71,Finished,,True,False,adverse,sc_vsc_red_in_first_stint,,,,0,False,False,
+2025,21,São Paulo Grand Prix,HAM,Ferrari,71,14,SOFT,2.0,37,Retired,first_stop_too_early,False,False,adverse,sc_vsc_red_in_first_stint,,,,0,False,False,
+2025,21,São Paulo Grand Prix,HUL,Kick Sauber,71,14,MEDIUM,36.0,71,Finished,,True,False,adverse,sc_vsc_red_in_first_stint,,,,0,False,False,
+2025,21,São Paulo Grand Prix,LAW,Racing Bulls,71,14,SOFT,19.0,71,Finished,,True,False,adverse,sc_vsc_red_in_first_stint,,,,0,False,False,
+2025,21,São Paulo Grand Prix,LEC,Ferrari,71,14,MEDIUM,,6,Retired,no_stop_retired,False,False,adverse,sc_vsc_red_in_first_stint,,,,0,False,False,
+2025,21,São Paulo Grand Prix,NOR,McLaren,71,14,MEDIUM,30.0,71,Finished,,True,True,adverse,sc_vsc_red_in_first_stint,,,,0,False,True,
+2025,21,São Paulo Grand Prix,OCO,Haas F1 Team,71,14,HARD,8.0,71,Finished,first_stop_too_early,False,False,adverse,sc_vsc_red_in_first_stint,,,,0,False,False,
+2025,21,São Paulo Grand Prix,PIA,McLaren,71,14,MEDIUM,38.0,71,Finished,,True,True,adverse,sc_vsc_red_in_first_stint,,,,0,False,True,
+2025,21,São Paulo Grand Prix,RUS,Mercedes,71,14,MEDIUM,34.0,71,Finished,,True,True,adverse,sc_vsc_red_in_first_stint,,,,0,False,True,
+2025,21,São Paulo Grand Prix,SAI,Williams,71,14,SOFT,17.0,71,Finished,first_stop_too_early,False,False,adverse,sc_vsc_red_in_first_stint,,,,0,False,False,
+2025,21,São Paulo Grand Prix,STR,Aston Martin,71,14,HARD,29.0,71,Finished,,True,False,adverse,sc_vsc_red_in_first_stint,,,,0,False,False,
+2025,21,São Paulo Grand Prix,TSU,Red Bull Racing,71,14,HARD,2.0,71,Finished,first_stop_too_early,False,True,adverse,sc_vsc_red_in_first_stint,,,,0,False,False,
+2025,21,São Paulo Grand Prix,VER,Red Bull Racing,71,14,HARD,7.0,71,Finished,first_stop_too_early,False,True,adverse,sc_vsc_red_in_first_stint,,,,0,False,False,
+2025,5,Saudi Arabian Grand Prix,ALB,Williams,50,10,MEDIUM,22.0,50,Finished,,True,False,adverse,sc_vsc_red_in_first_stint,,,,0,False,False,adverse_scored
+2025,5,Saudi Arabian Grand Prix,ALO,Aston Martin,50,10,MEDIUM,19.0,50,Finished,,True,False,adverse,sc_vsc_red_in_first_stint,,,,0,False,False,adverse_scored
+2025,5,Saudi Arabian Grand Prix,ANT,Mercedes,50,10,MEDIUM,19.0,50,Finished,,True,True,adverse,sc_vsc_red_in_first_stint,,,,0,False,True,adverse_scored
+2025,5,Saudi Arabian Grand Prix,BEA,Haas F1 Team,50,10,MEDIUM,18.0,50,Finished,,True,False,adverse,sc_vsc_red_in_first_stint,,,,0,False,False,adverse_scored
+2025,5,Saudi Arabian Grand Prix,BOR,Kick Sauber,50,10,MEDIUM,1.0,49,Lapped,first_stop_too_early,False,False,adverse,sc_vsc_red_in_first_stint,,,,0,False,False,adverse_scored
+2025,5,Saudi Arabian Grand Prix,DOO,Alpine,50,10,MEDIUM,1.0,49,Lapped,first_stop_too_early,False,False,adverse,sc_vsc_red_in_first_stint,,,,0,False,False,adverse_scored
+2025,5,Saudi Arabian Grand Prix,GAS,Alpine,50,10,MEDIUM,,1,Retired,no_stop_retired,False,False,adverse,sc_vsc_red_in_first_stint,,,,0,False,False,adverse_scored
+2025,5,Saudi Arabian Grand Prix,HAD,Racing Bulls,50,10,HARD,34.0,50,Finished,,True,False,adverse,sc_vsc_red_in_first_stint,,,,0,False,False,adverse_scored
+2025,5,Saudi Arabian Grand Prix,HAM,Ferrari,50,10,MEDIUM,23.0,50,Finished,,True,False,adverse,sc_vsc_red_in_first_stint,,,,0,False,False,adverse_scored
+2025,5,Saudi Arabian Grand Prix,HUL,Kick Sauber,50,10,HARD,33.0,49,Lapped,,True,False,adverse,sc_vsc_red_in_first_stint,,,,0,False,False,adverse_scored
+2025,5,Saudi Arabian Grand Prix,LAW,Racing Bulls,50,10,MEDIUM,20.0,50,Finished,,True,False,adverse,sc_vsc_red_in_first_stint,,,,0,False,False,adverse_scored
+2025,5,Saudi Arabian Grand Prix,LEC,Ferrari,50,10,MEDIUM,29.0,50,Finished,,True,False,adverse,sc_vsc_red_in_first_stint,,,,0,False,False,adverse_scored
+2025,5,Saudi Arabian Grand Prix,NOR,McLaren,50,10,HARD,34.0,50,Finished,,True,True,adverse,sc_vsc_red_in_first_stint,,,,0,False,True,adverse_scored
+2025,5,Saudi Arabian Grand Prix,OCO,Haas F1 Team,50,10,MEDIUM,1.0,50,Finished,first_stop_too_early,False,False,adverse,sc_vsc_red_in_first_stint,,,,0,False,False,adverse_scored
+2025,5,Saudi Arabian Grand Prix,PIA,McLaren,50,10,MEDIUM,19.0,50,Finished,,True,True,adverse,sc_vsc_red_in_first_stint,,,,0,False,True,adverse_scored
+2025,5,Saudi Arabian Grand Prix,RUS,Mercedes,50,10,MEDIUM,20.0,50,Finished,,True,True,adverse,sc_vsc_red_in_first_stint,,,,0,False,True,adverse_scored
+2025,5,Saudi Arabian Grand Prix,SAI,Williams,50,10,MEDIUM,21.0,50,Finished,,True,False,adverse,sc_vsc_red_in_first_stint,,,,0,False,False,adverse_scored
+2025,5,Saudi Arabian Grand Prix,STR,Aston Martin,50,10,HARD,39.0,49,Lapped,,True,False,adverse,sc_vsc_red_in_first_stint,,,,0,False,False,adverse_scored
+2025,5,Saudi Arabian Grand Prix,TSU,Red Bull Racing,50,10,MEDIUM,1.0,1,Retired,first_stop_too_early,False,True,adverse,sc_vsc_red_in_first_stint,,,,0,False,False,adverse_scored
+2025,5,Saudi Arabian Grand Prix,VER,Red Bull Racing,50,10,MEDIUM,21.0,50,Finished,,True,True,adverse,sc_vsc_red_in_first_stint,,,,0,False,True,adverse_scored
+2025,18,Singapore Grand Prix,ALB,Williams,62,12,MEDIUM,42.0,61,Lapped,,True,False,clean,,24.0,25.0,29.25,14,True,False,
+2025,18,Singapore Grand Prix,ALO,Aston Martin,62,12,SOFT,27.0,62,Finished,,True,False,clean,,15.25,19.5,25.25,6,True,False,
+2025,18,Singapore Grand Prix,ANT,Mercedes,62,12,MEDIUM,25.0,62,Finished,,True,True,clean,,24.0,25.0,29.25,14,True,True,
+2025,18,Singapore Grand Prix,BEA,Haas F1 Team,62,12,MEDIUM,23.0,62,Finished,,True,False,clean,,24.0,25.0,29.25,14,True,False,
+2025,18,Singapore Grand Prix,BOR,Kick Sauber,62,12,MEDIUM,13.0,61,Lapped,first_stop_too_early,False,False,clean,,24.0,25.0,29.25,14,True,False,
+2025,18,Singapore Grand Prix,COL,Alpine,62,12,SOFT,14.0,61,Lapped,first_stop_too_early,False,False,clean,,15.25,19.5,25.25,6,True,False,
+2025,18,Singapore Grand Prix,GAS,Alpine,62,12,MEDIUM,24.0,61,Lapped,,True,False,clean,,24.0,25.0,29.25,14,True,False,
+2025,18,Singapore Grand Prix,HAD,Racing Bulls,62,12,SOFT,20.0,61,Lapped,,True,False,clean,,15.25,19.5,25.25,6,True,False,
+2025,18,Singapore Grand Prix,HAM,Ferrari,62,12,MEDIUM,24.0,62,Finished,,True,False,clean,,24.0,25.0,29.25,14,True,False,
+2025,18,Singapore Grand Prix,HUL,Kick Sauber,62,12,MEDIUM,25.0,61,Lapped,,True,False,clean,,24.0,25.0,29.25,14,True,False,
+2025,18,Singapore Grand Prix,LAW,Racing Bulls,62,12,MEDIUM,48.0,61,Lapped,,True,False,clean,,24.0,25.0,29.25,14,True,False,
+2025,18,Singapore Grand Prix,LEC,Ferrari,62,12,MEDIUM,21.0,62,Finished,,True,False,clean,,24.0,25.0,29.25,14,True,False,
+2025,18,Singapore Grand Prix,NOR,McLaren,62,12,MEDIUM,26.0,62,Finished,,True,True,clean,,24.0,25.0,29.25,14,True,True,
+2025,18,Singapore Grand Prix,OCO,Haas F1 Team,62,12,MEDIUM,30.0,61,Lapped,,True,False,clean,,24.0,25.0,29.25,14,True,False,
+2025,18,Singapore Grand Prix,PIA,McLaren,62,12,MEDIUM,27.0,62,Finished,,True,True,clean,,24.0,25.0,29.25,14,True,True,
+2025,18,Singapore Grand Prix,RUS,Mercedes,62,12,MEDIUM,25.0,62,Finished,,True,True,clean,,24.0,25.0,29.25,14,True,True,
+2025,18,Singapore Grand Prix,SAI,Williams,62,12,MEDIUM,50.0,61,Lapped,,True,False,clean,,24.0,25.0,29.25,14,True,False,
+2025,18,Singapore Grand Prix,STR,Aston Martin,62,12,SOFT,38.0,61,Lapped,,True,False,clean,,15.25,19.5,25.25,6,True,False,
+2025,18,Singapore Grand Prix,TSU,Red Bull Racing,62,12,SOFT,13.0,61,Lapped,first_stop_too_early,False,True,clean,,15.25,19.5,25.25,6,True,False,
+2025,18,Singapore Grand Prix,VER,Red Bull Racing,62,12,SOFT,19.0,62,Finished,,True,True,clean,,15.25,19.5,25.25,6,True,True,
+2025,9,Spanish Grand Prix,ALB,Williams,66,13,SOFT,6.0,27,Retired,first_stop_too_early,False,False,clean,,10.75,16.5,19.75,18,True,False,high_deg
+2025,9,Spanish Grand Prix,ALO,Aston Martin,66,13,SOFT,15.0,66,Finished,first_stop_too_early,False,False,clean,,10.75,16.5,19.75,18,True,False,high_deg
+2025,9,Spanish Grand Prix,ANT,Mercedes,66,13,SOFT,21.0,54,Retired,,True,True,clean,,10.75,16.5,19.75,18,True,True,high_deg
+2025,9,Spanish Grand Prix,BEA,Haas F1 Team,66,13,SOFT,8.0,66,Finished,first_stop_too_early,False,False,clean,,10.75,16.5,19.75,18,True,False,high_deg
+2025,9,Spanish Grand Prix,BOR,Kick Sauber,66,13,SOFT,19.0,66,Finished,,True,False,clean,,10.75,16.5,19.75,18,True,False,high_deg
+2025,9,Spanish Grand Prix,COL,Alpine,66,13,SOFT,14.0,66,Finished,first_stop_too_early,False,False,clean,,10.75,16.5,19.75,18,True,False,high_deg
+2025,9,Spanish Grand Prix,GAS,Alpine,66,13,SOFT,10.0,66,Finished,first_stop_too_early,False,False,clean,,10.75,16.5,19.75,18,True,False,high_deg
+2025,9,Spanish Grand Prix,HAD,Racing Bulls,66,13,SOFT,19.0,66,Finished,,True,False,clean,,10.75,16.5,19.75,18,True,False,high_deg
+2025,9,Spanish Grand Prix,HAM,Ferrari,66,13,SOFT,16.0,66,Finished,first_stop_too_early,False,False,clean,,10.75,16.5,19.75,18,True,False,high_deg
+2025,9,Spanish Grand Prix,HUL,Kick Sauber,66,13,SOFT,9.0,66,Finished,first_stop_too_early,False,False,clean,,10.75,16.5,19.75,18,True,False,high_deg
+2025,9,Spanish Grand Prix,LAW,Racing Bulls,66,13,SOFT,18.0,66,Finished,,True,False,clean,,10.75,16.5,19.75,18,True,False,high_deg
+2025,9,Spanish Grand Prix,LEC,Ferrari,66,13,SOFT,17.0,66,Finished,,True,False,clean,,10.75,16.5,19.75,18,True,False,high_deg
+2025,9,Spanish Grand Prix,NOR,McLaren,66,13,SOFT,21.0,66,Finished,,True,True,clean,,10.75,16.5,19.75,18,True,True,high_deg
+2025,9,Spanish Grand Prix,OCO,Haas F1 Team,66,13,SOFT,20.0,66,Finished,,True,False,clean,,10.75,16.5,19.75,18,True,False,high_deg
+2025,9,Spanish Grand Prix,PIA,McLaren,66,13,SOFT,22.0,66,Finished,,True,True,clean,,10.75,16.5,19.75,18,True,True,high_deg
+2025,9,Spanish Grand Prix,RUS,Mercedes,66,13,SOFT,20.0,66,Finished,,True,True,clean,,10.75,16.5,19.75,18,True,True,high_deg
+2025,9,Spanish Grand Prix,SAI,Williams,66,13,SOFT,9.0,66,Finished,first_stop_too_early,False,False,clean,,10.75,16.5,19.75,18,True,False,high_deg
+2025,9,Spanish Grand Prix,TSU,Red Bull Racing,66,13,MEDIUM,8.0,66,Finished,first_stop_too_early,False,True,clean,,8.0,8.0,8.0,1,False,False,high_deg
+2025,9,Spanish Grand Prix,VER,Red Bull Racing,66,13,SOFT,13.0,66,Finished,first_stop_too_early,False,True,clean,,10.75,16.5,19.75,18,True,False,high_deg
+2025,19,United States Grand Prix,ALB,Williams,56,11,HARD,7.0,56,Finished,first_stop_too_early,False,False,adverse,sc_vsc_red_in_first_stint,,,,0,False,False,adverse_scored
+2025,19,United States Grand Prix,ALO,Aston Martin,56,11,MEDIUM,30.0,56,Finished,,True,False,adverse,sc_vsc_red_in_first_stint,,,,0,False,False,adverse_scored
+2025,19,United States Grand Prix,ANT,Mercedes,56,11,MEDIUM,31.0,56,Finished,,True,True,adverse,sc_vsc_red_in_first_stint,,,,0,False,True,adverse_scored
+2025,19,United States Grand Prix,BEA,Haas F1 Team,56,11,MEDIUM,30.0,56,Finished,,True,False,adverse,sc_vsc_red_in_first_stint,,,,0,False,False,adverse_scored
+2025,19,United States Grand Prix,BOR,Kick Sauber,56,11,SOFT,14.0,55,Lapped,first_stop_too_early,False,False,adverse,sc_vsc_red_in_first_stint,,,,0,False,False,adverse_scored
+2025,19,United States Grand Prix,COL,Alpine,56,11,MEDIUM,32.0,55,Lapped,,True,False,adverse,sc_vsc_red_in_first_stint,,,,0,False,False,adverse_scored
+2025,19,United States Grand Prix,GAS,Alpine,56,11,MEDIUM,27.0,55,Lapped,,True,False,adverse,sc_vsc_red_in_first_stint,,,,0,False,False,adverse_scored
+2025,19,United States Grand Prix,HAD,Racing Bulls,56,11,HARD,28.0,56,Finished,,True,False,adverse,sc_vsc_red_in_first_stint,,,,0,False,False,adverse_scored
+2025,19,United States Grand Prix,HAM,Ferrari,56,11,MEDIUM,31.0,56,Finished,,True,False,adverse,sc_vsc_red_in_first_stint,,,,0,False,False,adverse_scored
+2025,19,United States Grand Prix,HUL,Kick Sauber,56,11,MEDIUM,33.0,56,Finished,,True,False,adverse,sc_vsc_red_in_first_stint,,,,0,False,False,adverse_scored
+2025,19,United States Grand Prix,LAW,Racing Bulls,56,11,MEDIUM,30.0,56,Finished,,True,False,adverse,sc_vsc_red_in_first_stint,,,,0,False,False,adverse_scored
+2025,19,United States Grand Prix,LEC,Ferrari,56,11,SOFT,22.0,56,Finished,,True,False,adverse,sc_vsc_red_in_first_stint,,,,0,False,False,adverse_scored
+2025,19,United States Grand Prix,NOR,McLaren,56,11,MEDIUM,32.0,56,Finished,,True,True,adverse,sc_vsc_red_in_first_stint,,,,0,False,True,adverse_scored
+2025,19,United States Grand Prix,OCO,Haas F1 Team,56,11,HARD,24.0,56,Finished,,True,False,adverse,sc_vsc_red_in_first_stint,,,,0,False,False,adverse_scored
+2025,19,United States Grand Prix,PIA,McLaren,56,11,MEDIUM,30.0,56,Finished,,True,True,adverse,sc_vsc_red_in_first_stint,,,,0,False,True,adverse_scored
+2025,19,United States Grand Prix,RUS,Mercedes,56,11,MEDIUM,33.0,56,Finished,,True,True,adverse,sc_vsc_red_in_first_stint,,,,0,False,True,adverse_scored
+2025,19,United States Grand Prix,SAI,Williams,56,11,MEDIUM,,6,Retired,no_stop_retired,False,False,adverse,sc_vsc_red_in_first_stint,,,,0,False,False,adverse_scored
+2025,19,United States Grand Prix,STR,Aston Martin,56,11,SOFT,28.0,56,Finished,,True,False,adverse,sc_vsc_red_in_first_stint,,,,0,False,False,adverse_scored
+2025,19,United States Grand Prix,TSU,Red Bull Racing,56,11,MEDIUM,29.0,56,Finished,,True,True,adverse,sc_vsc_red_in_first_stint,,,,0,False,True,adverse_scored
+2025,19,United States Grand Prix,VER,Red Bull Racing,56,11,MEDIUM,33.0,56,Finished,,True,True,adverse,sc_vsc_red_in_first_stint,,,,0,False,True,adverse_scored
